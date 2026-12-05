@@ -1,0 +1,65 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001530.jpg",
+  "source_sha256": "674663c88b18f2796801383a08ab16ab72dd08144e41b253479464694ee50c88",
+  "reviewed": false,
+  "cost_usd": 0.00158175,
+  "response": {
+    "id": "gen-1796473048-baxNig2z5qFk2FLeIAA4",
+    "object": "chat.completion",
+    "created": 1796473048,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[],\"needs_review\":false,\"notes\":\"No people visible in this warehouse aisle.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EtQFCtEFAVjVB3vQbnxynU/D2pGjcw/MwZlp+xyiYX7vb2RV1QT/zHmpdKv+uGzvaUxdMR0sQ0Zs2E0xNjOeBlyedM4IXiQff+ub3V+ErWr3cw43w6XghePFDd4h4koS3vIVBF7MGp7FhuB0hm6OLmJfcKZanUgSz3bel9kKVCDaUlZbvh5rK1yJyMzpQ2akj94qmLJfNmhc9pSezNks/TzrM5LYfxVOiLzDMB3bVpmg3ip7Z05Lco/Ocnk/laIMXqP8KxM6NFTXHgEqgJlNxfxUzX0hPEk7av8CA2zUh4dA/NlNhyS7tWJZRg9+81CkFs+c0sPmOqIhE7zLMCN0WC2zV30OFzuty44BG2zbUrd63jHA8Q3ihbCX/y9SQ/EEMaDM4KnAZudUdTQLiSp0Ull+AO5Q+kmV8bWjHp0Le5l3CT2tUxcsFV829BoVPiMN9xo+qxw4o967B87RNByA76d+NOf9FH/NUZxA/d6siUYV5nI4DjX5Ep8Sxtm9UJp2HxGc+SJZbbJpGzkEjj2p2iqeBr8eV9BHHQKUbZO8YNjRbHEJ3+fVbgX/GzGa6MVidChZUUJ0ZBkpf9fTzno2sqmNDJO92vk7dd1PuVP8Uu41PcGSKGhaiJBpj5kg/pnCiA23FG6zfTZUYT5mxtTvl855wOXnnKurgk7L0WHmMte222Gxw6wKXbzKp8pWCYAfyn9ZUgpMKMGl5oseG53ZY4vI97Qf83bP/nHY8X8Yav0SgCHzF3Glcc3UB8ESb0HXTO3ezr37LUCLbpG8DgkNe+E6XalVv90Zu7JArekzDrE7K8AYlxfWEvr8XrwKH3i/lxybco/xQs/GJufahbAMlK4uh9Rv61Pp25fs9gECksb8J4jNbkjWK2RDzwmbxN0YO8agZiBpFKolp6c994F6XaRYlzzxkxKpBo8CNuumIRL7lvTCCbYGPnJF7hOy8gfEaIxyB/V57A==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 136,
+      "total_tokens": 1565,
+      "cost": 0.00158175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00158175,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00051
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 115,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:17:31.004652+00:00",
+  "annotation": {
+    "persons": [],
+    "needs_review": false,
+    "notes": "No people visible in this warehouse aisle."
+  }
+}

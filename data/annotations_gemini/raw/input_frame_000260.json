@@ -1,0 +1,83 @@
+{
+  "image": "input/input_frame_000260.jpg",
+  "source_sha256": "51da0f8237c125f8170599ee09ad0f3ca6e805fc6ba6666693e79b276fb79519",
+  "reviewed": false,
+  "cost_usd": 0.001458,
+  "response": {
+    "id": "gen-1796473116-cywEYJ9b1Zf2ny7bfds7",
+    "object": "chat.completion",
+    "created": 1796473116,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\": [{\"person_box\": [665, 501, 720, 532], \"helmet_status\": \"unknown\", \"helmet_box\": null, \"vest_status\": \"present\", \"vest_box\": [679, 501, 715, 524]}], \"needs_review\": true, \"notes\": \"Distantly visible worker mostly occluded behind warehouse pallets and packaging materials.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3uomMYlbVW2oJ2PWtX1CGw11xuwmfuERYRpOnJw2OnpRYNJC5m1iw2LprF01Z8UIaPjA4CxOC2dOB6f0ib6VIXapm7Rsxzbet6ikrd+2rRPVFUhat1G9fRQrZCFP9UjnQ8Cr2zk7pVki2DIMIFjL6MCWqXMt5PxRqqXP3pJuTo94ckAlHvx0qrbacLjAeHjPaauxoVTPdnBu7GG20fMQz9VET3QERc=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 103,
+      "total_tokens": 1532,
+      "cost": 0.001458,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001458,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00038625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:38.833643+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          665,
+          501,
+          720,
+          532
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          679,
+          501,
+          715,
+          524
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Distantly visible worker mostly occluded behind warehouse pallets and packaging materials."
+  }
+}

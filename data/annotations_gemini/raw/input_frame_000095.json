@@ -1,0 +1,83 @@
+{
+  "image": "input/input_frame_000095.jpg",
+  "source_sha256": "4bfc7d1a5fc510aac8b0c587da38cfbc54d11a84814adc2d216a0b4d23b01469",
+  "reviewed": false,
+  "cost_usd": 0.001473,
+  "response": {
+    "id": "gen-1796473094-xPIiGLWXfOgXIpXcrnyv",
+    "object": "chat.completion",
+    "created": 1796473094,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\": [{\"person_box\": [662, 361, 747, 384], \"helmet_status\": \"unknown\", \"helmet_box\": null, \"vest_status\": \"present\", \"vest_box\": [672, 363, 718, 383]}], \"needs_review\": false, \"notes\": \"One distant person wearing a high-visibility vest located on the warehouse floor near the shelving.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3t5I/Hp7i3hFvAQthEK7UYC4Sp31BwOkhOW3mMlJQR0U3lbr/pGelAswKrbqvOg/UthjCUa4ihSC3PbCnTBeR7dy2dzSJgHS0cuflFrgCJYj/jS0JDhJzvNwM1V+l8X2t/5TtWQBHSsf0Dlgk9eB81LsM4AUnYww6CWhXbV1gU4ZwEPFyjv7efwKrjLN3pcPx39zewvWGsybQThpn9EZKRVh+02W1o=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 107,
+      "total_tokens": 1536,
+      "cost": 0.001473,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001473,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00040125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:16.862938+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          662,
+          361,
+          747,
+          384
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          672,
+          363,
+          718,
+          383
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "One distant person wearing a high-visibility vest located on the warehouse floor near the shelving."
+  }
+}

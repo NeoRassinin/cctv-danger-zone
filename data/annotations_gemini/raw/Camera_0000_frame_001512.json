@@ -1,0 +1,65 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001512.jpg",
+  "source_sha256": "afeb293e569894bc5e99e5ce8a1e44f29a2339b05f6a6ac60194ac6cf7b541ef",
+  "reviewed": false,
+  "cost_usd": 0.002118,
+  "response": {
+    "id": "gen-1796473046-4JhzHYz22rt73YTZwVlS",
+    "object": "chat.completion",
+    "created": 1796473046,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"persons\": [],\n  \"needs_review\": false,\n  \"notes\": \"No people detected in this warehouse aisle.\"\n}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EuIJCt8JAVjVB3uJBR0sQ/ZoiU9KR9SCco69w5S2lBmv0U06WWXqQB/99s+ZFEJJYnpGlxoRUjAKH5myj349ne5J+ibkgl9VUNZGmGCXfNZimbPIaj7gsfbLq6tAYcItrEwSak+wdtr2WZoLroSgXomd/E7wbdUtG8SWyqwms/wYVOBE4YTHfSucT6Jl9x3lsd9ZdZprHiIgPh3v/nux8oqNwp7cXDGbVvxrlWv0tH3X0y4M/iE3qgzezH+9vdMQXKnlgWrxs38SGL28uP0TvTY9dnZh9o/mvvXtvr8M9VJ10q6Ru+JaX53a9mVizedtYsangDMAXUVY5JIs36mbDDSyCFJLfYyL6wqogqHNMzDxIDypGkJiLLSP7GGJFt3tJv6KWYdf+wrYGrJRKcgjnpGxdZ4dsI2HlUUh3idjIO4oTvVxbY2m/ct0tWGmnIyjhQu4hlXnWMNMcIpvGEDfvnuFURUwgTFmM9inuwJ3EziicBjGHh4WAfYyUwVzZRMrnj7uBqaq0PuZnWy7soD/dHLbez4y5trs+xu46sEXbA7EM3NJ79NXYH9rfJOo5srxv0ecoxaDIBkYqox1blTx5RncemGl6Xjlb1mU9VVkcOQJngXiMFSrItWYtjL9XjfoWtqFz/lMIpDKMkogKPpHmkTd4W17vokvBQMHi3l/j68x9t0ENEX/Ic7sqUgeE66ORe1ZaJ5C4/ae08sA5zg6KQiLn7+AV+oVVAw1fSBG0G47QeeEwqJCr//mdIfLaiLIgLZb6V7D4gUq62tOJQ7c0Q3MWYf3n2ZPbhCoPqxFUBTKOs8+TO9MHffTvgAZB3kmgkCe3Hhodtg87jjpooNRN0aXYsaWDvBzD9Y+BPK+2qFc0VjNL9AyUq4fnmCLdD/Pu/AA/YwO5lxyrxuxHj9ojhh453nnwwgEs4gmOSBD+0EpTKcZCGqUvSrMzRaYkSvMJh2bF7yCl12E0nV7YnOnMRGAASgx1uimGqlsUixtjrCKA5kQkZIazWq3FlNhf473ZjIhc0n0oJuz++hxatMO4vzb3vQDTtiLZd6VEdxpO3JjIRHTa/d0CVZfZs6FPsl2sgxrTQ4fJ8bPy0c/XfZPxqkgPDzWEf8n8YT10A3nVUD9p6Tl0u1t3DMqBBXXgD2rzWn740jOg/rDCE58jXcDl8Ego3PqCQ8G05kiB5Et183i+9tVf65acsmnahqqfE6WilsjZeE+WGOqWIS7GHe91PYAJhsmZ+lFz+yhm5Vt36KwOaleNtJaK/y08YS+fd3FYfcmBNCPxyuy2fpZxUU6iNCviOHZf0w/shsWOzA38NU+xcNRioJM7V7spm1vprGPdaQaEEvrlHOi4qL3xTajKptdXnE3iV6vrIRTKKQlzfeOsrVx9bi7Gf3azrcmg0yj43L5bokHkaEWB38Xa3LQ0D5ustJKHaANf4mlBRflvXoMfHIVxQUU/cJrKoIGmBQWFHVocMRNiz/6OiVM6DWRQWbt7eyxyMrp2H+6EMn/rjKjepMIsE5SuSBTTie4VCfdRQvHv0l315PTBDV6TuZ7DBjWKON+2oAwTNYshtMXU0ITMctfnjVWgYnLYsTk2AiPwK/tgrfdBlPh5trQeaNg9Jwb6KQ1p3BsWk/oOubCAioDn7jXdtXEJXPXLFwn7UPzZ7/pu4A=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 279,
+      "total_tokens": 1708,
+      "cost": 0.002118,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002118,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00104625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 247,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:17:30.496582+00:00",
+  "annotation": {
+    "persons": [],
+    "needs_review": false,
+    "notes": "No people detected in this warehouse aisle."
+  }
+}

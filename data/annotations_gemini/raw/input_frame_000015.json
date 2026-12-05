@@ -1,0 +1,88 @@
+{
+  "image": "input/input_frame_000015.jpg",
+  "source_sha256": "aabb73034f235f18d151e39bb98e24481e1dff4b15cd4ed931239cba789ff218",
+  "reviewed": false,
+  "cost_usd": 0.001443,
+  "response": {
+    "id": "gen-1796473082-cu8BCoMUf5oeaqGc8dl1",
+    "object": "chat.completion",
+    "created": 1796473082,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[668,597,748,620],\"helmet_status\":\"absent\",\"helmet_box\":[668,599,685,612],\"vest_status\":\"present\",\"vest_box\":[679,599,731,619]}],\"needs_review\":false,\"notes\":\"Distant worker standing near boxes wearing a high-visibility vest.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3tSzSGL50yNvbz+oJXvzGcohbCQSrSEPJtdxtg/4Uea6wOj7184qI3ZqVljIwvCSAl1eWMTEWp7bT6KKInUo4N11G3Y7pHik2Q5FnvpQzaw7IJQ0RfL+YxyP3hDEGqqB9itF7QVF38OOBTdT2Y+6xcyEaaNzGcnmk8u8sZICU/Fi67v5VRfcWmdWWYd+QLG8geWqMJtgnRaH9XSR7HhfRnRtuXFZWU=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 99,
+      "total_tokens": 1528,
+      "cost": 0.001443,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001443,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00037125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:04.684180+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          668,
+          597,
+          748,
+          620
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          668,
+          599,
+          685,
+          612
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          679,
+          599,
+          731,
+          619
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Distant worker standing near boxes wearing a high-visibility vest."
+  }
+}

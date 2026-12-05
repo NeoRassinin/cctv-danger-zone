@@ -1,0 +1,83 @@
+{
+  "image": "input/input_frame_000090.jpg",
+  "source_sha256": "cc3ccb2ef754356c557103bc035cdeafd43a7938b6393b192a3e8dce9dcc4760",
+  "reviewed": false,
+  "cost_usd": 0.001428,
+  "response": {
+    "id": "gen-1796473094-1vCzJp1SJvDaizEBzYgH",
+    "object": "chat.completion",
+    "created": 1796473094,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[658,382,758,409],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[673,385,727,406]}],\"needs_review\":true,\"notes\":\"One person visible in distance wearing a high-vis vest near the racks; head details partially occluded/low resolution.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3tajWJVEwwf+tXoowB9CVo5JELFGe2+EWMV+elw/3bs86PE21pDQo1LojqoH2RCf+yCLoSUG26BWPIQbPhSr2opJBUY4aF5x5u+/Wv4LlU76/TkIdefDUrYgtsXQY8xlqsjPvdsbIZSP/VTIwfYowqWP7RJAcTHXWy0b41/9ptmKnCUi4kTRmiuFjeDNSQQ80n2V02RvKhASnwzWw+gY2jkD6CQTSk=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 95,
+      "total_tokens": 1524,
+      "cost": 0.001428,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001428,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00035625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:16.806551+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          658,
+          382,
+          758,
+          409
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          673,
+          385,
+          727,
+          406
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "One person visible in distance wearing a high-vis vest near the racks; head details partially occluded/low resolution."
+  }
+}

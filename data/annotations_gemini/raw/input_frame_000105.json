@@ -1,0 +1,83 @@
+{
+  "image": "input/input_frame_000105.jpg",
+  "source_sha256": "5802b9f8625c7c38817c210aaa6f9c08ec35691a3e9e754da43f38a76b13940b",
+  "reviewed": false,
+  "cost_usd": 0.001398,
+  "response": {
+    "id": "gen-1796473095-BjYtQsLlcxNpOWkGMY2N",
+    "object": "chat.completion",
+    "created": 1796473095,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[332,118,401,143],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[341,118,367,133]}],\"needs_review\":true,\"notes\":\"Very small worker observed high on lift/scaffold on the far left side.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3ubZ21dxrGsILcTFkaCnVV5OxSjhINB5f7/vC5IE9xd00E0k8xLvL4DAY0g3YA4xlJcq7K41wgm5LvmBjklFiD5mJToRCXbUfWnhGY/d/uPZQz4BLJytsTGwSdXrSIvYjvaMXjptUlsxn+wqQZU/uHF2Z5Yu4U/QMIhksw6+9pVFsnQfAtO0SZzvO6Ip5CcCKusn+KtFhvRBnacxWo5Es1rAb2SIbA=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 87,
+      "total_tokens": 1516,
+      "cost": 0.001398,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001398,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00032625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:17.789269+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          332,
+          118,
+          401,
+          143
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          341,
+          118,
+          367,
+          133
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Very small worker observed high on lift/scaffold on the far left side."
+  }
+}

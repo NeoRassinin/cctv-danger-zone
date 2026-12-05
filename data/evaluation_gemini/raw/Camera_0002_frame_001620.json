@@ -1,0 +1,127 @@
+{
+  "image": "Camera_0002/Camera_0002_frame_001620.jpg",
+  "source_sha256": "7b4597b483d3bbf7f130dfad47fad633dd73694e1fcccb93cf923fa0d564bc25",
+  "reviewed": false,
+  "cost_usd": 0.00196425,
+  "response": {
+    "id": "gen-1796473622-r8DoIIcxNPzDMbShIPi7",
+    "object": "chat.completion",
+    "created": 1796473622,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[195,528,284,547],\"helmet_status\":\"present\",\"helmet_box\":[190,532,206,543],\"vest_status\":\"present\",\"vest_box\":[207,530,246,546]},{\"person_box\":[206,573,310,593],\"helmet_status\":\"absent\",\"helmet_box\":[206,579,222,591],\"vest_status\":\"absent\",\"vest_box\":[214,575,263,593]},{\"person_box\":[209, 584, 319, 603],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"absent\",\"vest_box\":[224, 586, 275, 602]}],\"needs_review\":false,\"notes\":\"Distant people detected down warehouse aisle; PPE annotated appropriately.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3uZtlVoIjDIikTu5YbdtSqzOBgYEYygbUKY3j4aB3iN71Q4/U0ZmWek0uMK0lLdcZ9Iclw8iir7jaJiiCYBBVCb9JD6u7Xy64oqsKUsBk59KLyIQPwrQOtUsxd0EGdRcB7V/4SbKjXUkdG7L1sXykjz3T86veefJrlScqcimRrZjOqQ8IfHSFnb48j5jKkDRJXi4CrcIu1HJoiy+M1tmM35llA7as0=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 238,
+      "total_tokens": 1667,
+      "cost": 0.00196425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00196425,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0008925
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:27:07.234705+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          195,
+          528,
+          284,
+          547
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          190,
+          532,
+          206,
+          543
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          207,
+          530,
+          246,
+          546
+        ]
+      },
+      {
+        "person_box": [
+          206,
+          573,
+          310,
+          593
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          206,
+          579,
+          222,
+          591
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          214,
+          575,
+          263,
+          593
+        ]
+      },
+      {
+        "person_box": [
+          209,
+          584,
+          319,
+          603
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "absent",
+        "vest_box": [
+          224,
+          586,
+          275,
+          602
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Distant people detected down warehouse aisle; PPE annotated appropriately."
+  }
+}

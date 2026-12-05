@@ -1,0 +1,110 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_000564.jpg",
+  "source_sha256": "86ef841f6fc52060dd03fb0fa05ca5018d91e50727233c33fe56dca90d169db1",
+  "reviewed": false,
+  "cost_usd": 0.00180675,
+  "response": {
+    "id": "gen-1796472935-CDhoC1TBTxjyz9FtAj0p",
+    "object": "chat.completion",
+    "created": 1796472935,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[298,435,498, 483],\"helmet_status\":\"absent\",\"helmet_box\":[298,443,326,460],\"vest_status\":\"absent\",\"vest_box\":[322,437,414,472]},{\"person_box\":[434, 353, 560, 420],\"helmet_status\":\"present\",\"helmet_box\":[434, 353, 477, 374],\"vest_status\":\"present\",\"vest_box\":[451, 372, 532, 417]}],\"needs_review\":false,\"notes\":\"Two people visible in warehouse aisle; one wearing yellow hardhat and yellow vest, the other in plain white shirt with no PPE.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3u5bTX/p5Zc9UbjyZj6bAowESman/GdFc5CXQZS748NovECDh6MctMKcKSMyYTsPq056n+Yd1gccO2pDZwIcfGS9AI+cXXMtBHq5n+L2MIIWDKetB3w0On8qMRi1aBSBJO8PZrUDsdLzr9chVmEqnDI0s7XxZZFEqAEo9Yif7aYeWbENdvm/CfZKCGmzp64kdxMYCBUPenxUweUkIBrgkWgh7+AGt8=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 196,
+      "total_tokens": 1625,
+      "cost": 0.00180675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00180675,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.000735
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:15:38.424765+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          298,
+          435,
+          498,
+          483
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          298,
+          443,
+          326,
+          460
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          322,
+          437,
+          414,
+          472
+        ]
+      },
+      {
+        "person_box": [
+          434,
+          353,
+          560,
+          420
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          434,
+          353,
+          477,
+          374
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          451,
+          372,
+          532,
+          417
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Two people visible in warehouse aisle; one wearing yellow hardhat and yellow vest, the other in plain white shirt with no PPE."
+  }
+}

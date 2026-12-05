@@ -1,0 +1,65 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001542.jpg",
+  "source_sha256": "0747e57afa66a154fb14f2c4ac2b8e828149a6eda2be6251b3f3bb1388a8c0cd",
+  "reviewed": false,
+  "cost_usd": 0.00161925,
+  "response": {
+    "id": "gen-1796473050-7890R3akir8e4N6n1Sco",
+    "object": "chat.completion",
+    "created": 1796473050,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[],\"needs_review\":false,\"notes\":\"No people visible in warehouse aisle or forklift.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eu0FCuoFAVjVB3sHLA065mNVsOuVTRBTmkQhMWmzkFVaLC80UUPg020ZFaI9Tx1InHDExemX1vqmv8mC7SKdpAhm2MWH6aoQ7EAC9JmNz5LcH9zlZFpFf0FJ2auGL2OJ0lyHZRY2U4k7RCIdHo704Ouf4bkzCkoHT9eAPN/liCtt1V08aJJde064ppv1CWzQlsoEJiz4LRphLI3gSKXYrFDshklrlMhsnq22P3yAiDj0Wde+39NTjQo7c41dCxfkB1UJyG2FJX251NEJWlI6Wp0YEPWtft0GSa2NHwp1RLQ5eKkc1em0NMmM0P79EPUypc4+hnF5XZMJ2rewKCFisWI/auHMIg/qwZj/cgvFLlY4i9PJeaUYh08MandgceQFPwB3EqXIbjV7njF6q+XrtGi8ch5lBj/Sc4JD9A3mttsnB8wWBJAPzCOccDSPLYYMErznUhZbV2vTftVIo5Kh49UY7FVNbB/mNMLbBNl1zko0hPrHBSihblL2Q/8+N2jxdJX1efnrXJLWGz5HwhiC61B+I/VHzoIvCPbxKZZK5LuJeWZxXTCt/A4EamTL9rQH6gqKkXPfjJ2apm3YoyGYLz4ItidDKKs0Xqbk+c1AELgHItKDxY/L+epBH6U7+NzWRreGdWZ23wJv1eXLGd8uUKFGj/5QAIkXPP4ZrELO78kg0MLXI7EK5IA2+aWMF+Q4L8gzTSkx7xXZi6ncYmHekhwqAarXSnBcxZPHZuUVhwdMLz45DPTfi4abX8d311ofruwsBjxh6QZzdaX/qXwSKqNAXdj1P42suoIFZKOpuaRB1o3QCQmbv1J9Vnrs+vRZeKV1ftj6XLutiUgHkrYDZRnksrNP63WPabw/xaarJ+JIw9j3PUGbeHet5k7pIvwL3kPnAvTU8nN1Fv4Dtzn2M8L1ftBSsED4oFcWbVntwqDIk2/3Cix6PnCpa9pMrZTOKu+HGSD2B6rDVwhRCVYv4beU6F3t+nldfxiMdNPHeJk=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 146,
+      "total_tokens": 1575,
+      "cost": 0.00161925,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00161925,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0005475
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 124,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:17:33.272624+00:00",
+  "annotation": {
+    "persons": [],
+    "needs_review": false,
+    "notes": "No people visible in warehouse aisle or forklift."
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "image": "input/input_frame_000300.jpg",
+  "source_sha256": "53e9ae2c734c23354d825daef9f741593c65951adb63e8f614de86fe413e4614",
+  "reviewed": false,
+  "cost_usd": 0.00150675,
+  "response": {
+    "id": "gen-1796473121-APtpEtaI0ww5Dg3g0bzh",
+    "object": "chat.completion",
+    "created": 1796473121,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[670,412,827,456],\"helmet_status\":\"absent\",\"helmet_box\":[670,422,696,442],\"vest_status\":\"present\",\"vest_box\":[689,417,769,451]}],\"needs_review\":false,\"notes\":\"One clearly visible worker wearing a high-visibility yellow vest next to the forklift; head is covered with a cap/beanie, no hardhat.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3u6HSHKYbxf6SA7jSE0wTu46PGmIz7Ji7CTXgvFfM35fpSlKSnyhfx8MRwK9+CY3Ez5x0Ztj/FBDiRmuZCpd/H8n93TUjle3PX97w2eELyfzGCjElyEA8T5yaXJZgi9a7f45PUD7GkYhPy3B3zFAjfWj7LBwRR6H8jmdd2y68h6cyH3UfFrewGkd79AKYiaKKteBRoP3io+Me8TN4ck9Ajh0vXeAIg=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 116,
+      "total_tokens": 1545,
+      "cost": 0.00150675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00150675,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.000435
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:44.089164+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          670,
+          412,
+          827,
+          456
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          670,
+          422,
+          696,
+          442
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          689,
+          417,
+          769,
+          451
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "One clearly visible worker wearing a high-visibility yellow vest next to the forklift; head is covered with a cap/beanie, no hardhat."
+  }
+}

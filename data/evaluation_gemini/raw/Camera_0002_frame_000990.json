@@ -1,0 +1,88 @@
+{
+  "image": "Camera_0002/Camera_0002_frame_000990.jpg",
+  "source_sha256": "e208a572a77bb8d8d007c86e9a42905c8118a0ae4c509bd074f0a1b27774487f",
+  "reviewed": false,
+  "cost_usd": 0.002883,
+  "response": {
+    "id": "gen-1796473603-dn8uuwtXfUXaj1SZ9HFe",
+    "object": "chat.completion",
+    "created": 1796473603,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[346,353,505,396],\"helmet_status\":\"present\",\"helmet_box\":[347,356,380,376],\"vest_status\":\"present\",\"vest_box\":[372, 360, 439, 395]}],\"needs_review\":true,\"notes\":\"Person behind rack posts is heavily occluded.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqQLCqELAVjVB3v7VVTWIren9s8LDo//IHQ5SvFvoH3B0xD9+VcnSzCj/6rkFzwS0tA27XKtdTpMbSSpltAXRJU+xg5vLulE+Y6UuMzXDxldcYL0xfi9qFpiTO4MOjx0C86cm9ogaQ7rItw1pG6F7PRynRC5jkTAM8Yrx1lBPjx5hy64Fp1i3/aBYxmfV+h1yDpojjPR9l3PWMi9AQhlQy5X4NHoQGFWNeD1WPUQ+F9FJvx9guBKXmtxvckOzU/4+rbpxne5uRujhm0n6GZLNtqGtKbfqhakQRUshxSyQviEWmAtPs2kmYndOxMn3PMkIg6XBtbH1PJC58e+jYvsaRwfm25bHTEenBQkaDRIflq9Bn8hF8zJdIforVblxpoCpewSPa62JIslwH3f80sbCHRXgS+UWRBSGdIvZANQOqHu8uaMIcLQzj3QYcnYkkqkMAMWbcEApbMWt3p+qH89Kxt0drHGl3WHO5mFoGSB3qP4MleyWT6iX8nwzRrWRK6tv7dBZmoMiFBMpsavibfng28BAJGJqTMS4WjtVp+To5Bpk+Smv962YnqRpghkZf9JYmzeNwhJIgfoGkGO3wkceLoWhJhPuojvLoinIlMnEQQ9XFclouFd6yP5QMA3MO96jGk3L5Qubm3qddzcJ/wQkjkpBlBfzHJSySK8jZRDVr5JTSVdksqEvrDp9F3HUFlJOohlVT75zd/UnewG8ge148vf2BAgxW72x0vdvhGAylTQ+PdThqsRfk8/IvjUGVdeA5g3tUp7fBOZmezcFZsslH4C74oFOtBhC2SXJauODF6tJqPVvwp5dfT0O0oa6zLBTOe25k02TvBx5As8xOathVv+qv5neQXYQLjHRaZiGKlcZz3beAQVc7MaVVO8M52Al9kYNGU0y3LWaJajnCTDTGhYeLgVr2vPaKu9DBLgWYmvW5/dUtO9I747q8avYrmDSeoYzrS6nCzUjNk28T9kuL6+ppmVmCQIVXyWrHVl4V9rqq396kYjp9Z9zhh3rDkFD2wTiSy7SgqKMkTb5EAZYxwDs9wMtcQwjs8qStVw2v8FV7W3/mbiV0UKp08sLYASvxbDPNsVYZZdSucu7Boi6SQhyfpnRCR0/QRZBqF+zQAZLdO41I0Arp4ogz7Vv8mNB5Q09PMXgkBZBmBydU/jstD/Zqup2AZqUyjgQT7NvA+RHXIFXZhMzm2ShSCkts1S8lA1vilWjIrL/5yriSMLenhiOJznVIKNgWviEX+SkUySR4dwXGiqPLoJkhJdx6qAPPs3sXTxDvfbQ8VaxdDzCZbY5ypHuhWEETe2AqEc7nh6M6U9z5yp0M+JENymqc9ofhx2xlTONeduU2c3IfReOJP+zUlxmsQMZ5T+7zv0nAnYQCME+eSgRgUaqP6GT79xz29SjWMEEhAB+RkoIPUr7CcoCZiEbYx1oRHp36PQm1P8vKS1u/P49BggCe9FqAGje+yh/xMXiFo+KFugs+pXcxcXlQDTtYxMF96MrfaDKl0TXjjJJLWjzJMQnP9Tw65+zey5c9LZ6rppHwZ8pOzVTtyHj1R0lPIUNaJjtFRj8SZAMz5vlNvY5RmCbZm+HlHipwwpXKAPHarJsvmHwBSDkY6yBoPjtWcS9Al2k349TsHqH03yp/heP3IpvnBwQ78nLsyvrunqt45P3UO4o/Blw0ZY/KoLja6kZhS3nGZulSwXZn4LDqa/kxXdT0JNweNNjouP8x01btv8lCgSZ+SypNrv9EYV/4qOWC1fJCktbUdDFCT6VgqrqWZq8aeyhKrv9yLatfSQpy7B/jRHqyhHvPVYyp6ZTGj4wBvubWqPxuWRFuLb5/iG6p+KDr1eV6xFmodKZ4sLIb4MF4VuB0s7e/VIB+bOZrWM4fv6firrynX0V2/UZooIZWUB0cKZfnszKYxXP9X5mw==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 483,
+      "total_tokens": 1912,
+      "cost": 0.002883,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002883,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00181125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 386,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:26:48.774040+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          346,
+          353,
+          505,
+          396
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          347,
+          356,
+          380,
+          376
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          372,
+          360,
+          439,
+          395
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Person behind rack posts is heavily occluded."
+  }
+}

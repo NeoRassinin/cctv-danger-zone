@@ -1,0 +1,83 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001308.jpg",
+  "source_sha256": "6a4a395c58269f07d455ea35945995463777c0c5f91dd4d445d08262aa0e02f1",
+  "reviewed": false,
+  "cost_usd": 0.0014055,
+  "response": {
+    "id": "gen-1796473019-9X8otquOLAMX8ebJ5SIy",
+    "object": "chat.completion",
+    "created": 1796473019,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[278,477,369,516],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"absent\",\"vest_box\":[291,481,365,516]}],\"needs_review\":true,\"notes\":\"Person driving/operating the forklift is heavily occluded by forklift frame and dark interior.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3tQ//i+LXc4INzYmfOfOhuRNdKc+j0BdzvAD4KZRbyOhVm9L7ydXYStZhLSjOeHChvkbaPwdc/LXC/758IG7kvmjgrtGjJ4xGonzR93yxlGcwFTXoYa3Hyr990r+EKUcisScNKdbS/4GHlx8mhTjfTqtbTLfO0Hg2bRo4XdOTiB/M16AOTINm4/zMs9psPU7xLFTIpTZyXpT4G87izvbcdIIuovON8=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 89,
+      "total_tokens": 1518,
+      "cost": 0.0014055,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0014055,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00033375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:17:01.543949+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          278,
+          477,
+          369,
+          516
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "absent",
+        "vest_box": [
+          291,
+          481,
+          365,
+          516
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Person driving/operating the forklift is heavily occluded by forklift frame and dark interior."
+  }
+}

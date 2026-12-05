@@ -1,0 +1,83 @@
+{
+  "image": "input/input_frame_000035.jpg",
+  "source_sha256": "d384502d72baf5e4e750a5c86ef086eab4d66c8a222d539f119f8baa67d05e6f",
+  "reviewed": false,
+  "cost_usd": 0.00144675,
+  "response": {
+    "id": "gen-1796473085-iz1CWpFPF8mnnlb000AF",
+    "object": "chat.completion",
+    "created": 1796473085,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[418,114,495,142],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[428,117,458,139]}],\"needs_review\":true,\"notes\":\"One person visible elevated on machinery/forklift cage on far left rack aisle, wearing hi-vis vest, head details unclear due to distance.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3umOrBtVgpwdelShwGp8jtRlpdcmBMKjNbHZv6zELefL7Ci+6zKQ5M0j0aHwqIMthO+LSU5TO02/AuODjHuSI9LKUca6uPFdgbCu3cxv/SgxxP4qUWftDBlBmSsq/K1YUSnG/4EOcO8U1yOJ2C1X+ySaJK7ZodOn9Bg3A/EpNoOPdf8071lTnsJPnA4/5fEfL470TReKTbL9FiJMFW8h6bF39qa03k=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 100,
+      "total_tokens": 1529,
+      "cost": 0.00144675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00144675,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.000375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:07.462376+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          418,
+          114,
+          495,
+          142
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          428,
+          117,
+          458,
+          139
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "One person visible elevated on machinery/forklift cage on far left rack aisle, wearing hi-vis vest, head details unclear due to distance."
+  }
+}

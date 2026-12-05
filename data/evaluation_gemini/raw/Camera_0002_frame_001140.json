@@ -1,0 +1,83 @@
+{
+  "image": "Camera_0002/Camera_0002_frame_001140.jpg",
+  "source_sha256": "7a19c00b17a9203b02dc2f8bce992c468b0dba145f64af215675db2f9f6d646d",
+  "reviewed": false,
+  "cost_usd": 0.00140175,
+  "response": {
+    "id": "gen-1796473608-pyTSl9EVLtxLxNJSt9p5",
+    "object": "chat.completion",
+    "created": 1796473608,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[322,360,490,399],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[356,364,427,395]}],\"needs_review\":true,\"notes\":\"Person behind shelving rack partially visible with safety vest; head/helmet obscured by structure.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqwBCqkBAVjVB3vuhJFj5RWeimylTtlRtY6Db9VTNSdNPCDQpYCDWH5ouECPY5vMRsjYfFA0y5biQQdTSnRub8GCfuHIE4/V3KAHB4970gOWDvGvFLSqPcK1KZ104aGL2W23q7IZBFaH5RUJWBAvkZ0/klGtyxvsHcMzEbDcixhdkckJSc6dGguB/l5P1XhvXOthL1h7fRQcrAryLRUcDW6PyXoxKEbnEgmr1keK8Q==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 88,
+      "total_tokens": 1517,
+      "cost": 0.00140175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00140175,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00033
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:26:52.093122+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          322,
+          360,
+          490,
+          399
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          356,
+          364,
+          427,
+          395
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Person behind shelving rack partially visible with safety vest; head/helmet obscured by structure."
+  }
+}

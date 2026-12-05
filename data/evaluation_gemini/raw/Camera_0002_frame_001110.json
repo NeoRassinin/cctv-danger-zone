@@ -1,0 +1,83 @@
+{
+  "image": "Camera_0002/Camera_0002_frame_001110.jpg",
+  "source_sha256": "0d4ee15d43610cd929da03260d104b242ba8b737c42b44521defa5133165ca2c",
+  "reviewed": false,
+  "cost_usd": 0.00304425,
+  "response": {
+    "id": "gen-1796473607-KNGlBk0cPX0lq2dQgUWo",
+    "object": "chat.completion",
+    "created": 1796473607,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[351,353,497,397],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[373,356,432,396]}],\"needs_review\":true,\"notes\":\"Person partially occluded behind warehouse rack frame; headwear type is ambiguous.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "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.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 526,
+      "total_tokens": 1955,
+      "cost": 0.00304425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00304425,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0019725
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 440,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:26:53.280906+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          351,
+          353,
+          497,
+          397
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          373,
+          356,
+          432,
+          396
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Person partially occluded behind warehouse rack frame; headwear type is ambiguous."
+  }
+}

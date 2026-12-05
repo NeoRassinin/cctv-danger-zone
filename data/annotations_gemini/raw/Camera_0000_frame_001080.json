@@ -1,0 +1,100 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001080.jpg",
+  "source_sha256": "ab4cc53067788bb72bb6f66328549cf345fa1bda751c62f6b8647e4c5b751a6c",
+  "reviewed": false,
+  "cost_usd": 0.00161925,
+  "response": {
+    "id": "gen-1796472993-zHQEQgJ8BzlXe4c2H5Vs",
+    "object": "chat.completion",
+    "created": 1796472993,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[425,340,571,418],\"helmet_status\":\"present\",\"helmet_box\":[424,346,460,367],\"vest_status\":\"present\",\"vest_box\":[449, 370, 528, 417]},{\"person_box\":[115, 517, 240, 545],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"unknown\",\"vest_box\":null}],\"needs_review\":false,\"notes\":\"Distant forklift driver detected partially inside forklift cabin.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3sLhAcRj+vR2wE/bbTfkw/00GU1948pYGk4nKTlfwX0/GB4XNM1T94yX1JQMAI/lwnmfySCEFHz7w4wwHuog+KQoBwnTx0CIlL/9AEBmGwtqsLS/bcb3PFI1mBodidr4PiR8egPL3fK/7HBv+OyQWa24W87LwlB4UHgJ1PgBrF/8waTfZXciiirGaqPyq2IjAACSnOi/54e9VcJUXN5CptNX93qqKo=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 146,
+      "total_tokens": 1575,
+      "cost": 0.00161925,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00161925,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0005475
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:16:35.907001+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          425,
+          340,
+          571,
+          418
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          424,
+          346,
+          460,
+          367
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          449,
+          370,
+          528,
+          417
+        ]
+      },
+      {
+        "person_box": [
+          115,
+          517,
+          240,
+          545
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "unknown",
+        "vest_box": null
+      }
+    ],
+    "needs_review": false,
+    "notes": "Distant forklift driver detected partially inside forklift cabin."
+  }
+}

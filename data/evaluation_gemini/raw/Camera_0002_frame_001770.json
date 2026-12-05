@@ -1,0 +1,132 @@
+{
+  "image": "Camera_0002/Camera_0002_frame_001770.jpg",
+  "source_sha256": "19789cc682235e1cac39c3a849fd4f94d55c9039cbcac4e9e51065d33c85558d",
+  "reviewed": false,
+  "cost_usd": 0.002043,
+  "response": {
+    "id": "gen-1796473627-J7V1flaV2MJbbhPe8gHl",
+    "object": "chat.completion",
+    "created": 1796473627,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[186,536,280,556],\"helmet_status\":\"present\",\"helmet_box\":[186,543,200,554],\"vest_status\":\"present\",\"vest_box\":[207,539,239,554]},{\"person_box\":[205, 574, 309, 594],\"helmet_status\":\"absent\",\"helmet_box\":[205,582,220,591],\"vest_status\":\"absent\",\"vest_box\":[216,576,258, 591]},{\"person_box\":[213, 584, 316, 602],\"helmet_status\":\"absent\",\"helmet_box\":[211, 589, 227, 599],\"vest_status\":\"absent\",\"vest_box\":[223, 587, 281, 601]}],\"needs_review\":false,\"notes\":\"Distant group of workers down the central warehouse aisle.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3tjXh386odpMSO1DEj1cZ8ygW7LoijXMGaQHrVhdv2qPJOTtfjIskexL1E9cOrRpskiEIscatFXDtWTWaL0V5xToqW+G23ko6SKGPZP2ubrwLPKgzpWZKYQhr3n8AidGWsIkncGy/WIoa6LB3rPMS5P8jykwnO9I2oDlnGgbx68qnEPGYWoRDwYsT2x3hUcC+RAgYJk485eKz/c104M4e3NMHlT7ts=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 259,
+      "total_tokens": 1688,
+      "cost": 0.002043,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002043,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00097125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:27:10.871935+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          186,
+          536,
+          280,
+          556
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          186,
+          543,
+          200,
+          554
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          207,
+          539,
+          239,
+          554
+        ]
+      },
+      {
+        "person_box": [
+          205,
+          574,
+          309,
+          594
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          205,
+          582,
+          220,
+          591
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          216,
+          576,
+          258,
+          591
+        ]
+      },
+      {
+        "person_box": [
+          213,
+          584,
+          316,
+          602
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          211,
+          589,
+          227,
+          599
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          223,
+          587,
+          281,
+          601
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Distant group of workers down the central warehouse aisle."
+  }
+}

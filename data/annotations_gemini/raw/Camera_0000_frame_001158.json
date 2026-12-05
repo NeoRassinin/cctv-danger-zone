@@ -1,0 +1,100 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001158.jpg",
+  "source_sha256": "bb1c7c1e6e88a00d35fe301b3749a94ab24b6c3403e2ca523a2740c8c961b862",
+  "reviewed": false,
+  "cost_usd": 0.003048,
+  "response": {
+    "id": "gen-1796473001-qETLDtTnhWGTanJEPyLd",
+    "object": "chat.completion",
+    "created": 1796473001,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[354,368,569,420],\"helmet_status\":\"present\",\"helmet_box\":[353,375,385,397],\"vest_status\":\"present\",\"vest_box\":[398,373,483,412]},{\"person_box\":[160, 500, 293, 532],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"unknown\",\"vest_box\":null}],\"needs_review\":true,\"notes\":\"Forklift operator is heavily shadowed and partially occluded inside cab.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqkKCqYKAVjVB3tTDSOoeKBAU9w1PRBAWJHSJYMYI4sYiUACMD+isH4fuXw/cGqnE4kEIeXLXH/uiptFOPxyVqqVqzsGX8Oba708RwS7eO0umnkcZetormVa8OO12lNUnbIJimh2vKUvVMoYSKPUACDR8RUu0Cbh5q6I84vJOIaReQVmQ2Q+hLxPzhyYOeZWjYXrRLSWauBaq6FjmD69IXcXnHZ+5IstZrme9HGBFWJZLfDu1rF8M+d4vbB/J0G40ob9QpY7BISkh98J7HxzsAgY6JQia1dNLs8tNdQOwB6J+F3N/UFog6nxnUXAkvN+9GqiUMdNQwQpWeZCKaRo6sIe/BTjYa60/TJsGmpnY5hYJx81C46Vfkkya6Ma84u430AUa/DTDssi/4eCUD2j6Z6kY+jZNOCitVGLFRN38h7S2cGZJqf3F8QbAu8NxlWQSckEoPA/fEy4WWegA9lk5aPA1gFRlYpMcpRBMRhtZozmEPHawOK1zuYF1b5ySRP8GvORqzxcHwUEQ9/sla0CJAeunMvKrg3ELaUycSd5lqezmfwfsAxobKSEonPObxEkrl7dAKEXolQQy0yMMgZOIih/sy1TWbOL70ZSLlX+y6kF+l77+cnYA8KO3fkVvqdGA225vyTjk7i9LMkfwcLpxrhfLxv52T+5Wo/Kf4zdc28gp40hTuJmCGOekDkppcCh+KF4Hn69UEhkQrPM1PtsH5lcyHrKbP4O3IPXlQIM03en0K8RSrY6JMYZ5Z/YrzDpQ9TyYwuhVYuqLXyL+nrfjmXxQxXPi/A4TvUOuOuuOVDoPMIa+IRa2vdmlWlrZNGzTvGew0Qa3C97z4HCvaRSRez64uOptotDfgOb1GotjwgJad/t0ixynF0wcjiQaC/v8eHeqGC9Ky+ZKHQXwGexbamTrlXiE3sbqFMuYoPwXz9A2GMHkG3d6QwLcBRDf4DB/02IVWo5DVFw5CbhwsFJ8ev4V8FFu07lHj5UU8p7qP+howQLVCCVTj+GAwXyKqIkNgBUC+1B6Xy9gUWEfS0zdPWSp7otx0m2xM3HrT9i7ufrhheSs6QcjulkgSRUhCBIqfbk2q09b/++098fg77RZB+V7lOX6TJx9n4XjfZVeIM+KTMTIxISjnAavF/e5Dfzb3vbLp0aCU0fYfRuCTMGocouJnNQBIOG8kfzTKm4mq2wwCXm4nQuWL2QBMp2/eKBkul3/d4jS5TqJU5iXO6VE1MOK7DFCnIfnB7UEYMN+Mt6Lj/laXshfE2M+fJZD6fuDcol2acj8mz8mPKYE6vo/NPOTr9kJ/+it5G6XjUgD3iFRFh75lil6ohy+G2iK7tdybdxLAd/l1TSVgkpyX2h25wuZD1xKmJjGs/RYW72qB3ghT7BcXJ3QjLthEbYtMAwJ4taaHHaiB5f5SAExUyUSpY4WiYS/4CYRnFwwuGl9TM3h6ndgHf5h+hu2kKS3R9kkboQKedYEbmr+ZPg+rfn4jwSsRjcUANPzee/nuFU8nTqa8hLQiTaGx3cY/89bySm5R7SUh8mJE6vma41sMpX1TN5PvOlCDpV2HmM7Bs0Pt4PtzD6li7JQdygYSqpaXVcdngr/WI+Nh1r50LMltEAFhwjzMPjFJKQTjWPU93yyHFtl5/LZZ67LmmVLYQRp5FNUeyZNKrcGUBBNGgASokKcDCsfVb1afnesOkMkTHNww4olduNR4yVK6xx5I8bUVPeZi5uxixUkFQGGmfL4MnVmSxHjkSvWy/WZdQrHA==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 527,
+      "total_tokens": 1956,
+      "cost": 0.003048,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003048,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00197625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 381,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:16:46.660431+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          354,
+          368,
+          569,
+          420
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          353,
+          375,
+          385,
+          397
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          398,
+          373,
+          483,
+          412
+        ]
+      },
+      {
+        "person_box": [
+          160,
+          500,
+          293,
+          532
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "unknown",
+        "vest_box": null
+      }
+    ],
+    "needs_review": true,
+    "notes": "Forklift operator is heavily shadowed and partially occluded inside cab."
+  }
+}

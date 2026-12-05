@@ -1,0 +1,110 @@
+{
+  "image": "Camera_0001/Camera_0001_frame_000240.jpg",
+  "source_sha256": "76f753fff3468a36b82c049a5047480f3220f079697d23f611aa04834b2d2fae",
+  "reviewed": false,
+  "cost_usd": 0.001713,
+  "response": {
+    "id": "gen-1796473636-5h1HWSC5qK76s60J2XNo",
+    "object": "chat.completion",
+    "created": 1796473636,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[232,637,402,674],\"helmet_status\":\"absent\",\"helmet_box\":[235,653,261,666],\"vest_status\":\"absent\",\"vest_box\":[257,640,332,668]},{\"person_box\":[294, 706, 423, 747],\"helmet_status\":\"present\",\"helmet_box\":[294, 733, 317, 742],\"vest_status\":\"absent\",\"vest_box\":[314, 719, 368, 740]}],\"needs_review\":false,\"notes\":\"\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3vl5ZpHUcY7J93tadsv+GBwNmhsv92P4SkIpzG3Q11M4r3UdOe4K/jIe8F1gNUi6VYd9fNul1Cxt1386VL0Pp286oeCiLpleV0SqductsEGUNRUnMxsRBCo2seOxfHa8Co+yXDUhgkt8xfABaPoPOqJwrsSUoLTTsu7I/f2amJkU3Ln5vxTvrd2R53H3eqRl5pLm4iqQ6pQvk2xrELWpuwvpTeZHTc=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 171,
+      "total_tokens": 1600,
+      "cost": 0.001713,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001713,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00064125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:27:19.795916+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          232,
+          637,
+          402,
+          674
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          235,
+          653,
+          261,
+          666
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          257,
+          640,
+          332,
+          668
+        ]
+      },
+      {
+        "person_box": [
+          294,
+          706,
+          423,
+          747
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          294,
+          733,
+          317,
+          742
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          314,
+          719,
+          368,
+          740
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": ""
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001422.jpg",
+  "source_sha256": "c38ac4bcd7e65482c3e4dc835e39cfa1c622d92ba2859f6e6a125dd06b2fedd0",
+  "reviewed": false,
+  "cost_usd": 0.002703,
+  "response": {
+    "id": "gen-1796473033-uPwHVdlrw4itq7A9OogG",
+    "object": "chat.completion",
+    "created": 1796473033,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"persons\": [],\n  \"needs_review\": false,\n  \"notes\": \"No visible persons found in the image.\"\n}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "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.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 435,
+      "total_tokens": 1864,
+      "cost": 0.002703,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002703,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00163125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 404,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:17:18.271398+00:00",
+  "annotation": {
+    "persons": [],
+    "needs_review": false,
+    "notes": "No visible persons found in the image."
+  }
+}

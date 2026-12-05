@@ -1,0 +1,88 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001326.jpg",
+  "source_sha256": "572a99095090cebdc1eebae079f428ccb035f60188f631c31b334044bc1018b4",
+  "reviewed": false,
+  "cost_usd": 0.001458,
+  "response": {
+    "id": "gen-1796473020-tbD99jtmhQ2nMJTlx8OG",
+    "object": "chat.completion",
+    "created": 1796473020,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[298,467,404,514],\"helmet_status\":\"absent\",\"helmet_box\":[299,475,342,495],\"vest_status\":\"absent\",\"vest_box\":[322,469,401,514]}],\"needs_review\":true,\"notes\":\"Forklift operator partially occluded by forklift cab/mast frame and dim lighting.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqwBCqkBAVjVB3tN8eSePzncPbFq/TqK+IUiyxfbnvSFLotOHhME9V51/rnV6OC8YEVWesTsxXXKAoJv5M+u8c1ykc3UMHLZysZxuMXy6y1vcawQvKQaaqulPymWMI8sHC8Rc902+muB09ExGz+louyTZBnR0nY5FyNSQ/JTcE6lkahkvJ6yN/15RUn4TKSj2EK/NnJHLqdgvNN9n3gSdPFvCrGudiD3hnmxDefAdw==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 103,
+      "total_tokens": 1532,
+      "cost": 0.001458,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001458,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00038625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:17:04.106478+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          298,
+          467,
+          404,
+          514
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          299,
+          475,
+          342,
+          495
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          322,
+          469,
+          401,
+          514
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Forklift operator partially occluded by forklift cab/mast frame and dim lighting."
+  }
+}

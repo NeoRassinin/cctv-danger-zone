@@ -1,0 +1,65 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001500.jpg",
+  "source_sha256": "97b0d833a2a2546d87364b9b2cd586213345c8eaa3080d27f213b566d8046250",
+  "reviewed": false,
+  "cost_usd": 0.00157425,
+  "response": {
+    "id": "gen-1796473045-od85gvLAV1vSXBFM2KRN",
+    "object": "chat.completion",
+    "created": 1796473045,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[],\"needs_review\":false,\"notes\":\"No people visible in the image.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EtgFCtUFAVjVB3vmvBuFvV/jUlogl7hcUkGe8kdP9Nt0GChja7UV1unsRIMFU1zH/2hgNNP1ME8n0yE/BSzS0TMxWbyRc++vUBG8R0KOpjTyrA8Upu9RC/LQwH04XLmoafbcnOuOPH4m2qKj0BGvgvko1CqNaC0vVW+kjrVvK8Yog338rURBd/Il4yNvNJ8FI2kWrrnJ5Wkw1QZWH8QJjAxL0IGwzrCL4BUXBX4g/7oRSI7Arb+biioOwHvybkzfCweQN9ujP8LuU48WbwgexWVnImMkVb5nb4hGm0bmBut2fEXv6APJe7z6KZ54LDtEvfwvDUaEN3nS7BEIkSr9HLU9baO9ZJ9L4qUmYskXgvgBEILeHjSLy8Wnegrm5DQvDfC6G/q1YJTESLIyxGIYl2qBPDUz1WVR43J8/qJJemm9n5PwJvZdajde3Mb8CXTLAkBvR6utDkbnkIISSwuhiuFrI33irCLHAkHl17zdaQ2p5CI6H+jH6DRprudWXmAZPPqJRvJ+rcb7UGMiz+nQH+BLQDWl5m/GKg1f+N1M9SpeSLkdyoEfnocGGdSWinq42A9ZoI6mbTkVJL8F45Q7n0fInDku/t4oWYGEkKXeLG9r7B1+TTFDsuVSzT3x/XERFVtjPf+XBzAyQiJPfe41be8sjs5Yhr3/1Hqg/NXzrROrxRBwePRARsz0EPqFe7qoU6Jj0drZ392WYrgEci8b+B72++AQmARnmdHTnd1GgjqKJR2MKKl2ld1yADRCh2SZGTflO5It65CnMOYJTcHz5xYQAiLUjN6Z+O+/ZNiCrTyLR6ZWKbcGTOuxvtUQ0fTl5sUAc4Y9c1jXY1PJALoUww6PGQubhuU4Kja0lgK+rYm/6CssKCVJqxB0cuENOWUByO3MyOvwDANX3YQnV8RwKsUKxcjODApBbAXSjH8lTmLdBQgXHABUYpqBcN9Pxe5Js4AaeUTwDYgWaQc=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 134,
+      "total_tokens": 1563,
+      "cost": 0.00157425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00157425,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0005025
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 114,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:17:28.409867+00:00",
+  "annotation": {
+    "persons": [],
+    "needs_review": false,
+    "notes": "No people visible in the image."
+  }
+}

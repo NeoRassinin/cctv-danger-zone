@@ -1,0 +1,132 @@
+{
+  "image": "input/input_frame_000405.jpg",
+  "source_sha256": "64ced4df1db69efcea92882438e9fd0804a2a64e3e2b2e97dc4779256bd1f749",
+  "reviewed": false,
+  "cost_usd": 0.00222675,
+  "response": {
+    "id": "gen-1796473136-U8Ko05r9Q6p11OHMr8th",
+    "object": "chat.completion",
+    "created": 1796473136,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\": [{\"person_box\": [645, 199, 995, 290], \"helmet_status\": \"absent\", \"helmet_box\": [646, 230, 700, 259], \"vest_status\": \"present\", \"vest_box\": [691, 226, 836, 287]}, {\"person_box\": [689, 786, 934, 866], \"helmet_status\": \"absent\", \"helmet_box\": [689, 799, 725, 824], \"vest_status\": \"present\", \"vest_box\": [719, 788, 831, 832]}, {\"person_box\": [693, 389, 935, 442], \"helmet_status\": \"absent\", \"helmet_box\": [695, 386, 731, 404], \"vest_status\": \"present\", \"vest_box\": [713, 399, 802, 439]}], \"needs_review\": false, \"notes\": \"Multiple workers wearing high-visibility vests without hardhats detected across warehouse floor.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3sOkWZsHHJNFVl7moqeVLc8tXJAbuBSUlXmVax51e+1XQ2KNrWcz7cXx7opIyypGme64oWwdX4TRMzD7f6yBMsj4XIdrJJzf73ixlpaoWPd0DopTXZ72MWJjCNfDAQU7Nj82Tw0ap0dYtePfQeH8LmlTJwDZAZyJIPldmT/TyylnMIkoDFwNaI+uYCwgrEPtwiPyJzmpt5lKjnRVMdHb/LzUNwWkCo=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 308,
+      "total_tokens": 1737,
+      "cost": 0.00222675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00222675,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.001155
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:59.969052+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          645,
+          199,
+          995,
+          290
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          646,
+          230,
+          700,
+          259
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          691,
+          226,
+          836,
+          287
+        ]
+      },
+      {
+        "person_box": [
+          689,
+          786,
+          934,
+          866
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          689,
+          799,
+          725,
+          824
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          719,
+          788,
+          831,
+          832
+        ]
+      },
+      {
+        "person_box": [
+          693,
+          389,
+          935,
+          442
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          695,
+          386,
+          731,
+          404
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          713,
+          399,
+          802,
+          439
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Multiple workers wearing high-visibility vests without hardhats detected across warehouse floor."
+  }
+}

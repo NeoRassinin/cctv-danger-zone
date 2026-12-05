@@ -1,0 +1,122 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_000300.jpg",
+  "source_sha256": "74ed439d58aade064912fd0a02f80c076bb3103235ec57ebe0d2188509643dbd",
+  "reviewed": false,
+  "cost_usd": 0.001968,
+  "response": {
+    "id": "gen-1796472903-kDSc5ROFLCQVnDO1Zvy4",
+    "object": "chat.completion",
+    "created": 1796472903,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[312,439,531,485],\"helmet_status\":\"absent\",\"helmet_box\":[312,450,344,468],\"vest_status\":\"absent\",\"vest_box\":[340,447,440,481]},{\"person_box\":[316, 353, 502, 399],\"helmet_status\":\"present\",\"helmet_box\":[316, 354, 344, 376],\"vest_status\":\"present\",\"vest_box\":[354, 356, 436, 390]},{\"person_box\":[298, 307, 424, 349],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"unknown\",\"vest_box\":null}],\"needs_review\":false,\"notes\":\"One person partially occluded behind racks on the left (mostly legs visible). Two clear workers in the aisle.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3tXjgLiTNyembMDouOrUnZ+CslPZd0Dzu5IAKGv0FLHOgqciUGXzvQkBIlQOQ5J9vz50v7SjqQ3v2lX8vMGxZU87BAO03op09rWqdsWkq4IEIrNzBZ5tFeuq7MyIgZcEolbEADp5enMtI4VnM9lj+OnkpV1lsGKvbPUJUfb5MN7SEZRHCrlafJIhvB9/jU9QgihXp/y8cKyWqp+QePg9s8WK5wUACU=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 239,
+      "total_tokens": 1668,
+      "cost": 0.001968,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001968,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00089625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:15:06.003561+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          312,
+          439,
+          531,
+          485
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          312,
+          450,
+          344,
+          468
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          340,
+          447,
+          440,
+          481
+        ]
+      },
+      {
+        "person_box": [
+          316,
+          353,
+          502,
+          399
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          316,
+          354,
+          344,
+          376
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          354,
+          356,
+          436,
+          390
+        ]
+      },
+      {
+        "person_box": [
+          298,
+          307,
+          424,
+          349
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "unknown",
+        "vest_box": null
+      }
+    ],
+    "needs_review": false,
+    "notes": "One person partially occluded behind racks on the left (mostly legs visible). Two clear workers in the aisle."
+  }
+}

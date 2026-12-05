@@ -1,0 +1,65 @@
+{
+  "image": "Camera_0001/Camera_0001_frame_001410.jpg",
+  "source_sha256": "2ba3a56823a08455b00c229f5bad5271787bc5c23ba3be13f3ddf2610149ad99",
+  "reviewed": false,
+  "cost_usd": 0.00116925,
+  "response": {
+    "id": "gen-1796473670-kjsJ8czl9WrUrN0JmS0T",
+    "object": "chat.completion",
+    "created": 1796473670,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[],\"needs_review\":false,\"notes\":\"No people visible in the scene (forklift appears unmanned or obscured).\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3uWQBhvBkpOObHkSWDUoIoQYDGcMlYT6ktEIHZOdetUHQCALXpb2XqOVcX92Qg9xB+TYEvdVO+p1LQWy0x5+TKpUgTFvYrKrG8w+P3sA3MuMPLOrP8drmuA0q84R4EDPAhjoPNJFwCUZFc9WWLAEVaUgNUo6/iDXJ5tC3Z3SIxaNYtTDVH1sc/LRyYzCJ1u/XU7dy51oFpiaQgwpj8bWF/JyVVh7ZY=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 26,
+      "total_tokens": 1455,
+      "cost": 0.00116925,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00116925,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 9.75e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:27:54.591268+00:00",
+  "annotation": {
+    "persons": [],
+    "needs_review": false,
+    "notes": "No people visible in the scene (forklift appears unmanned or obscured)."
+  }
+}

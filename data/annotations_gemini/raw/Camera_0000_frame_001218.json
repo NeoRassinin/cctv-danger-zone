@@ -1,0 +1,105 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001218.jpg",
+  "source_sha256": "90cbf350b36b3df0ea8b0ce6691229daa6ad93e145ff8b730ab52926c99b801c",
+  "reviewed": false,
+  "cost_usd": 0.0017055,
+  "response": {
+    "id": "gen-1796473009-OdrQRT4CvmXG9vBBqikJ",
+    "object": "chat.completion",
+    "created": 1796473009,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[183,501,273,535],\"helmet_status\":\"absent\",\"helmet_box\":[183,506,217,522],\"vest_status\":\"absent\",\"vest_box\":[207,504,267,532]},{\"person_box\":[328, 299, 421, 332],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[341, 301, 408, 330]}],\"needs_review\":true,\"notes\":\"Forklift driver partially occluded; person in safety vest partially occluded behind shelves.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3sPMTDelSx6EFTHAGx3YcKwVRtJejaoGMWA/qaaO+Rh7B7GEqbT597FsMDboJSclObk8D6U/996U3ckXQblTLJDvuJ2+kxHR+iIgRDyB4D+WTPmMcVyF446i1e1fku/BWQ8kcYw5ev97bnZAnDRK6tyUdAuDrR5UcvGMkj87PEb0BZFwaB8dmCcekVxorJQycL4CoIsMME9nwrJywE57NjJgzgrh8E=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 169,
+      "total_tokens": 1598,
+      "cost": 0.0017055,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0017055,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00063375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:16:51.893551+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          183,
+          501,
+          273,
+          535
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          183,
+          506,
+          217,
+          522
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          207,
+          504,
+          267,
+          532
+        ]
+      },
+      {
+        "person_box": [
+          328,
+          299,
+          421,
+          332
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          341,
+          301,
+          408,
+          330
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Forklift driver partially occluded; person in safety vest partially occluded behind shelves."
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "image": "input/input_frame_000220.jpg",
+  "source_sha256": "6be07eff29cd9525843be28aeab086708905fabc44992f9266785dab268ed522",
+  "reviewed": false,
+  "cost_usd": 0.0014055,
+  "response": {
+    "id": "gen-1796473109-80dxSF6SvSM7DY4BS5dW",
+    "object": "chat.completion",
+    "created": 1796473109,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[676,575,749,602],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[693,577,746,601]}],\"needs_review\":true,\"notes\":\"Person near center pallet boxes partially visible wearing hi-vis vest, head/helmet unclear.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3vwU+EAQCFzQR4M+wyYl4uo9nUX3UV/oTnzsyXLjPLp5Mkwm9/rCDvXGnU0Qrf0r4AMq+3S+DocXuW3S/KhEKmf+FtrJtGbNAH7e9xwYZ0Kp5AuJ6RwSlRzuv4nQDUzF50MmsuvvdeYWsBYHU67xoTjdZzRMZpS7+hHxYLR1wlUoklufFL/shALTQOuU9z4PfB3rRPdukQSsjj4z5QIVcPOZwUFojU=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 89,
+      "total_tokens": 1518,
+      "cost": 0.0014055,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0014055,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00033375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:31.709685+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          676,
+          575,
+          749,
+          602
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          693,
+          577,
+          746,
+          601
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Person near center pallet boxes partially visible wearing hi-vis vest, head/helmet unclear."
+  }
+}

@@ -10,6 +10,7 @@ repos:
       - id: check-toml
         entry: python -m pre_commit_hooks.check_toml
       - id: check-added-large-files
+        exclude: ^(video/(Camera_000[0-2]|input)\.mp4|models/ppe(_finetuned)?\.pt)$
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
     rev: v0.17.3

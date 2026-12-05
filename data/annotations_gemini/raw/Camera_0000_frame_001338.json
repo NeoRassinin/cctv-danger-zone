@@ -1,0 +1,88 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001338.jpg",
+  "source_sha256": "7af3eec1149f74f1aff29d9e06ec19ee756e75961155969efdf726068f7353ef",
+  "reviewed": false,
+  "cost_usd": 0.00146175,
+  "response": {
+    "id": "gen-1796473022-rN7xUMpCCByCzCu2yWFu",
+    "object": "chat.completion",
+    "created": 1796473022,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[319,466,428,508],\"helmet_status\":\"absent\",\"helmet_box\":[319,472,364,493],\"vest_status\":\"absent\",\"vest_box\":[349,467,426,508]}],\"needs_review\":false,\"notes\":\"One forklift operator visible inside cabin; no hardhat or high-visibility vest detected.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3tKruS4By6W6cgBrtDDVr7ZrXfbLm6ho0kCKLlNIrBC+jnLNsswHs/3H5bmviheRaJEAzIMRG0KmuyxInJApOo3R/o16tJwzFsXGHT4X28uk3WvJZHiS+NljupJok0a+ghI9kUM7fDI79HxNeD7EeD0EpzcWoxwDY5c7rwm5lEDBawNfd5bdDOd2lDixzYkWdOU4oiQvklFp/rQXEQB5mRvAEJOH/g=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 104,
+      "total_tokens": 1533,
+      "cost": 0.00146175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00146175,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00039
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:17:05.846323+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          319,
+          466,
+          428,
+          508
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          319,
+          472,
+          364,
+          493
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          349,
+          467,
+          426,
+          508
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "One forklift operator visible inside cabin; no hardhat or high-visibility vest detected."
+  }
+}

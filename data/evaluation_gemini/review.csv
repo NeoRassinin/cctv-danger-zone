@@ -1,0 +1,121 @@
+﻿image,video,time_s,people,objects,reviewed,model_needs_review,unknown_ppe,notes,cost_usd
+Camera_0002/Camera_0002_frame_000000.jpg,Camera_0002.mp4,0.0,3,8,False,False,1,,0.00195675
+Camera_0002/Camera_0002_frame_000030.jpg,Camera_0002.mp4,1.0,3,8,False,False,1,,0.0019605
+Camera_0002/Camera_0002_frame_000060.jpg,Camera_0002.mp4,2.0,3,9,False,False,0,"Three visible warehouse workers: one pointing, one in white shirt walking away, one partially obscured behind the pallet rack wearing a yellow vest and helmet.",0.0020955
+Camera_0002/Camera_0002_frame_000090.jpg,Camera_0002.mp4,3.0,3,9,False,False,0,"Three persons clearly visible in the warehouse aisle; one wearing a high-visibility vest, none wearing hardhats.",0.0021105
+Camera_0002/Camera_0002_frame_000120.jpg,Camera_0002.mp4,4.0,3,9,False,False,0,,0.002028
+Camera_0002/Camera_0002_frame_000150.jpg,Camera_0002.mp4,5.0,3,9,False,False,0,"Three visible warehouse personnel: one in white t-shirt, one in blue polo shirt, and one partially visible behind shelf with high-vis vest.",0.00213675
+Camera_0002/Camera_0002_frame_000180.jpg,Camera_0002.mp4,6.0,3,9,False,False,0,,0.0020355
+Camera_0002/Camera_0002_frame_000210.jpg,Camera_0002.mp4,7.0,3,8,False,False,1,,0.00193425
+Camera_0002/Camera_0002_frame_000240.jpg,Camera_0002.mp4,8.0,3,9,False,False,0,,0.00202425
+Camera_0002/Camera_0002_frame_000270.jpg,Camera_0002.mp4,9.0,3,9,False,False,0,,0.00202425
+Camera_0002/Camera_0002_frame_000300.jpg,Camera_0002.mp4,10.0,3,9,False,False,0,,0.00202425
+Camera_0002/Camera_0002_frame_000330.jpg,Camera_0002.mp4,11.0,3,9,False,False,0,,0.00200175
+Camera_0002/Camera_0002_frame_000360.jpg,Camera_0002.mp4,12.0,3,9,False,False,0,,0.00202425
+Camera_0002/Camera_0002_frame_000390.jpg,Camera_0002.mp4,13.0,3,8,False,False,1,Person behind shelving post has mostly occluded head but clear high-visibility vest.,0.00201675
+Camera_0002/Camera_0002_frame_000420.jpg,Camera_0002.mp4,14.0,3,7,False,False,2,,0.00188175
+Camera_0002/Camera_0002_frame_000450.jpg,Camera_0002.mp4,15.0,2,6,False,False,0,,0.00171675
+Camera_0002/Camera_0002_frame_000480.jpg,Camera_0002.mp4,16.0,3,8,False,False,1,"Annotated foreground worker in white shirt, background worker, and occluded worker wearing high-vis vest behind rack.",0.002043
+Camera_0002/Camera_0002_frame_000510.jpg,Camera_0002.mp4,17.0,3,8,False,False,1,,0.0019605
+Camera_0002/Camera_0002_frame_000540.jpg,Camera_0002.mp4,18.0,3,8,False,False,1,,0.0019605
+Camera_0002/Camera_0002_frame_000570.jpg,Camera_0002.mp4,19.0,3,9,False,False,0,"Three visible people detected: one clearly in foreground aisle, one partially behind rack/pallet wearing hi-vis vest, one far in distance.",0.00212925
+Camera_0002/Camera_0002_frame_000600.jpg,Camera_0002.mp4,20.0,3,8,False,False,1,"One partially visible worker detected near the left shelving rack wearing a hi-vis vest, one main person walking in aisle without PPE, and one distant figure down the aisle.",0.00245175
+Camera_0002/Camera_0002_frame_000630.jpg,Camera_0002.mp4,21.0,3,8,False,False,1,Distant and partially occluded individuals labeled; one wearing a high-visibility vest partially hidden behind rack uprights.,0.002043
+Camera_0002/Camera_0002_frame_000660.jpg,Camera_0002.mp4,22.0,3,8,False,False,1,,0.0019605
+Camera_0002/Camera_0002_frame_000690.jpg,Camera_0002.mp4,23.0,3,8,False,False,1,,0.0019605
+Camera_0002/Camera_0002_frame_000720.jpg,Camera_0002.mp4,24.0,3,8,False,False,1,Worker in green vest partially occluded behind left racking structure.,0.0023655
+Camera_0002/Camera_0002_frame_000750.jpg,Camera_0002.mp4,25.0,3,8,False,False,1,Worker in aisle clearly visible without PPE; distant worker near rear aisle also without PPE; partially occluded worker in racks wearing high-vis vest.,0.0020655
+Camera_0002/Camera_0002_frame_000780.jpg,Camera_0002.mp4,26.0,3,8,False,False,1,,0.0019605
+Camera_0002/Camera_0002_frame_000810.jpg,Camera_0002.mp4,27.0,3,6,False,False,3,,0.0018255
+Camera_0002/Camera_0002_frame_000840.jpg,Camera_0002.mp4,28.0,3,8,False,False,1,,0.00192675
+Camera_0002/Camera_0002_frame_000870.jpg,Camera_0002.mp4,29.0,3,8,False,False,1,,0.0019455
+Camera_0002/Camera_0002_frame_000900.jpg,Camera_0002.mp4,30.0,3,6,False,False,3,"Annotated three individuals: one walking away in white shirt/dark pants, one farther back partially visible, and one behind rack framing wearing hi-vis vest.",0.00192675
+Camera_0002/Camera_0002_frame_000930.jpg,Camera_0002.mp4,31.0,3,7,False,True,2,Distant and partially occluded person walking in aisle; partially occluded worker behind pallet rack.,0.0019605
+Camera_0002/Camera_0002_frame_000960.jpg,Camera_0002.mp4,32.0,1,2,False,True,1,"Person is partially visible between rack beams and pallets, wearing a high-visibility yellow vest; head/helmet area is largely obscured.",0.0014355
+Camera_0002/Camera_0002_frame_000990.jpg,Camera_0002.mp4,33.0,1,3,False,True,0,Person behind rack posts is heavily occluded.,0.002883
+Camera_0002/Camera_0002_frame_001020.jpg,Camera_0002.mp4,34.0,2,3,False,True,3,Distant person visible near background exit; partially occluded worker detected behind warehouse racking on the left.,0.002943
+Camera_0002/Camera_0002_frame_001050.jpg,Camera_0002.mp4,35.0,2,3,False,True,3,"Person behind shelving on the left is heavily occluded by racking, showing high-visibility vest; tiny distant figure visible near end of corridor.",0.00161175
+Camera_0002/Camera_0002_frame_001080.jpg,Camera_0002.mp4,36.0,1,3,False,False,0,,0.00139425
+Camera_0002/Camera_0002_frame_001110.jpg,Camera_0002.mp4,37.0,1,2,False,True,1,Person partially occluded behind warehouse rack frame; headwear type is ambiguous.,0.00304425
+Camera_0002/Camera_0002_frame_001140.jpg,Camera_0002.mp4,38.0,1,2,False,True,1,Person behind shelving rack partially visible with safety vest; head/helmet obscured by structure.,0.00140175
+Camera_0002/Camera_0002_frame_001170.jpg,Camera_0002.mp4,39.0,1,3,False,False,0,,0.00139425
+Camera_0002/Camera_0002_frame_001200.jpg,Camera_0002.mp4,40.0,2,6,False,False,0,,0.00168675
+Camera_0002/Camera_0002_frame_001230.jpg,Camera_0002.mp4,41.0,2,6,False,False,0,,0.00168675
+Camera_0002/Camera_0002_frame_001260.jpg,Camera_0002.mp4,42.0,1,3,False,False,0,Single forklift operator clearly visible without hardhat or high-visibility safety vest.,0.00145425
+Camera_0002/Camera_0002_frame_001290.jpg,Camera_0002.mp4,43.0,2,6,False,False,0,,0.00170925
+Camera_0002/Camera_0002_frame_001320.jpg,Camera_0002.mp4,44.0,3,7,False,False,2,"Annotated three individuals: one walking with a hardhat and hi-vis vest, one warehouse worker operating equipment (no PPE visible), and one distant figure walking away in dark clothing.",0.002013
+Camera_0002/Camera_0002_frame_001350.jpg,Camera_0002.mp4,45.0,2,6,False,False,0,,0.0016755
+Camera_0002/Camera_0002_frame_001380.jpg,Camera_0002.mp4,46.0,2,5,False,False,1,Distant figures in warehouse hallway.,0.00164175
+Camera_0002/Camera_0002_frame_001410.jpg,Camera_0002.mp4,47.0,2,6,False,False,0,,0.001983
+Camera_0002/Camera_0002_frame_001440.jpg,Camera_0002.mp4,48.0,2,6,False,False,0,"Two people visible in warehouse aisle; one wearing yellow helmet and high-visibility vest, the other in casual clothes without PPE.",0.0017655
+Camera_0002/Camera_0002_frame_001470.jpg,Camera_0002.mp4,49.0,2,6,False,False,0,,0.0016755
+Camera_0002/Camera_0002_frame_001500.jpg,Camera_0002.mp4,50.0,2,6,False,False,0,,0.0016755
+Camera_0002/Camera_0002_frame_001530.jpg,Camera_0002.mp4,51.0,2,6,False,False,0,,0.0016755
+Camera_0002/Camera_0002_frame_001560.jpg,Camera_0002.mp4,52.0,3,9,False,False,0,Distant persons in aisleway labeled.,0.00201675
+Camera_0002/Camera_0002_frame_001590.jpg,Camera_0002.mp4,53.0,3,9,False,False,0,Three distant persons identified along the warehouse aisle.,0.00205425
+Camera_0002/Camera_0002_frame_001620.jpg,Camera_0002.mp4,54.0,3,8,False,False,1,Distant people detected down warehouse aisle; PPE annotated appropriately.,0.00196425
+Camera_0002/Camera_0002_frame_001650.jpg,Camera_0002.mp4,55.0,3,8,False,False,1,"Distant people in the central aisle; one wearing yellow PPE, two others standing near racks without hi-vis vests.",0.00240675
+Camera_0002/Camera_0002_frame_001680.jpg,Camera_0002.mp4,56.0,3,9,False,False,0,Three distant persons identified along the warehouse aisle.,0.00205425
+Camera_0002/Camera_0002_frame_001710.jpg,Camera_0002.mp4,57.0,3,9,False,False,0,Distant group of workers at the back of the warehouse aisle.,0.0020355
+Camera_0002/Camera_0002_frame_001740.jpg,Camera_0002.mp4,58.0,3,9,False,False,0,"Distant figures visible down warehouse aisle; one wearing yellow hardhat and safety vest, two without PPE.",0.0020655
+Camera_0002/Camera_0002_frame_001770.jpg,Camera_0002.mp4,59.0,3,9,False,False,0,Distant group of workers down the central warehouse aisle.,0.002043
+Camera_0001/Camera_0001_frame_000000.jpg,Camera_0001.mp4,0.0,2,6,False,False,0,,0.00170925
+Camera_0001/Camera_0001_frame_000030.jpg,Camera_0001.mp4,1.0,2,6,False,False,0,"Two people standing in warehouse aisle; one wearing hardhat and high-vis vest, one in white shirt with no PPE.",0.00207675
+Camera_0001/Camera_0001_frame_000060.jpg,Camera_0001.mp4,2.0,2,6,False,False,0,,0.00170925
+Camera_0001/Camera_0001_frame_000090.jpg,Camera_0001.mp4,3.0,2,6,False,False,0,"Two workers detected in aisle; one wearing high-vis vest and hardhat, the other without PPE.",0.00206175
+Camera_0001/Camera_0001_frame_000120.jpg,Camera_0001.mp4,4.0,2,6,False,False,0,,0.00167925
+Camera_0001/Camera_0001_frame_000150.jpg,Camera_0001.mp4,5.0,2,6,False,False,0,,0.0017205
+Camera_0001/Camera_0001_frame_000180.jpg,Camera_0001.mp4,6.0,2,6,False,False,0,,0.00168675
+Camera_0001/Camera_0001_frame_000210.jpg,Camera_0001.mp4,7.0,2,6,False,False,0,"Two individuals visible in the warehouse aisle, one with a yellow hardhat and safety vest, the other without PPE.",0.00179175
+Camera_0001/Camera_0001_frame_000240.jpg,Camera_0001.mp4,8.0,2,6,False,False,0,,0.001713
+Camera_0001/Camera_0001_frame_000270.jpg,Camera_0001.mp4,9.0,1,3,False,False,0,,0.001398
+Camera_0001/Camera_0001_frame_000300.jpg,Camera_0001.mp4,10.0,2,6,False,False,0,"One person standing clearly visible in aisle with no PPE, second person partially visible near racking wearing high-vis vest and yellow hardhat.",0.00180675
+Camera_0001/Camera_0001_frame_000330.jpg,Camera_0001.mp4,11.0,2,6,False,False,0,,0.00170925
+Camera_0001/Camera_0001_frame_000360.jpg,Camera_0001.mp4,12.0,2,6,False,False,0,,0.00170925
+Camera_0001/Camera_0001_frame_000390.jpg,Camera_0001.mp4,13.0,2,6,False,False,0,,0.00170925
+Camera_0001/Camera_0001_frame_000420.jpg,Camera_0001.mp4,14.0,2,6,False,False,0,,0.00170925
+Camera_0001/Camera_0001_frame_000450.jpg,Camera_0001.mp4,15.0,2,6,False,False,0,,0.00170925
+Camera_0001/Camera_0001_frame_000480.jpg,Camera_0001.mp4,16.0,2,6,False,False,0,"Two persons identified in the aisle; one wearing high-visibility vest and helmet, the other without PPE.",0.00206175
+Camera_0001/Camera_0001_frame_000510.jpg,Camera_0001.mp4,17.0,2,6,False,False,0,,0.00170925
+Camera_0001/Camera_0001_frame_000540.jpg,Camera_0001.mp4,18.0,2,6,False,False,0,,0.00197925
+Camera_0001/Camera_0001_frame_000570.jpg,Camera_0001.mp4,19.0,2,6,False,False,0,,0.001983
+Camera_0001/Camera_0001_frame_000600.jpg,Camera_0001.mp4,20.0,2,6,False,False,0,,0.00170925
+Camera_0001/Camera_0001_frame_000630.jpg,Camera_0001.mp4,21.0,2,6,False,False,0,,0.00170925
+Camera_0001/Camera_0001_frame_000660.jpg,Camera_0001.mp4,22.0,2,6,False,False,0,,0.001983
+Camera_0001/Camera_0001_frame_000690.jpg,Camera_0001.mp4,23.0,2,6,False,False,0,,0.00170925
+Camera_0001/Camera_0001_frame_000720.jpg,Camera_0001.mp4,24.0,2,6,False,False,0,,0.00170925
+Camera_0001/Camera_0001_frame_000750.jpg,Camera_0001.mp4,25.0,2,6,False,False,0,,0.001983
+Camera_0001/Camera_0001_frame_000780.jpg,Camera_0001.mp4,26.0,2,6,False,False,0,"Two workers detected in aisle; one in white t-shirt without PPE, one wearing high-vis vest and helmet/hardhat.",0.0020805
+Camera_0001/Camera_0001_frame_000810.jpg,Camera_0001.mp4,27.0,2,6,False,False,0,"Two workers detected in aisle; one wearing yellow helmet and hi-vis vest, one in white shirt with no PPE.",0.002073
+Camera_0001/Camera_0001_frame_000840.jpg,Camera_0001.mp4,28.0,1,3,False,False,0,,0.00139425
+Camera_0001/Camera_0001_frame_000870.jpg,Camera_0001.mp4,29.0,1,3,False,False,0,,0.00139425
+Camera_0001/Camera_0001_frame_000900.jpg,Camera_0001.mp4,30.0,1,3,False,False,0,,0.00139425
+Camera_0001/Camera_0001_frame_000930.jpg,Camera_0001.mp4,31.0,1,3,False,False,0,,0.00139425
+Camera_0001/Camera_0001_frame_000960.jpg,Camera_0001.mp4,32.0,1,3,False,False,0,,0.00139425
+Camera_0001/Camera_0001_frame_000990.jpg,Camera_0001.mp4,33.0,1,3,False,False,0,,0.00139425
+Camera_0001/Camera_0001_frame_001020.jpg,Camera_0001.mp4,34.0,1,3,False,False,0,,0.00139425
+Camera_0001/Camera_0001_frame_001050.jpg,Camera_0001.mp4,35.0,1,3,False,False,0,,0.00139425
+Camera_0001/Camera_0001_frame_001080.jpg,Camera_0001.mp4,36.0,2,6,False,False,0,,0.00170925
+Camera_0001/Camera_0001_frame_001110.jpg,Camera_0001.mp4,37.0,2,6,False,False,0,,0.00173175
+Camera_0001/Camera_0001_frame_001140.jpg,Camera_0001.mp4,38.0,2,6,False,False,0,,0.00197925
+Camera_0001/Camera_0001_frame_001170.jpg,Camera_0001.mp4,39.0,2,6,False,False,0,,0.00170925
+Camera_0001/Camera_0001_frame_001200.jpg,Camera_0001.mp4,40.0,1,3,False,False,0,,0.00140175
+Camera_0001/Camera_0001_frame_001230.jpg,Camera_0001.mp4,41.0,1,3,False,False,0,,0.00140175
+Camera_0001/Camera_0001_frame_001260.jpg,Camera_0001.mp4,42.0,1,3,False,False,0,,0.00140175
+Camera_0001/Camera_0001_frame_001290.jpg,Camera_0001.mp4,43.0,1,3,False,False,0,Forklift operator seen from behind; wearing dark clothing without safety vest or hardhat.,0.00146175
+Camera_0001/Camera_0001_frame_001320.jpg,Camera_0001.mp4,44.0,1,3,False,False,0,,0.00140175
+Camera_0001/Camera_0001_frame_001350.jpg,Camera_0001.mp4,45.0,1,3,False,False,0,,0.00140175
+Camera_0001/Camera_0001_frame_001380.jpg,Camera_0001.mp4,46.0,1,3,False,False,0,Forklift driver operating the vehicle in the aisle.,0.0014355
+Camera_0001/Camera_0001_frame_001410.jpg,Camera_0001.mp4,47.0,0,0,False,False,0,No people visible in the scene (forklift appears unmanned or obscured).,0.00116925
+Camera_0001/Camera_0001_frame_001440.jpg,Camera_0001.mp4,48.0,0,0,False,False,0,No people visible in the scene; forklift in background appears unoccupied or operator is obscured.,0.0029805
+Camera_0001/Camera_0001_frame_001470.jpg,Camera_0001.mp4,49.0,0,0,False,False,0,No people visible in the scene.,0.002208
+Camera_0001/Camera_0001_frame_001500.jpg,Camera_0001.mp4,50.0,0,0,False,False,0,No visible people detected in the warehouse scene.,0.00255675
+Camera_0001/Camera_0001_frame_001530.jpg,Camera_0001.mp4,51.0,0,0,False,False,0,No people visible in the scene.,0.00114675
+Camera_0001/Camera_0001_frame_001560.jpg,Camera_0001.mp4,52.0,0,0,False,False,0,No people are visible in this warehouse area.,0.00115425
+Camera_0001/Camera_0001_frame_001590.jpg,Camera_0001.mp4,53.0,0,0,False,False,0,,0.0018855
+Camera_0001/Camera_0001_frame_001620.jpg,Camera_0001.mp4,54.0,0,0,False,False,0,No people visible in the image.,0.0020055
+Camera_0001/Camera_0001_frame_001650.jpg,Camera_0001.mp4,55.0,0,0,False,False,0,No people visible in the frame.,0.0026355
+Camera_0001/Camera_0001_frame_001680.jpg,Camera_0001.mp4,56.0,0,0,False,False,0,No people visible in the scene.,0.0026955
+Camera_0001/Camera_0001_frame_001710.jpg,Camera_0001.mp4,57.0,0,0,False,False,0,No people detected in this image.,0.00114675
+Camera_0001/Camera_0001_frame_001740.jpg,Camera_0001.mp4,58.0,0,0,False,False,0,No people visible in the scene.,0.0024255
+Camera_0001/Camera_0001_frame_001770.jpg,Camera_0001.mp4,59.0,0,0,False,False,0,No people visible in the scene.,0.001923

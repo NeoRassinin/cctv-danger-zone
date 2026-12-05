@@ -23,7 +23,9 @@ JSON: `frame` начинается с 0, `time_s` — время файла, `bb
 полной ручной корректировкой рамок и атрибутов каждого кадра.
 
 Локальные видео с наложением: [Camera_0000](previews/Camera_0000.mp4),
-[input](previews/input.mp4). Они исключены из Git вместе с оригиналами.
+[input](previews/input.mp4). Видео с наложением исключены из Git.
+По запросу владельца обучающие оригиналы позднее добавлены в `video/`:
+`Camera_0000.mp4` и `input.mp4`.
 
 Детектор — [Construction Site Safety Hazards v0.3](https://huggingface.co/constructelligence/construction-site-safety-hazards),
 YOLOv8s, веса AGPL-3.0. Resize с сохранением пропорций, letterbox, imgsz=1280,

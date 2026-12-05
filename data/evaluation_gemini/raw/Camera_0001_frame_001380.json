@@ -1,0 +1,88 @@
+{
+  "image": "Camera_0001/Camera_0001_frame_001380.jpg",
+  "source_sha256": "af0a9b81c3843142475a34e725784c3305f00e5731ae521d402f66c500c1afdf",
+  "reviewed": false,
+  "cost_usd": 0.0014355,
+  "response": {
+    "id": "gen-1796473670-5RLDtLFxCxlRv3x4JWso",
+    "object": "chat.completion",
+    "created": 1796473670,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[177,633,310,668],\"helmet_status\":\"absent\",\"helmet_box\":[177,649,209,664],\"vest_status\":\"absent\",\"vest_box\":[207,634,258,666]}],\"needs_review\":false,\"notes\":\"Forklift driver operating the vehicle in the aisle.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3vZZf2BB1S47b5fX9PHig/sF7Y5EpPklOdND8Tfo6dBoS1DOyG2ek6fAIFO1fmCwFZgG8gETpgYzv1YJpVBm0EGlJgLFSNEe6/9oIrRL0RNM+VEyIytWH0Tb7g40GWSozrWahoRtkShbOxqEbUWNPGWqvrK5j87bXMz45L8Rd+bElLa3/IYqczVU8lnB9iU8HscrDKUSO2CN4yttCH1nhYiWbYf8mM=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 97,
+      "total_tokens": 1526,
+      "cost": 0.0014355,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0014355,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00036375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:27:54.149398+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          177,
+          633,
+          310,
+          668
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          177,
+          649,
+          209,
+          664
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          207,
+          634,
+          258,
+          666
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Forklift driver operating the vehicle in the aisle."
+  }
+}

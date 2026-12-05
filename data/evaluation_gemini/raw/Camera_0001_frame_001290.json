@@ -1,0 +1,88 @@
+{
+  "image": "Camera_0001/Camera_0001_frame_001290.jpg",
+  "source_sha256": "8d369e5ac5df4051e1bca37644fb847a15d1229d964e6bdcb5cd4b13adfecdbf",
+  "reviewed": false,
+  "cost_usd": 0.00146175,
+  "response": {
+    "id": "gen-1796473667-hf2QPrtBd4Xc5BlkZhVM",
+    "object": "chat.completion",
+    "created": 1796473667,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[229,584,394,642],\"helmet_status\":\"absent\",\"helmet_box\":[232,618,260,635],\"vest_status\":\"absent\",\"vest_box\":[253,587,329,640]}],\"needs_review\":false,\"notes\":\"Forklift operator seen from behind; wearing dark clothing without safety vest or hardhat.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3sIfKjwXyjLNupN0zafKMQoBlVdz3X5WGUwMd7XYfKcla5IFHMTDc4PbOq1P0D61oP4WKxpUeu/8imE0z7Pz3BuN72H8kcr60hSzPqXw/vTFWI3gSK0QZy2N/MDBVMlaUsQp+24J9PYHxHCx9TgdWA9UkMX59U1ANX4QHQaclyPeoH+bwdNRLJcowpPA+TMn1F3Mb++H+Y18YgmvcTryU59SqvweZU=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 104,
+      "total_tokens": 1533,
+      "cost": 0.00146175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00146175,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00039
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:27:50.331808+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          229,
+          584,
+          394,
+          642
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          232,
+          618,
+          260,
+          635
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          253,
+          587,
+          329,
+          640
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Forklift operator seen from behind; wearing dark clothing without safety vest or hardhat."
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "image": "input/input_frame_000320.jpg",
+  "source_sha256": "d7ec6c230bbc6159aa37a60acde7c8ac9bb316b13728f0bb724d74edf27536c2",
+  "reviewed": false,
+  "cost_usd": 0.001683,
+  "response": {
+    "id": "gen-1796473124-tVcy2E8or1FymgY98Bhc",
+    "object": "chat.completion",
+    "created": 1796473124,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[668,626,974,697],\"helmet_status\":\"absent\",\"helmet_box\":[667,642,721,668],\"vest_status\":\"present\",\"vest_box\":[711,627,853,680]},{\"person_box\":[697, 368, 786, 404],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[709, 381, 762, 404]}],\"needs_review\":false,\"notes\":\"Annotated person operating the foreground forklift and worker near carts.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3t6dq86OI07kz+pVZPutB/W9Tc+kqeSfwHlDE/+KJIvRMkRF25H9bP91UGgubAEL13vzMhz98D4Pf0FXkCqYd8kOB3UzTwlmg3IAPWp6g1ex6sp5xx8KD3AraPN7++tklS/C1fZGPuG5NDxNxBDbSXA1NoyNsbR+ewVo42tXkNWS3AoW5Bf605x+D84/y7RJiChGmf0/5zdz7XR7qRsnJ+SY7SPAno=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 163,
+      "total_tokens": 1592,
+      "cost": 0.001683,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001683,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00061125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:47.513980+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          668,
+          626,
+          974,
+          697
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          667,
+          642,
+          721,
+          668
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          711,
+          627,
+          853,
+          680
+        ]
+      },
+      {
+        "person_box": [
+          697,
+          368,
+          786,
+          404
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          709,
+          381,
+          762,
+          404
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Annotated person operating the foreground forklift and worker near carts."
+  }
+}

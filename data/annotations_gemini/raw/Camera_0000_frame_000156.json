@@ -1,0 +1,132 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_000156.jpg",
+  "source_sha256": "236982026c1d565621099b56629bbd824c7dd4c1934f39647dfbe50c86023291",
+  "reviewed": false,
+  "cost_usd": 0.0025005,
+  "response": {
+    "id": "gen-1796472884-TIuY4aBo1sRKNCXhv8Rx",
+    "object": "chat.completion",
+    "created": 1796472884,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"persons\": [\n    {\n      \"person_box\": [379, 379, 558, 431],\n      \"helmet_status\": \"present\",\n      \"helmet_box\": [378, 381, 412, 408],\n      \"vest_status\": \"present\",\n      \"vest_box\": [426, 384, 523, 428]\n    },\n    {\n      \"person_box\": [318, 439, 532, 485],\n      \"helmet_status\": \"absent\",\n      \"helmet_box\": [318, 444, 351, 462],\n      \"vest_status\": \"absent\",\n      \"vest_box\": [342, 447, 443, 480]\n    },\n    {\n      \"person_box\": [257, 373, 436, 408],\n      \"helmet_status\": \"absent\",\n      \"helmet_box\": [258, 382, 287, 396],\n      \"vest_status\": \"absent\",\n      \"vest_box\": [284, 374, 356, 408]\n    }\n  ],\n  \"needs_review\": false,\n  \"notes\": \"Three people detected in the warehouse aisle. One wearing a yellow hardhat and safety vest, others in casual clothing without hardhats or safety vests.\"\n}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3s5+/fACJLu2Y9VWZ3fGwrnBkM/JH09DXpGIT4ZYXIXpCp24viWW4zrccJHKtaD27sp87sprPNiGxOWQ3cn4npNlH/aahMS0qEegNTq6nGW4xh1NfIN/Y12uBJmLppIprVNLwtVKsWENjXn2bLJuaLn39m89LfkSZyo1bhc9D3/yvuI7suwsREE3/0U5UvBqGNxRV3tUBGxpPSglx77SX/meSDJreo=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 381,
+      "total_tokens": 1810,
+      "cost": 0.0025005,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0025005,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00142875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:14:48.773931+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          379,
+          379,
+          558,
+          431
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          378,
+          381,
+          412,
+          408
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          426,
+          384,
+          523,
+          428
+        ]
+      },
+      {
+        "person_box": [
+          318,
+          439,
+          532,
+          485
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          318,
+          444,
+          351,
+          462
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          342,
+          447,
+          443,
+          480
+        ]
+      },
+      {
+        "person_box": [
+          257,
+          373,
+          436,
+          408
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          258,
+          382,
+          287,
+          396
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          284,
+          374,
+          356,
+          408
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Three people detected in the warehouse aisle. One wearing a yellow hardhat and safety vest, others in casual clothing without hardhats or safety vests."
+  }
+}

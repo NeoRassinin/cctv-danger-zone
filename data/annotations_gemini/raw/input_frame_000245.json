@@ -1,0 +1,83 @@
+{
+  "image": "input/input_frame_000245.jpg",
+  "source_sha256": "73b5b216700483feab29051ab880efaea0be9cc447f527f9f2c890c3da2bd685",
+  "reviewed": false,
+  "cost_usd": 0.002868,
+  "response": {
+    "id": "gen-1796473113-LtKAZDumc8eoTIy3wj6s",
+    "object": "chat.completion",
+    "created": 1796473113,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[673,415,769,436],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[686,417,725,434]}],\"needs_review\":false,\"notes\":\"One person detected wearing a high-visibility vest in the central midground.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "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.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 479,
+      "total_tokens": 1908,
+      "cost": 0.002868,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002868,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00179625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 393,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:38.283655+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          673,
+          415,
+          769,
+          436
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          686,
+          417,
+          725,
+          434
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "One person detected wearing a high-visibility vest in the central midground."
+  }
+}

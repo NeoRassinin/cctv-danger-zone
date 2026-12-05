@@ -1,0 +1,127 @@
+{
+  "image": "Camera_0002/Camera_0002_frame_000600.jpg",
+  "source_sha256": "bb107f2c6d6b0a13ab44a9007e08616b8cf1275fc3095f70a2c1638ad7b9be77",
+  "reviewed": false,
+  "cost_usd": 0.00245175,
+  "response": {
+    "id": "gen-1796473590-2JMhXeQoKUul04uzyG5A",
+    "object": "chat.completion",
+    "created": 1796473590,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"persons\": [\n    {\n      \"person_box\": [334, 437, 523, 483],\n      \"helmet_status\": \"absent\",\n      \"helmet_box\": [336, 450, 368, 467],\n      \"vest_status\": \"absent\",\n      \"vest_box\": [362, 436, 448, 481]\n    },\n    {\n      \"person_box\": [203, 568, 305, 592],\n      \"helmet_status\": \"absent\",\n      \"helmet_box\": [203, 574, 219, 584],\n      \"vest_status\": \"absent\",\n      \"vest_box\": [215, 569, 259, 590]\n    },\n    {\n      \"person_box\": [363, 354, 497, 396],\n      \"helmet_status\": \"unknown\",\n      \"helmet_box\": null,\n      \"vest_status\": \"present\",\n      \"vest_box\": [374, 355, 436, 395]\n    }\n  ],\n  \"needs_review\": false,\n  \"notes\": \"One partially visible worker detected near the left shelving rack wearing a hi-vis vest, one main person walking in aisle without PPE, and one distant figure down the aisle.\"\n}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqwBCqkBAVjVB3tjH7qItpoOKP5v0xMfeoF2cKOJzDPGzrDzvU9b9ltNJ6iA1I2YSaL5Z35uCHwhzXJxRXdCB3dPC6g+f+JC4UAQxPYhgvQ9gGWAEw9rT6ryqmk2k8r2J/ZVQLFjZh9vdhsOohJXSjJR1CFQ3ur4/7rYUVWBwGzS413KzxBF368Sei/Ek/dFo0Ge4hcIF2magaUflpXmX5sdjxVsjNcyA65IpCelGQ==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 368,
+      "total_tokens": 1797,
+      "cost": 0.00245175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00245175,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00138
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:26:35.183378+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          334,
+          437,
+          523,
+          483
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          336,
+          450,
+          368,
+          467
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          362,
+          436,
+          448,
+          481
+        ]
+      },
+      {
+        "person_box": [
+          203,
+          568,
+          305,
+          592
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          203,
+          574,
+          219,
+          584
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          215,
+          569,
+          259,
+          590
+        ]
+      },
+      {
+        "person_box": [
+          363,
+          354,
+          497,
+          396
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          374,
+          355,
+          436,
+          395
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "One partially visible worker detected near the left shelving rack wearing a hi-vis vest, one main person walking in aisle without PPE, and one distant figure down the aisle."
+  }
+}

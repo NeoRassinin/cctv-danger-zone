@@ -1,0 +1,148 @@
+{
+  "kind": "automatic_gemini_prelabels",
+  "verified_ground_truth": false,
+  "model": "google/gemini-3.8-flash",
+  "classes": {
+    "0": "person",
+    "1": "helmet",
+    "2": "no_helmet",
+    "3": "vest",
+    "4": "no_vest"
+  },
+  "bbox": "YOLO normalized cx,cy,w,h; raw boxes normalized yxyx 0..1000",
+  "prompt": "Annotate this warehouse CCTV image for object detection. Find ALL real people,\nincluding small/distant and partially occluded people. Do not label reflections,\nprinted people, machinery, racks, pallets, or guess invisible body parts.\nFor each person provide a tight box enclosing their VISIBLE extent (include helmet).\nhelmet_status: present only for a visible industrial hardhat; absent only when the\nhead is sufficiently visible to establish no hardhat; otherwise unknown.\nvest_status: present only for a visible high-visibility safety vest; absent only\nwhen the visible upper-body clothing clearly establishes no safety vest; otherwise unknown.\nFor helmet_box use a tight hardhat box when present, a tight visible head box when\nabsent, and null when unknown. For vest_box use a tight visible safety-vest box when\npresent, a visible upper-torso box (not the whole person) when absent, null when unknown.\nA missing detection is NOT proof of missing PPE. Be conservative on distant figures\nand occlusions, but still label the person. Do not infer identity or demographics.\nAll boxes are [ymin,xmin,ymax,xmax] on a 0..1000 scale relative to the FULL supplied\nimage, never pixels; ymin<ymax and xmin<xmax. Never swap x and y.\nneeds_review flags ambiguity, occlusions, tiny people, or uncertain localization.\nnotes: brief annotation issues only, no transcription of warehouse signs.\nReturn only the requested JSON. An image with no people has persons: [].",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "persons": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "person_box": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 1000
+              },
+              "minItems": 4,
+              "maxItems": 4
+            },
+            "helmet_status": {
+              "type": "string",
+              "enum": [
+                "present",
+                "absent",
+                "unknown"
+              ]
+            },
+            "helmet_box": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 1000
+                  },
+                  "minItems": 4,
+                  "maxItems": 4
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "vest_status": {
+              "type": "string",
+              "enum": [
+                "present",
+                "absent",
+                "unknown"
+              ]
+            },
+            "vest_box": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 1000
+                  },
+                  "minItems": 4,
+                  "maxItems": 4
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "person_box",
+            "helmet_status",
+            "helmet_box",
+            "vest_status",
+            "vest_box"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "needs_review": {
+        "type": "boolean"
+      },
+      "notes": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "persons",
+      "needs_review",
+      "notes"
+    ],
+    "additionalProperties": false
+  },
+  "completed": 386,
+  "expected": 386,
+  "cost_usd": 0.6687142499999996,
+  "objects": {
+    "person": 610,
+    "helmet": 203,
+    "vest": 348,
+    "no_helmet": 281,
+    "no_vest": 221
+  },
+  "all_images_require_human_review": true,
+  "unknown_policy": "Unknown PPE omitted from labels, preserved in raw JSON and review.csv",
+  "training_note": "Review labels before training; these are not validation/test ground truth",
+  "source_manifest": {
+    "purpose": "Images for manual annotation; not verified ground truth",
+    "sampling": "Nearest frame to t=k/sample_fps, starting at t=0; zero-based indices",
+    "image_format": "JPEG quality 95, original resolution, no resize or crop",
+    "videos": [
+      {
+        "video": "Camera_0000.mp4",
+        "source_sha256": "83ed232a2f5fe3031807ed19020e1a44fe386e89b68f9bea621797f1552c9cda",
+        "source_fps": 30.0,
+        "source_frames": 1800,
+        "sample_fps": 5.0,
+        "extracted_images": 300,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "video": "input.mp4",
+        "source_sha256": "7e911cf0355e25f13eea14f8131967ad896d34a194ae12f87efd64b8a2ca4da7",
+        "source_fps": 25.0,
+        "source_frames": 429,
+        "sample_fps": 5.0,
+        "extracted_images": 86,
+        "width": 898,
+        "height": 506
+      }
+    ],
+    "total_images": 386
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "image": "Camera_0001/Camera_0001_frame_000300.jpg",
+  "source_sha256": "3e7e25a437370523f3360228fce254b42455dec7dec8921e30fbb4884e011eb8",
+  "reviewed": false,
+  "cost_usd": 0.00180675,
+  "response": {
+    "id": "gen-1796473638-mCBrKOLawXM7mejyiqdy",
+    "object": "chat.completion",
+    "created": 1796473638,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[238,637,407,671],\"helmet_status\":\"absent\",\"helmet_box\":[238,651,262,664],\"vest_status\":\"absent\",\"vest_box\":[257,639,335,665]},{\"person_box\":[258, 715, 401, 749],\"helmet_status\":\"present\",\"helmet_box\":[258, 729, 281, 747],\"vest_status\":\"present\",\"vest_box\":[294, 718, 363, 742]}],\"needs_review\":false,\"notes\":\"One person standing clearly visible in aisle with no PPE, second person partially visible near racking wearing high-vis vest and yellow hardhat.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3t6E6Cze6ZEVOfWKWjIPHyzniI5E/DUMq//WUUT/m4sySPLuHxiyb5nFpJV8dBwMHSC4CsgDSA7Rlhjj/PYgkmCwzIsY1Rc8Z+0e2gdYpGHkMcNKSjlfqpjFqjeR5ETqg6u5SNL/E1XbGMOKWsY8fXdfRQ/fCNCBdssWw6VG2NvFR5oGxpfIndttJZB0c2P87q7wSfQWtGgCEIaLmOyoSWmC7nEGw4=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 196,
+      "total_tokens": 1625,
+      "cost": 0.00180675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00180675,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.000735
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:27:22.328482+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          238,
+          637,
+          407,
+          671
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          238,
+          651,
+          262,
+          664
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          257,
+          639,
+          335,
+          665
+        ]
+      },
+      {
+        "person_box": [
+          258,
+          715,
+          401,
+          749
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          258,
+          729,
+          281,
+          747
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          294,
+          718,
+          363,
+          742
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "One person standing clearly visible in aisle with no PPE, second person partially visible near racking wearing high-vis vest and yellow hardhat."
+  }
+}

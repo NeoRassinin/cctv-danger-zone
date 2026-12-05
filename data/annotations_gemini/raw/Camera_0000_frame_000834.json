@@ -1,0 +1,110 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_000834.jpg",
+  "source_sha256": "620b4c6991a4eb5ffe18faef8b88fe123bbdc615e4199c5d79b963798de09ef5",
+  "reviewed": false,
+  "cost_usd": 0.002088,
+  "response": {
+    "id": "gen-1796472967-vxmzgMiyDvVE8JUAG5Nv",
+    "object": "chat.completion",
+    "created": 1796472967,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"persons\": [\n    {\n      \"person_box\": [421, 359, 558, 424],\n      \"helmet_status\": \"present\",\n      \"helmet_box\": [421, 359, 467, 385],\n      \"vest_status\": \"present\",\n      \"vest_box\": [447, 372, 537, 423]\n    },\n    {\n      \"person_box\": [267, 354, 439, 401],\n      \"helmet_status\": \"absent\",\n      \"helmet_box\": [267, 357, 298, 372],\n      \"vest_status\": \"absent\",\n      \"vest_box\": [291, 356, 378, 396]\n    }\n  ],\n  \"needs_review\": false,\n  \"notes\": \"Two workers detected in warehouse aisle; one wearing yellow helmet and hi-vis vest, one wearing plain white t-shirt without helmet or vest.\"\n}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3sk2YX4xAKXKcv7vdgJSLDIIcf5SLkyVSMf6MVsB27Z0xY7sDxRx/aQqYXMdXqW3Luetz3BA2E0J9K8h+7v9M7/t9ohfnIb3TOVgtQ5hNMg6sfW81n4F+NP+G+kFBzgx+yFeQS+aNdmaPbch1+aIl8kAEa2XQWpY5R6IftDfw0HypVsLr1weWn8F9USMLvP947FxTL4xGznjdJNI1n1JofRd2hwoYI=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 271,
+      "total_tokens": 1700,
+      "cost": 0.002088,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002088,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00101625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:16:10.480630+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          421,
+          359,
+          558,
+          424
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          421,
+          359,
+          467,
+          385
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          447,
+          372,
+          537,
+          423
+        ]
+      },
+      {
+        "person_box": [
+          267,
+          354,
+          439,
+          401
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          267,
+          357,
+          298,
+          372
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          291,
+          356,
+          378,
+          396
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Two workers detected in warehouse aisle; one wearing yellow helmet and hi-vis vest, one wearing plain white t-shirt without helmet or vest."
+  }
+}

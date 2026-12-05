@@ -1,0 +1,132 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_000204.jpg",
+  "source_sha256": "f25faf7b05947389272f3a965a509c199237b556905c1ef615b6ca774f382ef3",
+  "reviewed": false,
+  "cost_usd": 0.00247425,
+  "response": {
+    "id": "gen-1796472890-LRc6eVzieuwkHLd4cN6G",
+    "object": "chat.completion",
+    "created": 1796472890,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"persons\": [\n    {\n      \"person_box\": [342, 368, 547, 423],\n      \"helmet_status\": \"present\",\n      \"helmet_box\": [345, 378, 378, 401],\n      \"vest_status\": \"present\",\n      \"vest_box\": [380, 374, 480, 415]\n    },\n    {\n      \"person_box\": [318, 439, 532, 484],\n      \"helmet_status\": \"absent\",\n      \"helmet_box\": [318, 444, 345, 463],\n      \"vest_status\": \"absent\",\n      \"vest_box\": [342, 448, 442, 479]\n    },\n    {\n      \"person_box\": [258, 372, 373, 407],\n      \"helmet_status\": \"absent\",\n      \"helmet_box\": [258, 379, 287, 394],\n      \"vest_status\": \"absent\",\n      \"vest_box\": [287, 374, 355, 407]\n    }\n  ],\n  \"needs_review\": false,\n  \"notes\": \"Three individuals observed on the warehouse floor; one wearing a yellow hardhat and safety vest, two without PPE.\"\n}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3utTZ8byUFTNVKDcGZ2rX7AKBOn/hZ4FJJ9IJzYXSLJY+eZkqw3FVEmTFVZHyW/y9GwV6luMgAhS2otCT46pe09JolCykONGAKyqUFgLFsSzIxZ2TaBjyf2VkFEtLKAupYAKnol45cKPDFdW51vaA6Ppjz/aqB8wjNkWjB6YLYAagstS5i6/uiQGJ+dCy3xJ3uKqI2JvoWhtXjOvC/+u5nTjTkbLJg=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 374,
+      "total_tokens": 1803,
+      "cost": 0.00247425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00247425,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0014025
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:14:54.261992+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          342,
+          368,
+          547,
+          423
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          345,
+          378,
+          378,
+          401
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          380,
+          374,
+          480,
+          415
+        ]
+      },
+      {
+        "person_box": [
+          318,
+          439,
+          532,
+          484
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          318,
+          444,
+          345,
+          463
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          342,
+          448,
+          442,
+          479
+        ]
+      },
+      {
+        "person_box": [
+          258,
+          372,
+          373,
+          407
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          258,
+          379,
+          287,
+          394
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          287,
+          374,
+          355,
+          407
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Three individuals observed on the warehouse floor; one wearing a yellow hardhat and safety vest, two without PPE."
+  }
+}

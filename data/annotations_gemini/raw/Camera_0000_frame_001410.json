@@ -1,0 +1,78 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001410.jpg",
+  "source_sha256": "0ccdbb85d75109b95fe6856a495a2eb9d9c1646ca79d14b4b621bf452edb80e8",
+  "reviewed": false,
+  "cost_usd": 0.004878,
+  "response": {
+    "id": "gen-1796473031-lss5l8aksyb95mz7Vy4a",
+    "object": "chat.completion",
+    "created": 1796473031,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[750,302,918,443],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"unknown\",\"vest_box\":null}],\"needs_review\":true,\"notes\":\"Operator of foreground warehouse vehicle is heavily occluded by equipment; only legs/limbs visible.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "ErgcCrUcAVjVB3sm/Zzk/mLSe0h8EwUgj9AQmkfQT/xMRizCGGX8RTxpijG/EpZ3pyP7A2UO4z0nlYOTPPT1cBtEWOZF5SSw6axiiZr+fJMutW9UNmAk8mp+QmR3l/duA3eT8UeOFk9gAgEsA8XT49Ci/sErF1k2tmFAptmuGXtRnKJgvtGB5xv6gOGVfpHg5OPnPQEXRb/6oJ02kNUwh9i7Dp/eCvPJC9fs7jZTwRdjRcdDWuyufhZTMHrzYhtaCTlwHPCQ96kxnMk/azxGRCT7ing1Vz8sqmOkId4twB5yhkgCqONiPDjP74FdpuITwCOoXq6vnPHC5/00z6ypi/Q8mA+pmoyizGuT5PkSy2OUAlSRJ+1QDJ4JpLrLZTwxoLsX8Ea68TZwpyAnPh5ssZs8cnTlHHQjfQYAdMx50U9jTGZ+bcD9TnpR6einopojFVxQKvzTOmKHlqN5VC2tb5SWDN5fLMAa38/WFOvtdPoQa0mh7lyB8KTMYbSgOvFpiDFOEiZMi8P7Ha35Tu/7C69snqJKr/MMvH88Tljl1cmcz18rrini+gcjCWMj1vht69zn09J5ELpdcd4cmMPEToJXUrtMk/lfc3zDm6pGtHLqKxYZd5azTX8iFt55rAzG9DFebQBjus1M5L2r/sRtKSA4s2KZPAReGc8hrNrTwexQ8IXY9U7ezoEO7RYUXjMbHl+Z6UbOsbQHL6aq/fzEy27roR38NovvUnx+rSnH/O7eWrbn+whQ0POH2rfstIBUob8b+0Oa5C0fAh0CLFqM9Ty8u6yzBqjabiNR9KUlefzdhTFyoaSVgA3lIke9hz9SKRKDAjvEYlJipeqQHpD+1dH12aF3HODuJaLvt6ujKEzu2rB6+r7q+Mt55AqGl2gRvB2lhR6azLzqplYYTKieE3YY6h5lprhLbUx8ADuZcsoWIkS2RBHfS1/th8hsud31ducSx955qN0ikppmoT/Y6P/z1ZKIzEKzqENEiDtQ2/weaCZP6gc5cA4D1TEDOduvwuLiUaZOdMiZ/E+41q7ldlY2//WQjdxB06lXfDCAMnZevT46AxyuHHl5Qo0cG4MJX8KmeDiEBPgioukeCOKurBikVYrB3msnEAU3gkbo98OaQA1tfIYOWoEnNvp0xaBfAfo9DPFiKkMmaudCIYLjQ+OyeeuO/+KfgAm6/dHhIaJq4AEKn5R6fItm8RyTMg1eEJZzLsRhwBOTWqGqR04ByQOWyjhaAr7tSYHI/3p16W/BZuJ+eYFqkA3wxriBg26y006UavSvqMyM4+VJPbEqoKWbIF3z+apVamx1sL6urcqENrgKLNbTEXRvDM984h/Mg6efXBRuO1iJwiUcLVg7B6Tc33f1kmORXudrkiMsYn2ZpJH/SCgKe78OrlYCDx3nc+V52DlCvcAys4gjvkcp6U46rqWKhR5FgnZoHZ1oHtTxrcn5j9Isw3LL1jqutJGP4TNAWasT9/kd1WZKoVRZJXYj1oE5CFxmKlKKtlcofxX9TewclrOrkYnlknzkBTV1lGZi/Uwe0Ee3a7av1ORahDnZy6Lpqwc0DGY1MpddfCYUmAfbE61gcTvuIDKXY1Jp/3vGOgztVN1xS4HVv+2HS5BlQKtokvawRLKrDFCDa/M7XmumN75QDkamzztBMFn5oFNUGoBsTxTOEFupKjUNOXjLxOCswRGn7wmOa7JylVpIC8NTFpdlf2cEti2lPd0dkrCZWwcR6Qd66Ogvlwri0JwevFo9Q7dy7+QtQHPIH1t4OJfJ9bhIN5jJ6xOC6JfD3YnaTEwEZJ5GwF9crZWEZOQOQ9qae7nop5WTX0DVP7cIvjEF6WfTrsLcvFQo7EBt4Ckr9SdlYAxVPQcxU46uF6AyioCbl7FeP14diaBu8uEaqqfzkM5pC+zf0PphuWAOIJIN7JtdlI2kVDo8FzHgGO3X5Y6Zf9irHEv1az/a4KI7kOsOm7duvZIs0Oan1+/idaEbTp0oiFcs2G8f/remzaa5/GJ9uBOrTkGpP8CNLPPdNnOyt7IuacvU4g4Gte41gbKTcLXHjU/Maf06+vxLU6ekmQNdp5uNffvssvgGGzleW4Bx/RhcdZiFy/uzjLTHvlqg2treiNM4cHcZXF+fQ+fecnVdF5Hab+jLhIvzZXO1m3L827iVSytWzvqnYWRgThNxEWXLoYA9LYY2U/f6liVjwFAFVByhXhfzIj89eT3NxKljAOCOSjtzrsfn00qOjslJaRGfFMHo/Y8liQdH4vbdoI+8P2tF7oclkF3CTRknIakzptfzIo2UyCug2DckkeFgKqwgZxVEsF3glLjQPBuVbYLbjCLrUiFVeEoUyNig7Jgy/et4yl60g6cXBtNCJekJ2GvHzssmxkxjFTNrR9jtcSq+3QJSnAtQj/VB8Bb8KW+ZrY/slajpeceDMxHxcfb5gAfCQSGzx01dTl5wmKQ3Gvg6dWUY/JlnGZTqQArjEItZ39bK/K/lY+TKRJsKJ8bm7arug0pYjLhen6g3CoJziCQ4w06O4wUPu6R7OfFAxe2XlL5aCMWbXmL9LL04n8rtxhCpeSyIxcbrK7DOGIIy9IkXrwsQ/LYGI5J03jHCcyL4+n8U+zNwO+mr0dHEZEvfIoA/PKaVIqlvLPl+dwA9q0H+Z640yrQKk/rvz7AgNSeFxZWL2hNtAbetnWgtq6ONB4NzO7CHKIcxa0/jaaGNUrMuUpGR4KiVVxz3B+7Nmualv6TQG0MUARZrRRBGSlPCtUGJ+vyaoqybtRqZM+m4PdG8T4RjERCATh8hi1xS7NU497cuD2GDA7GFJ2sjgD+X/VLD+j6tPCX8Ah/JSMaeQMmZga6ZOshpinaHtvpnG3woqO3/wgsAk06khtR0lL1lHbaPbeFy+A9CO8HifhOLKDAvdHaRDZACgDWS/zk5YOtl9Gj/GZAZ64ysnsBr6G0msnvS5S1TSBzboicPG5flbAaBH3z8lFdW0co/H0fMknsQ3aNo1+e/DZdqaM1sscie6mBB8NLVdTiDS1vOPz2v8367HcSKxupmEv14M+HR2pXET3UvcyHjqGKk/RVXxPvmhJX4JIIW2UU2BvEyCwFDPYVQjeAv87qcRkAZFJlrjvhnNmq749Sbqbrzlo+Bk0OJp8LIkC26Y3rFzLi0t3nW2GeBmAwHdxJrHRmqdPsxZOLlFT4+QqcgkuM5txin0KG4Y7gTiH+GCDEgj2T/KHf+LOsJf1+wKA1ss5KvuBY1QKs3jR2UhtFCcOGtZEJutkluw7JORMJnlsTBbF9dGWLwpjjjQosPxyTvhJACIH2Pi1EfL+Eept5+rNETKgzhRTr0GTz2AdrAi9hRxP5GlySlDV9vHWWrIp5Mo3/VgG3ERb1mOvfknuFmr3fr4DL4Z284LfvQbKqJYpDjZvPrLta1PEjGVZWy6ylsmpeB14lfTYSiK6Lp4/2khLifVbFnUBjDIS7BxxqkNn5uBIswdx8XyL3Awk2P5umjVarlEoxRrixB0CZrFiMBXSqOMYZ+kN0/PeAuoz2FlwEQ7ufERdmP/g4Q+ZrHzPrfhikGXsG7NePjDl012l/t9W+hQinY73QhyA7ugR5ubfS8eX5eN4oyAaj29m50ibr+UZvk8GrkRGyyTwaMTfSEILfOB1PUYDM0rNGw7lVH05oo5Hd1y0HjUNT4nOGoI0sBaYht1pFm4wZL4vtZ0SMrFDXIYM23mwahgti27vihxym2lrWylHf2X9oXd4L3xSwiTBNMKlEzjQVkeJT1FKk0QwhWaRMZe63b1LXkwVuEN8lwrU2yRLWk/pu35RW4q5Jg396zW3+XVYnfggn7/Vksj70VyFunqOYBNDXcrEKaR34HMe7bXtd4ebCY/v7dUlh8F//gpWQBSFRjfKxr6OcdpbIgfzzFteMQrimYhc84WI0lmZQwmsyfdaVYYhwrjh8R28Bax37UEmPJPuvsqarVluknm1CZpGXD2QbNL2cnGCKbcKWNUORgQR4GVET1soRGBpbRfU2qwSL28yDFPhb0SPUzxI4EyRoZK7zsnx3csHTYfuazFEnGAqNSn/qRdVWujTRs+3IpttlJo3Dwzw3X0Tq1rAf7u+9vq3dNTUPiO+pqIOgEgOEHb54Y6ffF9ilyEz5hM0LxD1AXHaJSKImIPS8ugFk3JJwUqPIEe4GydLQFPmVaBmmAEpJo44Fy/A85zQcSIZA7UzrmmhncSDt6PQaPrCcafvYSLf3DqVH66+VZqkTy0d3icJ4xCETJdTAZ+pAb0h2N9l4Iw1QhS0Xgu9+cHpjIGrbDBagTOtxGJKPnuyEyheNQdtMJWw93jA5+3Qq5jlwlHgclmseOsf+wkM1dqwq+aHvM557IaMwKoXrtZXpmZjrAOxNuVyGq203wHEiuLXx4U96TBRII8oOD7ILRSS0ZjnF6LQ08Q+u93uB/5/1apZMpq10aI7pKj/GLSQ6v57aFuCTov3Vb4kmV+eDxvjfQVI4tdpDcbNeityvnFhSlovAtO/SMv/JT+hQtNGiyF3LFjHLU+p8+ryzU2lvszyVke0KpQ5zsjK7//0qV0BMRljOtBXmO14XYgvQ7g/CZ9jpXAfP/umeKfY38YKMiNtWl9nuyRezc5YMuWNBZH8K08x8Zd1J2MV0+i45aYSbPWLfy8R9qV8RiCCAyjE3pDTOUJrE6BQ+vyNAprKoPftpxZhdBXbtnhqgb671NiTtVBqSLEkeF4vVfP1syHjMPoGkmvdRptlrCyxKcHT/nEEL+LONDqIFMvd0LwdU1Ew345cWiKB8+pPGRs81ebGX5pLKsLO48omSm5zEh8Ltb5yyDAbhv6PIzT5iYcO5gVQIxH/b1JXq5QnT3JJ228Q==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 1015,
+      "total_tokens": 2444,
+      "cost": 0.004878,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004878,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00380625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 939,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:17:20.758872+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          750,
+          302,
+          918,
+          443
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "unknown",
+        "vest_box": null
+      }
+    ],
+    "needs_review": true,
+    "notes": "Operator of foreground warehouse vehicle is heavily occluded by equipment; only legs/limbs visible."
+  }
+}

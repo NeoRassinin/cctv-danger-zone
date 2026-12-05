@@ -1,0 +1,88 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001404.jpg",
+  "source_sha256": "99016e368b0fb42af9b8f6ea4ad0c48ab55fecb2bfa9017706796a996ce726d4",
+  "reviewed": false,
+  "cost_usd": 0.00145425,
+  "response": {
+    "id": "gen-1796473031-cjuAKWEGx2mplxsEYgEP",
+    "object": "chat.completion",
+    "created": 1796473031,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[617,336,838,458],\"helmet_status\":\"absent\",\"helmet_box\":[622,348,674,385],\"vest_status\":\"absent\",\"vest_box\":[673,346,756,448]}],\"needs_review\":true,\"notes\":\"Operator largely occluded inside forklift cabin; bare head and dark shirt visible.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3suZozcsTg3Wz4uYDCZ8753S3TJTh4buFG12+E1c5PJhJnRVxpwHN3fTmA17klKm642mET1bLQUFs4j8YngAtuYzD3BiMg1aCNa1OZEW3FYhNXCrkGhl7wfMALPAo+FVUh4r74MBLAjfhvWYVH+fQcLm9OQKzwf9ydggteo0Oed8Fz5dS9Rozg9TQ4dhEhT5XQtd8yi/zuU4nm1Zx52kQz0aKufIv4=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 102,
+      "total_tokens": 1531,
+      "cost": 0.00145425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00145425,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0003825
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:17:14.344072+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          617,
+          336,
+          838,
+          458
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          622,
+          348,
+          674,
+          385
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          673,
+          346,
+          756,
+          448
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Operator largely occluded inside forklift cabin; bare head and dark shirt visible."
+  }
+}

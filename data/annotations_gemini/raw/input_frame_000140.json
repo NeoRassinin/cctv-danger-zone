@@ -1,0 +1,88 @@
+{
+  "image": "input/input_frame_000140.jpg",
+  "source_sha256": "18e611e97be8f4897b1ec342ff2aa9aa208ff6620d2f25a244c84ed28ed9c9bb",
+  "reviewed": false,
+  "cost_usd": 0.00162675,
+  "response": {
+    "id": "gen-1796473100-dABCF114Dl0JWA3ZYd77",
+    "object": "chat.completion",
+    "created": 1796473100,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"persons\": [\n    {\n      \"person_box\": [722, 63, 1000, 172],\n      \"helmet_status\": \"absent\",\n      \"helmet_box\": [722, 119, 755, 153],\n      \"vest_status\": \"present\",\n      \"vest_box\": [757, 85, 908, 140]\n    }\n  ],\n  \"needs_review\": false,\n  \"notes\": \"One clearly visible person walking in the foreground aisle; no other people detected.\"\n}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3vHZYVpDCZxAAMrga5kUAg7TutlvTLib5GTBV0dvBMw3SJRBgqTWC06fROBI8Y+zqRBf6VnRDVeACqVla3KSfze4ExqOz+6E3t1Y1VUqOxBJ26SuRdBWYNFP/xP/DgUna8Ysjqy7oGVWPpJcnLdNEvAlLB/uIopATqQHBP53nK7kO8d09ObszAQhfH2rpl1KqtxjMuGIO3wqR4GfqPcXwuhMEDJRl4=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 148,
+      "total_tokens": 1577,
+      "cost": 0.00162675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00162675,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.000555
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:22.842383+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          722,
+          63,
+          1000,
+          172
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          722,
+          119,
+          755,
+          153
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          757,
+          85,
+          908,
+          140
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "One clearly visible person walking in the foreground aisle; no other people detected."
+  }
+}

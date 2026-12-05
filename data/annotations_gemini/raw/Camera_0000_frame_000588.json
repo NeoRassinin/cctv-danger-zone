@@ -1,0 +1,110 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_000588.jpg",
+  "source_sha256": "c43df06c05ec9160906a8d6e01b6dcae65b913f9fe2543a784e413ccd17407b0",
+  "reviewed": false,
+  "cost_usd": 0.0018255,
+  "response": {
+    "id": "gen-1796472938-s7TkYvFphaqapmTuQBV1",
+    "object": "chat.completion",
+    "created": 1796472938,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[418,354,557,419],\"helmet_status\":\"present\",\"helmet_box\":[417,357,458,380],\"vest_status\":\"present\",\"vest_box\":[437, 363, 529, 417]},{\"person_box\":[294, 444, 497, 486],\"helmet_status\":\"absent\",\"helmet_box\":[294, 448, 326, 465],\"vest_status\":\"absent\",\"vest_box\":[322, 444, 416, 479]}],\"needs_review\":false,\"notes\":\"Two people detected: one worker in a yellow hardhat and safety vest bending over boxes, another standing in white shirt without hardhat or vest.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3sRx7bcAzoD3ETGo+WabZ5SVreb3tbz56DzPoaynQSkN2G7LLsJMCDodVgsGKFOmb4FXV4b56vXvE7qhp2tOHKcjeKk49a347eCJFxmvyMcokob/yqMNgwaDRuthnpOtEzdf+Oq4NXNQd/OduvrwL7qiCX07NiLhwac7/F+/pyVzs6bEpPwfwA7jWvg8ak0iuQEQzA/7AsEVXQQh3MRMcCllZ3zjGI=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 201,
+      "total_tokens": 1630,
+      "cost": 0.0018255,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0018255,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00075375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:15:41.712838+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          418,
+          354,
+          557,
+          419
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          417,
+          357,
+          458,
+          380
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          437,
+          363,
+          529,
+          417
+        ]
+      },
+      {
+        "person_box": [
+          294,
+          444,
+          497,
+          486
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          294,
+          448,
+          326,
+          465
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          322,
+          444,
+          416,
+          479
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Two people detected: one worker in a yellow hardhat and safety vest bending over boxes, another standing in white shirt without hardhat or vest."
+  }
+}

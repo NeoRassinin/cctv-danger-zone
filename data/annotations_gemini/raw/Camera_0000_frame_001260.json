@@ -1,0 +1,88 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001260.jpg",
+  "source_sha256": "1b2d6cb357d71108081c818ab077937054da162ba7ea352fe041d3ead8695d2e",
+  "reviewed": false,
+  "cost_usd": 0.00144675,
+  "response": {
+    "id": "gen-1796473013-8oneB9An2ddW2Wjp94LZ",
+    "object": "chat.completion",
+    "created": 1796473013,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[221,496,303,530],\"helmet_status\":\"absent\",\"helmet_box\":[221,499,248,514],\"vest_status\":\"absent\",\"vest_box\":[240,499,298,527]}],\"needs_review\":false,\"notes\":\"Person driving the forklift/pallet stacker in the middle aisle.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3u13HdPewjiu+xAffXYsDLoRTMBmjDwwO0wGtTkc1GlkC+HB+zZbxkMjFrAePwBo5wJUGRub+p/Glq67h0rd5GQCMvZW6JvpnAgAcJ6JjZUTS9SpP12VeO3ufRP7NX4JyVD2AJd+66dUm6m2QKY7Km/7MWrG0wI7gr6etyF6hkOuXoJoMBSIBmqH8qc4BMWlBtz/7LCJDZkG9Gv4jm9QqmVjfeF8gk=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 100,
+      "total_tokens": 1529,
+      "cost": 0.00144675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00144675,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.000375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:16:56.269493+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          221,
+          496,
+          303,
+          530
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          221,
+          499,
+          248,
+          514
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          240,
+          499,
+          298,
+          527
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Person driving the forklift/pallet stacker in the middle aisle."
+  }
+}

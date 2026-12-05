@@ -1,0 +1,83 @@
+{
+  "image": "input/input_frame_000230.jpg",
+  "source_sha256": "3424481099d0537945f5b3d279c8c07f80771a7fa24d2d9c47b7e057faef1e6c",
+  "reviewed": false,
+  "cost_usd": 0.00141675,
+  "response": {
+    "id": "gen-1796473110-JACSybKeZCH1mhdg6igh",
+    "object": "chat.completion",
+    "created": 1796473110,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[659,573,745,599],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[676,573,733,588]}],\"needs_review\":true,\"notes\":\"One distant/partially occluded person visible near the base of the storage racks around center-right.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3trQQH3X1DOKWvJ2wTOO4kJYqVOKhkg/Tl6cm+b0b8mUZCw3p3JbW561m1iWxmVLJPydkaqRVMV4jpyi4Gib+mRgqv5PEOeu7LRqKZ/sgIx2oF2Z2jpNisXjga1hFopXuKO1PreIRMzb/JhwG5uZlyCuL5P2qw2tk7IjFSV1w6wik18Q5DM1d8CxE8A/9vESJDKhBH7o59G68QD4pVrBtN/f8bjpyQ=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 92,
+      "total_tokens": 1521,
+      "cost": 0.00141675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00141675,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.000345
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:32.828044+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          659,
+          573,
+          745,
+          599
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          676,
+          573,
+          733,
+          588
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "One distant/partially occluded person visible near the base of the storage racks around center-right."
+  }
+}

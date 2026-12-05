@@ -1,0 +1,83 @@
+{
+  "image": "input/input_frame_000030.jpg",
+  "source_sha256": "050e9d563b64ed9e650c09fbbfb1268badbe9fae3e53a3b96ffb43e68dcaa615",
+  "reviewed": false,
+  "cost_usd": 0.00353925,
+  "response": {
+    "id": "gen-1796473085-jyv2ZvKn5YeDnVVT5iBq",
+    "object": "chat.completion",
+    "created": 1796473085,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[451,114,527,141],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[456,117,495,138]}],\"needs_review\":true,\"notes\":\"Distant worker visible inside equipment/ladder frame in the left aisle wearing high-visibility vest.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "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.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 658,
+      "total_tokens": 2087,
+      "cost": 0.00353925,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00353925,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0024675
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 568,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:11.844794+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          451,
+          114,
+          527,
+          141
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          456,
+          117,
+          495,
+          138
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Distant worker visible inside equipment/ladder frame in the left aisle wearing high-visibility vest."
+  }
+}

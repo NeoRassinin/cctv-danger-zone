@@ -1,0 +1,122 @@
+{
+  "image": "Camera_0002/Camera_0002_frame_000930.jpg",
+  "source_sha256": "49af75f1cb5c7eebff2162d29f7547bca2a8a87f46d53674de38ce97fdc3fcdb",
+  "reviewed": false,
+  "cost_usd": 0.0019605,
+  "response": {
+    "id": "gen-1796473599-AgoQnyXwQYCd1D093yBp",
+    "object": "chat.completion",
+    "created": 1796473599,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[224,570,329,599],\"helmet_status\":\"absent\",\"helmet_box\":[225,580,244,591],\"vest_status\":\"absent\",\"vest_box\":[240,571,296,596]},{\"person_box\":[355, 345, 497, 395],\"helmet_status\":\"absent\",\"helmet_box\":[357, 355, 379, 373],\"vest_status\":\"present\",\"vest_box\":[373, 352, 437, 393]},{\"person_box\":[186, 558, 273, 574],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"unknown\",\"vest_box\":null}],\"needs_review\":true,\"notes\":\"Distant and partially occluded person walking in aisle; partially occluded worker behind pallet rack.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3sgD0WHsKYkw2flZHH/B+ifJlR/+mL21U3Y5NJ30eBuAap4tHrLXoKOJCHo0DyKPuyhZfHdV+rq/e4M746Ze6agAtGmcEX0G+wJ/+fy+7zcrNEx8GWrgQ11+SoqB14nnpz5UIxcXBqrp2rZ++kIby47lyrIknLxKQB68chWolW+1zTqN+7rAocHmHdc5a3OmowHsqg4pG5tAfawWChkcp3dSvEJ5jE=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 237,
+      "total_tokens": 1666,
+      "cost": 0.0019605,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0019605,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00088875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:26:44.004592+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          224,
+          570,
+          329,
+          599
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          225,
+          580,
+          244,
+          591
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          240,
+          571,
+          296,
+          596
+        ]
+      },
+      {
+        "person_box": [
+          355,
+          345,
+          497,
+          395
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          357,
+          355,
+          379,
+          373
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          373,
+          352,
+          437,
+          393
+        ]
+      },
+      {
+        "person_box": [
+          186,
+          558,
+          273,
+          574
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "unknown",
+        "vest_box": null
+      }
+    ],
+    "needs_review": true,
+    "notes": "Distant and partially occluded person walking in aisle; partially occluded worker behind pallet rack."
+  }
+}

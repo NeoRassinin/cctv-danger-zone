@@ -1,0 +1,105 @@
+{
+  "image": "input/input_frame_000010.jpg",
+  "source_sha256": "c18a5599f6a6c8fbd03b94e2882df0437e46358fa464d7dd09ab599eceabb8d0",
+  "reviewed": false,
+  "cost_usd": 0.0017505,
+  "response": {
+    "id": "gen-1796473082-nKv32cTfGuo0kR4wfUma",
+    "object": "chat.completion",
+    "created": 1796473082,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[658,646,826,688],\"helmet_status\":\"absent\",\"helmet_box\":[657,654,680,670],\"vest_status\":\"present\",\"vest_box\":[680,651,743,680]},{\"person_box\":[530,601,607,624],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[540,604,577,622]}],\"needs_review\":false,\"notes\":\"Annotated two warehouse workers: one walking on the floor wearing a high-vis vest and no hardhat, one partially visible on the raised rack platform wearing high-vis gear.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3sN6scK3BMEpBpohLjXOSR9JSonuPNdvyim0FMgW38KKGQm4LOHxGJ+34GPW+WBRr5FjcxZDDHxRJNjf+jds+YkN4j/x4kq9zu8yGhX7NAnS4znt0U5aZcO3ySCuHFAwuT9YhSM0QkdEwJnZh9xfMUVao1244bAVKu0jOE72JGnl0KXBWQpvB3gIImHoeFCq3tiI3jEGEXOQ+IVYyKsR+910520Yh4=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 181,
+      "total_tokens": 1610,
+      "cost": 0.0017505,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0017505,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00067875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:05.164030+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          658,
+          646,
+          826,
+          688
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          657,
+          654,
+          680,
+          670
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          680,
+          651,
+          743,
+          680
+        ]
+      },
+      {
+        "person_box": [
+          530,
+          601,
+          607,
+          624
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          540,
+          604,
+          577,
+          622
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Annotated two warehouse workers: one walking on the floor wearing a high-vis vest and no hardhat, one partially visible on the raised rack platform wearing high-vis gear."
+  }
+}

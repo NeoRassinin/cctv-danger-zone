@@ -1,0 +1,83 @@
+{
+  "image": "input/input_frame_000270.jpg",
+  "source_sha256": "1d54cf90650dd8752b205801ebfa4f46c0f5350da2fbd01e090833ad4fa718ec",
+  "reviewed": false,
+  "cost_usd": 0.0014205,
+  "response": {
+    "id": "gen-1796473118-Vr0IGJNT969K6b2UUnMv",
+    "object": "chat.completion",
+    "created": 1796473118,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[676,501,720,528],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[677,503,718,526]}],\"needs_review\":true,\"notes\":\"Distant worker visible behind palettes/boxes near center aisle wearing high-vis green clothing, heavily occluded.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3uYnxEUJxh+031TGbEd507j7ocsZ07S2bABdO+jvLrNEadP5j1OfOZnHFd6jmQgKHUep10EtfFHRTgJABdFVX2VHl5TQ/5QiqwNqY4IAjcsNAFpZhjmwHxhlQ2xnr41a3rN5JJfusYxZnOr1M5MCY3bCbGtIyKUwsTXwtFfS04MXsKHSADL2mHMRh9qBqkEj2Ye4mHoZEtzfM4gQrpRjGwGfYu33r8=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 93,
+      "total_tokens": 1522,
+      "cost": 0.0014205,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0014205,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00034875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:40.457933+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          676,
+          501,
+          720,
+          528
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          677,
+          503,
+          718,
+          526
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Distant worker visible behind palettes/boxes near center aisle wearing high-vis green clothing, heavily occluded."
+  }
+}

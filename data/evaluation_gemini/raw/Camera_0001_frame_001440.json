@@ -1,0 +1,65 @@
+{
+  "image": "Camera_0001/Camera_0001_frame_001440.jpg",
+  "source_sha256": "f3be644f64a0b4bb36eba70fff1d5f5f3b0be8f0f6757f9f4cd1c31fad9fc82d",
+  "reviewed": false,
+  "cost_usd": 0.0029805,
+  "response": {
+    "id": "gen-1796473670-DwzkyAoqL1p5v9csz15E",
+    "object": "chat.completion",
+    "created": 1796473670,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"persons\": [],\n  \"needs_review\": false,\n  \"notes\": \"No people visible in the scene; forklift in background appears unoccupied or operator is obscured.\"\n}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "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.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 509,
+      "total_tokens": 1938,
+      "cost": 0.0029805,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0029805,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00190875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 468,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:27:57.796387+00:00",
+  "annotation": {
+    "persons": [],
+    "needs_review": false,
+    "notes": "No people visible in the scene; forklift in background appears unoccupied or operator is obscured."
+  }
+}

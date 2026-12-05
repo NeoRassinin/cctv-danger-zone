@@ -1,0 +1,100 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001146.jpg",
+  "source_sha256": "9aaa4f095fc7911550754ed955faf6f3613e176d07853d141d24be143b5f95d2",
+  "reviewed": false,
+  "cost_usd": 0.00162675,
+  "response": {
+    "id": "gen-1796472999-56sdhjt5tTcPYSRwmZu8",
+    "object": "chat.completion",
+    "created": 1796472999,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[371,349,571,416],\"helmet_status\":\"present\",\"helmet_box\":[370,364,402,387],\"vest_status\":\"present\",\"vest_box\":[425,372,509,413]},{\"person_box\":[167, 502, 237, 529],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"unknown\",\"vest_box\":null}],\"needs_review\":true,\"notes\":\"Forklift driver at distant center is heavily occluded and dark; PPE undetermined.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqwBCqkBAVjVB3vLfTlvT5PRe3JVG40DmXsqryclIJFgM/2l+a5SC+huL4D9uPA8tJFRQ1Mg+NhfaxgAs3CdGoFR7w2QvBqVD4i+Cqxy90pZN5aXwQ8428cel8s1dtF7MY2CcuT06pLM5mPYAGmo6UMVNVZdePZUlbnnFnsO46IaBUuZH4fTcXWL/89+DGQGjEm6QEUGrAYqR4Rd70KwuiTnbXAarWWfNnpAnXYXiw==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 148,
+      "total_tokens": 1577,
+      "cost": 0.00162675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00162675,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.000555
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:16:42.413500+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          371,
+          349,
+          571,
+          416
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          370,
+          364,
+          402,
+          387
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          425,
+          372,
+          509,
+          413
+        ]
+      },
+      {
+        "person_box": [
+          167,
+          502,
+          237,
+          529
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "unknown",
+        "vest_box": null
+      }
+    ],
+    "needs_review": true,
+    "notes": "Forklift driver at distant center is heavily occluded and dark; PPE undetermined."
+  }
+}

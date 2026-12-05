@@ -1,0 +1,83 @@
+{
+  "image": "input/input_frame_000275.jpg",
+  "source_sha256": "7ba8730eaa712aa60ad2513a19b2fe6500d0d75842e67bc7267bcdc55d3999f5",
+  "reviewed": false,
+  "cost_usd": 0.00142425,
+  "response": {
+    "id": "gen-1796473118-4pAO7vUaokEvCu6AmENA",
+    "object": "chat.completion",
+    "created": 1796473118,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[659,498,722,525],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[676, 500, 715, 521]}],\"needs_review\":false,\"notes\":\"One person visible in distance behind boxes wearing a high-visibility vest; head/helmet details obscured.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqwBCqkBAVjVB3tZEHHIlXOIGOn2WJWvg94OVCEmEh2/fm5zVC+lrEyiFjVK66w7nsSTFXhIOSjvYc+dOYTWrSsbV0JhfKozEfooTRVnN6RFjgxIIBKejbFywpaVH3Ks12Sflgw8z6y9Dpb+u6xF98+z2D059pL7PcWAFJhZRs/BdcpPeajxMLrZCpHeWF64TfLcjopGoVdHTdVfD+am5iT9IEYORR18YOrZUvlncQ==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 94,
+      "total_tokens": 1523,
+      "cost": 0.00142425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00142425,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0003525
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:41.070789+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          659,
+          498,
+          722,
+          525
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          676,
+          500,
+          715,
+          521
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "One person visible in distance behind boxes wearing a high-visibility vest; head/helmet details obscured."
+  }
+}

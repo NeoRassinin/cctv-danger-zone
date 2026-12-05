@@ -1,0 +1,78 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001230.jpg",
+  "source_sha256": "c69ad64032ae3869bbf33e5672f14497401e8aa78459c3620bd9c853a5f28339",
+  "reviewed": false,
+  "cost_usd": 0.001353,
+  "response": {
+    "id": "gen-1796473010-3TDkl9V2a125MHwSeRaF",
+    "object": "chat.completion",
+    "created": 1796473010,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[195,502,282,536],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"unknown\",\"vest_box\":null}],\"needs_review\":true,\"notes\":\"Person driving the forklift is partially occluded and poorly resolved; PPE cannot be conclusively determined.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3u+StV5/jJVfIGECM3nu+//jQI3jmVY/VwQs1HS0FXf4Wa2RVKQkOz6KJ3MLD52MYOvUaTUn9xUK7HWeBN14EIGAPB2D0cOSNgoZC7FagXk045nNJUqZlT2TDb6FVWgNQ86MeryVh6NK4VU8iMPOILSpvsCRxILMD3gQNYLIllnRhMOgWzumIdwbHrJ0FnJF3epioO88NEstoEtHbCuVbJlHJ7PRjo=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 75,
+      "total_tokens": 1504,
+      "cost": 0.001353,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001353,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00028125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:16:52.512321+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          195,
+          502,
+          282,
+          536
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "unknown",
+        "vest_box": null
+      }
+    ],
+    "needs_review": true,
+    "notes": "Person driving the forklift is partially occluded and poorly resolved; PPE cannot be conclusively determined."
+  }
+}

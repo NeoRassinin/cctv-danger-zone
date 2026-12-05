@@ -1,0 +1,105 @@
+{
+  "image": "input/input_frame_000360.jpg",
+  "source_sha256": "b5539022817b8323e58cb503bcbd9e1f6457dddecda2699bc00514b062724710",
+  "reviewed": false,
+  "cost_usd": 0.00170175,
+  "response": {
+    "id": "gen-1796473130-C9z9j0iOWlFxhScNcQ0h",
+    "object": "chat.completion",
+    "created": 1796473130,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[684,403,767,430],\"helmet_status\":\"absent\",\"helmet_box\":[684,411,708,423],\"vest_status\":\"present\",\"vest_box\":[716,408,765,427]},{\"person_box\":[662,86, 706, 110],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[667, 88, 704, 108]}],\"needs_review\":true,\"notes\":\"Distant worker partially occluded behind machinery/shelving; forklift operator in far-left background.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3vw6MLrr8HeX8TfSk6bgzmIK4sDxnAQiNIVaDDGcmcwHU/a99CKudFUlAfzCTDMtaeDJ/Nw8eGCms+K2qHC3ijacATKaNzsqe7RMiWi8NHNay73OZaIR9PDIw+njEvho/ppVlGCmXO8nMciMwWEqStE/hY7dza6JnVq+bJ+xAr/qqQgLVasSW6tFJXIDXetAqS5iQX9NHg/9wpeRsJ2jQmQT6mi0Q4=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 168,
+      "total_tokens": 1597,
+      "cost": 0.00170175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00170175,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00063
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:53.473700+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          684,
+          403,
+          767,
+          430
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          684,
+          411,
+          708,
+          423
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          716,
+          408,
+          765,
+          427
+        ]
+      },
+      {
+        "person_box": [
+          662,
+          86,
+          706,
+          110
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          667,
+          88,
+          704,
+          108
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Distant worker partially occluded behind machinery/shelving; forklift operator in far-left background."
+  }
+}

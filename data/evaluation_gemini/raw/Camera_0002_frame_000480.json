@@ -1,0 +1,127 @@
+{
+  "image": "Camera_0002/Camera_0002_frame_000480.jpg",
+  "source_sha256": "43bb9509c018353848449640021f3d3f26cfe307cb09870c817c73010c7a1ddd",
+  "reviewed": false,
+  "cost_usd": 0.002043,
+  "response": {
+    "id": "gen-1796473586-VitBqN2YLJruJ59ASHaP",
+    "object": "chat.completion",
+    "created": 1796473586,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[334,429,528,474],\"helmet_status\":\"absent\",\"helmet_box\":[336,451,365,468],\"vest_status\":\"absent\",\"vest_box\":[360,432,442,472]},{\"person_box\":[203, 567, 307, 591],\"helmet_status\":\"absent\",\"helmet_box\":[203, 574, 219, 584],\"vest_status\":\"absent\",\"vest_box\":[217, 568, 258, 589]},{\"person_box\":[369, 349, 497, 396],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[375, 355, 431, 393]}],\"needs_review\":false,\"notes\":\"Annotated foreground worker in white shirt, background worker, and occluded worker wearing high-vis vest behind rack.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqwBCqkBAVjVB3vbFqxcNMJx2Aivfm8Df7Uo3S9jOfWUxUsELpghDMnqWGucSXXIXCD9xao1vtjNn2XjMetg/ltjZchLzCaXcWE+wgVMLMli3mOkIdCHqajI8cMspCpyTfWbUJ5FcrY4aXP/22DZyjb4WFVpLimMUI5FZA0az5c62tS+esiygassH27CF/I3r6qaMx0aqgDU7kUm6D6D7x2QLnVDD2ZeAiYhiwcYfw==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 259,
+      "total_tokens": 1688,
+      "cost": 0.002043,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002043,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00097125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:26:30.700607+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          334,
+          429,
+          528,
+          474
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          336,
+          451,
+          365,
+          468
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          360,
+          432,
+          442,
+          472
+        ]
+      },
+      {
+        "person_box": [
+          203,
+          567,
+          307,
+          591
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          203,
+          574,
+          219,
+          584
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          217,
+          568,
+          258,
+          589
+        ]
+      },
+      {
+        "person_box": [
+          369,
+          349,
+          497,
+          396
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          375,
+          355,
+          431,
+          393
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Annotated foreground worker in white shirt, background worker, and occluded worker wearing high-vis vest behind rack."
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_000432.jpg",
+  "source_sha256": "18a8742b2831a71662bf2aab85b44b3dfede0e0a51e456b003e1f3af5f070ab8",
+  "reviewed": false,
+  "cost_usd": 0.00182175,
+  "response": {
+    "id": "gen-1796472919-ZgLtWsJHXCdDDDBhQzif",
+    "object": "chat.completion",
+    "created": 1796472919,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[445,339,573, 417],\"helmet_status\":\"present\",\"helmet_box\":[444,342,488,365],\"vest_status\":\"present\",\"vest_box\":[463, 363, 532, 407]},{\"person_box\":[298, 442, 502, 486],\"helmet_status\":\"absent\",\"helmet_box\":[298, 449, 329, 467],\"vest_status\":\"absent\",\"vest_box\":[324, 442, 419, 477]}],\"needs_review\":false,\"notes\":\"Two people visible in aisle: one wearing yellow hardhat and safety vest bent over cardboard boxes, one standing in white shirt without PPE.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqwBCqkBAVjVB3u3l4ZzUL74Qep2d8EgrMvnecxuDVeviV8ddFVmC4qo3cMnGnhJfvwZFChGrlJuSSQKBD/qMUXXNb8npgFkMESxeD9PmeTKye0fAzo5d2Gw9tV02gCSZdmi+dKIpI2aJleWsgqjqToXlQETj8d503DTazg04Jkc53ad1uxkFuBMd0/9sEbbfbwQV9p1wISONwBav7OfWbPXh+VpkFIZLxhJflD0Qg==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 200,
+      "total_tokens": 1629,
+      "cost": 0.00182175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00182175,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00075
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:15:23.595129+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          445,
+          339,
+          573,
+          417
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          444,
+          342,
+          488,
+          365
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          463,
+          363,
+          532,
+          407
+        ]
+      },
+      {
+        "person_box": [
+          298,
+          442,
+          502,
+          486
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          298,
+          449,
+          329,
+          467
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          324,
+          442,
+          419,
+          477
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Two people visible in aisle: one wearing yellow hardhat and safety vest bent over cardboard boxes, one standing in white shirt without PPE."
+  }
+}

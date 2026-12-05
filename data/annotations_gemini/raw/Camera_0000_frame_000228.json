@@ -1,0 +1,132 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_000228.jpg",
+  "source_sha256": "60cee64069d356d4af7080b4b61b6932c8c9d95f31273e4c8b3d8ef9bfa4b426",
+  "reviewed": false,
+  "cost_usd": 0.00211425,
+  "response": {
+    "id": "gen-1796472893-i66eFaqX0Dg1zqoDBsy1",
+    "object": "chat.completion",
+    "created": 1796472893,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[322,357,515,406],\"helmet_status\":\"present\",\"helmet_box\":[322,364,350,382],\"vest_status\":\"present\",\"vest_box\":[356, 360, 442, 401]},{\"person_box\":[314, 437, 532, 484],\"helmet_status\":\"absent\",\"helmet_box\":[314, 447, 345, 463],\"vest_status\":\"absent\",\"vest_box\":[341, 446, 442, 480]},{\"person_box\":[258, 373, 440, 410],\"helmet_status\":\"absent\",\"helmet_box\":[258, 379, 287, 393],\"vest_status\":\"absent\",\"vest_box\":[285, 374, 353, 407]}],\"needs_review\":false,\"notes\":\"Three people observed in the warehouse aisle; one wearing yellow helmet and high-visibility vest, two without PPE.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqwBCqkBAVjVB3uBzmr246mvPpG8WyiG3u0SPleRt1UqlPoIZcvHGXjIh03U/usFZIf40qdY4JG7jjYggVi3eGnysXCjiR68Fq1ALV41olDQMVmSkCtLbq9hTm6VDLQ3c+5cSRR/HkUJkiiBoRAqiEFcNbl3aUTokTwFKKRRPcn7xTkC33mt/Ul/rrWG+ui2GQVojhyEJBe3D79qQ1+8Wvy/4F3H652Q0UMhTtrXQg==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 278,
+      "total_tokens": 1707,
+      "cost": 0.00211425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00211425,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0010425
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:14:56.679457+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          322,
+          357,
+          515,
+          406
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          322,
+          364,
+          350,
+          382
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          356,
+          360,
+          442,
+          401
+        ]
+      },
+      {
+        "person_box": [
+          314,
+          437,
+          532,
+          484
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          314,
+          447,
+          345,
+          463
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          341,
+          446,
+          442,
+          480
+        ]
+      },
+      {
+        "person_box": [
+          258,
+          373,
+          440,
+          410
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          258,
+          379,
+          287,
+          393
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          285,
+          374,
+          353,
+          407
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Three people observed in the warehouse aisle; one wearing yellow helmet and high-visibility vest, two without PPE."
+  }
+}

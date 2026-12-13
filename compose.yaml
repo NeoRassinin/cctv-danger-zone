@@ -1,0 +1,18 @@
+services:
+  inference:
+    build: .
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      MODEL_IMGSZ: "640"
+      TORCH_THREADS: "8"
+      MAX_INFLIGHT: "2"
+      API_TOKEN: "${API_TOKEN:-}"
+    init: true
+    restart: unless-stopped
+    mem_limit: 4g
+    cpus: 8.0
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m
+    stop_grace_period: 30s

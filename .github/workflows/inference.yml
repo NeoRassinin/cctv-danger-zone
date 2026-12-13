@@ -1,0 +1,25 @@
+name: Inference checks
+on:
+  push:
+    branches: [hw_4, main]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+      - run: pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -r requirements-test.txt ruff==0.17.3
+      - run: ruff check service tests scripts/load_test.py
+      - run: ruff format --check service tests scripts/load_test.py
+      - run: python -m pytest tests -q --junitxml=reports/inference/junit.xml
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: inference-tests
+          path: reports/inference/junit.xml

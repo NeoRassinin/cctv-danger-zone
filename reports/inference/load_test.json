@@ -1,0 +1,171 @@
+{
+  "date_utc": "2026-12-13T13:06:22Z",
+  "method": "Real HTTP, closed loop, persistent connections, 50ms backoff after rejection",
+  "seconds_per_stage": 12.0,
+  "ready": {
+    "status": "ready",
+    "model_sha256": "81245bfa72aa207cee402591948d27929cef22ceccedbd7c3500ecafe74c98bc",
+    "device": "cpu",
+    "imgsz": 640,
+    "threads": 8,
+    "max_inflight": 2,
+    "authentication": false
+  },
+  "inputs": [
+    {
+      "video": "Camera_0001.mp4",
+      "second": 0,
+      "bytes": 441652,
+      "sha256": "d7c70b3cfde19a18ca64dc8cfc04e09644e581a80e2828383112e7493eea49c6"
+    },
+    {
+      "video": "Camera_0001.mp4",
+      "second": 10,
+      "bytes": 473753,
+      "sha256": "3e7e25a437370523f3360228fce254b42455dec7dec8921e30fbb4884e011eb8"
+    },
+    {
+      "video": "Camera_0001.mp4",
+      "second": 20,
+      "bytes": 482541,
+      "sha256": "8afdba7f7e5e0ea5e3bb99c4ce9f8087c66cb9adb913f855a2ac0660c57ab255"
+    },
+    {
+      "video": "Camera_0001.mp4",
+      "second": 30,
+      "bytes": 481033,
+      "sha256": "06ffc430e754a7ea07883fc410a7502289bc15e2b40b4086017437424e4cb798"
+    },
+    {
+      "video": "Camera_0001.mp4",
+      "second": 40,
+      "bytes": 487352,
+      "sha256": "5c5b7939526d1ea4819ea763103c75f0d34ab51a45b34afa80d0d27e0010a572"
+    },
+    {
+      "video": "input.mp4",
+      "second": 0,
+      "bytes": 208101,
+      "sha256": "37598251b1e68c503f319779b569fcf31f0ae1b84a417eff688dd2cdda8678c8"
+    },
+    {
+      "video": "input.mp4",
+      "second": 4,
+      "bytes": 211474,
+      "sha256": "90895715cba3928361d9456dc6a2f3140fd49a6cd327fa74a6fdf60479fa2caa"
+    },
+    {
+      "video": "input.mp4",
+      "second": 8,
+      "bytes": 211951,
+      "sha256": "43763e9bec0ee87d2a2975c1d82230269a7ff769f4847a744f30920deba39ed5"
+    },
+    {
+      "video": "input.mp4",
+      "second": 12,
+      "bytes": 215691,
+      "sha256": "53e9ae2c734c23354d825daef9f741593c65951adb63e8f614de86fe413e4614"
+    },
+    {
+      "video": "input.mp4",
+      "second": 16,
+      "bytes": 216366,
+      "sha256": "e3cc3915a21bd78c5f250751bf8d70b1d03bcd2273ca042fa922b47d6ec6064d"
+    }
+  ],
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 191 Stepping 2, GenuineIntel",
+  "logical_cores": 16,
+  "python": "3.13.7",
+  "server_command": [
+    "-m",
+    "uvicorn",
+    "service.main:app",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "63857",
+    "--workers",
+    "1",
+    "--limit-concurrency",
+    "32",
+    "--timeout-keep-alive",
+    "5",
+    "--no-access-log"
+  ],
+  "stages": [
+    {
+      "concurrency": 1,
+      "duration_s": 12.057654400006868,
+      "requests": 41,
+      "ok": 41,
+      "rejected_429": 0,
+      "unexpected_errors": 0,
+      "successful_rps": 3.4003296694236522,
+      "total_rps": 3.4003296694236522,
+      "p50_ms": 276.28719998756424,
+      "p95_ms": 302.7748999884352,
+      "p99_ms": 386.9140199793038
+    },
+    {
+      "concurrency": 2,
+      "duration_s": 12.299459100002423,
+      "requests": 43,
+      "ok": 43,
+      "rejected_429": 0,
+      "unexpected_errors": 0,
+      "successful_rps": 3.496088701981336,
+      "total_rps": 3.496088701981336,
+      "p50_ms": 539.4459000090137,
+      "p95_ms": 580.4109199933009,
+      "p99_ms": 669.5119079988217
+    },
+    {
+      "concurrency": 4,
+      "duration_s": 12.66490979999071,
+      "requests": 476,
+      "ok": 40,
+      "rejected_429": 436,
+      "unexpected_errors": 0,
+      "successful_rps": 3.158332797603449,
+      "total_rps": 37.58416029148105,
+      "p50_ms": 568.9330000022892,
+      "p95_ms": 809.9959699829922,
+      "p99_ms": 926.7150189803215
+    },
+    {
+      "concurrency": 8,
+      "duration_s": 12.571540900011314,
+      "requests": 1278,
+      "ok": 35,
+      "rejected_429": 1243,
+      "unexpected_errors": 0,
+      "successful_rps": 2.784066032825658,
+      "total_rps": 101.65818257003403,
+      "p50_ms": 626.4635999978054,
+      "p95_ms": 811.0746300080785,
+      "p99_ms": 1047.2927879955382
+    }
+  ],
+  "rss_peak_mb": 885.65234375,
+  "health_p95_ms": 3.2780900044599535,
+  "health_failures": 0,
+  "recovery_statuses": [
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200
+  ],
+  "server_metrics": "# TYPE cctv_requests_total counter\ncctv_requests_total{result=\"ok\"} 173\ncctv_requests_total{result=\"rejected\"} 1679\ncctv_requests_total{result=\"failed\"} 0\n# TYPE cctv_inflight gauge\ncctv_inflight 0\n",
+  "limitations": [
+    "Local Windows CPU process; not Docker or a production host",
+    "640px service load metrics do not establish 960px detection accuracy",
+    "Short closed-loop test; not a soak test or SLA proof"
+  ]
+}

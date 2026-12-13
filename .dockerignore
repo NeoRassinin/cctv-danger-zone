@@ -1,0 +1,11 @@
+*
+!requirements-*.txt
+!service/
+!service/**
+!scripts/
+!scripts/annotate.py
+!models/
+!models/ppe_finetuned.pt
+!reports/
+!reports/training/
+!reports/training/training_run.json

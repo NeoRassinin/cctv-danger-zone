@@ -1,0 +1,102 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "objects": [
+    {
+      "label": "no_vest",
+      "confidence": 0.899991,
+      "bbox": [
+        1244.46,
+        278.38,
+        1305.16,
+        360.56
+      ],
+      "person_index": 0
+    },
+    {
+      "label": "vest",
+      "confidence": 0.804531,
+      "bbox": [
+        1305.14,
+        274.65,
+        1350.74,
+        342.32
+      ],
+      "person_index": 1
+    },
+    {
+      "label": "person",
+      "confidence": 0.724169,
+      "bbox": [
+        1240.47,
+        249.29,
+        1308.75,
+        435.02
+      ],
+      "helmet": "unknown",
+      "vest": "absent",
+      "head_visibility": "unknown",
+      "torso_visibility": "model_evidence"
+    },
+    {
+      "label": "person",
+      "confidence": 0.689088,
+      "bbox": [
+        1295.98,
+        243.2,
+        1361.32,
+        407.53
+      ],
+      "helmet": "unknown",
+      "vest": "present",
+      "head_visibility": "unknown",
+      "torso_visibility": "model_evidence"
+    },
+    {
+      "label": "vest",
+      "confidence": 0.549742,
+      "bbox": [
+        1301.04,
+        261.9,
+        1352.05,
+        353.85
+      ],
+      "person_index": 1
+    }
+  ],
+  "people": [
+    {
+      "label": "person",
+      "confidence": 0.724169,
+      "bbox": [
+        1240.47,
+        249.29,
+        1308.75,
+        435.02
+      ],
+      "helmet": "unknown",
+      "vest": "absent",
+      "head_visibility": "unknown",
+      "torso_visibility": "model_evidence"
+    },
+    {
+      "label": "person",
+      "confidence": 0.689088,
+      "bbox": [
+        1295.98,
+        243.2,
+        1361.32,
+        407.53
+      ],
+      "helmet": "unknown",
+      "vest": "present",
+      "head_visibility": "unknown",
+      "torso_visibility": "model_evidence"
+    }
+  ],
+  "model_sha256": "81245bfa72aa207cee402591948d27929cef22ceccedbd7c3500ecafe74c98bc",
+  "processing_ms": 295.953,
+  "bbox_format": "xyxy, original-image pixels",
+  "scope": "single frame; PPE observations, not confirmed violation events",
+  "request_ms": 300.568
+}

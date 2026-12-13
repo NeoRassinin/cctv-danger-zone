@@ -17,3 +17,5 @@ data/evaluation_frames/
 data/evaluation_inspection/
 data/training_dataset/
 reports/training/artifacts/
+reports/inference/artifacts/
+.pytest_cache/

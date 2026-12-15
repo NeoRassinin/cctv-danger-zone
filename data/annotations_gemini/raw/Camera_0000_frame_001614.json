@@ -1,0 +1,65 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001614.jpg",
+  "source_sha256": "c094b1b88621814a3d62c863a0fe0e9e994a187a08d500f7ad84b7c88ff302ab",
+  "reviewed": false,
+  "cost_usd": 0.00168675,
+  "response": {
+    "id": "gen-1796473059-wPzMiCsXrol9er70MyS4",
+    "object": "chat.completion",
+    "created": 1796473059,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[],\"needs_review\":false,\"notes\":\"No people visible in the frame; parked forklift in the distance appears unoccupied.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EuUFCuIFAVjVB3sojy8jXqk7H15hlLCSYOY2eqmZjcGYVlS9bCyG3mWWH7QET08UhByZgj6qGiaeY9vbIC1NedNsSey5Dpno1NO27GJRtOG0SdsZsSQYYBZg67ZEKkU25HZ40gDqXoEVMYSLSQlGuI/3+UyCkD8GHBb1mA7aOK0XOplM/sdfPGdEQY6J4XZNC2j/k+SZaBOfSio7E/Q69eMYdZcuux1j1AZS5VEVEt+NpuIifJAEwV7ApmctYgzeIVbfJ2i7IHPxFRCY5nKGr85TX85xgZTWLaJ6BDWH2mgAnUAwpboCJ/i2sxOeR5sWuXLPBYc8Scv7f231K45N8GT30wOZL8IH2U/2d5F8AtOSURfDuzMcLZ+he2zAc49KOEwBcs8DARbJ4enRHHdffV+EVPENbKBDpi4E8BcoaVxTNZ0/HR3kLibif7mS+GCrtWb3Z2d9fY8DCb0bItx4Fymej+Ql3nrx1kth3IgPfPVLENJsKIcisCCyLRxUsHlJse+D4Z1Mmwfj53oz83FyM3JCSAufr6xHuKJFRG1nHBJV7TxTueVVE8aAa+HR3khthFPk8EosPHruxgvWv6ql+iCHPXpFMJbxnSNi10C7Qb2iZG4ARze1lhpVY33hDCZgIecyjlEoNZ3KxPxYYypxbVKHymLMn+N+7ZqlVe/LlkIGojKy80ss+c0dzsHhe6Xy071zWvffBPxcsmF6lWkfFAk1z/J7P6ZkRtjs20rXGYL54X1jGN1tfkpFD+n3UfeAMj+RKKkfWWXNsCu4UGT88JRk1+d+yeSXADKVFHP39rcCxmb9McrYUdZdaedTtDlxjwJF6OqbP2AKWS/V8cM28XqQBHUQUv8j1Mf50u/IXZCFweRMnHWj8ngYtmxywEkvWejUGeIY6NC/7ziswOxsP6dbiGlHsVz78W9ZAh0X8xx+ckDO3Zj1Qf09jPmvjEYW3AYXaUMQRsjRXZesONaQ/VE2uV2eR+HF.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 164,
+      "total_tokens": 1593,
+      "cost": 0.00168675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00168675,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.000615
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 136,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:17:42.594176+00:00",
+  "annotation": {
+    "persons": [],
+    "needs_review": false,
+    "notes": "No people visible in the frame; parked forklift in the distance appears unoccupied."
+  }
+}

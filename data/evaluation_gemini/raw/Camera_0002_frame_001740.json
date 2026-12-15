@@ -1,0 +1,132 @@
+{
+  "image": "Camera_0002/Camera_0002_frame_001740.jpg",
+  "source_sha256": "81f6fe4f62b148ea92dc522beb7b30fce77b0a5dcb04e5c4e2625930eab3290e",
+  "reviewed": false,
+  "cost_usd": 0.0020655,
+  "response": {
+    "id": "gen-1796473627-KCf8qIpNHUt6EBhLmKIw",
+    "object": "chat.completion",
+    "created": 1796473627,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[183,548,272,567],\"helmet_status\":\"present\",\"helmet_box\":[184,554,197,562],\"vest_status\":\"present\",\"vest_box\":[202,551,237,565]},{\"person_box\":[204,572,311,595],\"helmet_status\":\"absent\",\"helmet_box\":[204,583,219,594],\"vest_status\":\"absent\",\"vest_box\":[214,576,260,594]},{\"person_box\":[208, 584, 321, 604],\"helmet_status\":\"absent\",\"helmet_box\":[209, 589, 230, 600],\"vest_status\":\"absent\",\"vest_box\":[226, 587, 281, 602]}],\"needs_review\":false,\"notes\":\"Distant figures visible down warehouse aisle; one wearing yellow hardhat and safety vest, two without PPE.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3vD2hpFBZQbZf9cUF9pwNhb0NpoEGfm1kop+AGLunofdp/EdDTLvF18kSvuTEjvbiJWp8CxVQgLNT0zlH/bPV+mvyOLkObVbCigpvrMNw5vjLZN3OC4NIJkDlIo7TCx5Ah8WsjciILQqjz83eE3ZFspTKYNYKCu65s355nD0BHqZo55K3wFCxAQvenvVZgBUbi1JYsXmjSqYFxL1d5hYwlT92CizO8=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 265,
+      "total_tokens": 1694,
+      "cost": 0.0020655,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0020655,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00099375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:27:10.950296+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          183,
+          548,
+          272,
+          567
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          184,
+          554,
+          197,
+          562
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          202,
+          551,
+          237,
+          565
+        ]
+      },
+      {
+        "person_box": [
+          204,
+          572,
+          311,
+          595
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          204,
+          583,
+          219,
+          594
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          214,
+          576,
+          260,
+          594
+        ]
+      },
+      {
+        "person_box": [
+          208,
+          584,
+          321,
+          604
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          209,
+          589,
+          230,
+          600
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          226,
+          587,
+          281,
+          602
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Distant figures visible down warehouse aisle; one wearing yellow hardhat and safety vest, two without PPE."
+  }
+}

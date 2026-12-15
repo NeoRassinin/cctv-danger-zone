@@ -1,0 +1,132 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_000264.jpg",
+  "source_sha256": "c535d48326987d064b89a90ebe74b3c6f7b5c23cbeb9a7f0d22445246c3d4105",
+  "reviewed": false,
+  "cost_usd": 0.00212175,
+  "response": {
+    "id": "gen-1796472899-jocr5VG4oc8lFUPMDoUZ",
+    "object": "chat.completion",
+    "created": 1796472899,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[314,439,531,485],\"helmet_status\":\"absent\",\"helmet_box\":[314,449,348,467],\"vest_status\":\"absent\",\"vest_box\":[344,446,442,481]},{\"person_box\":[260, 351, 442, 404],\"helmet_status\":\"absent\",\"helmet_box\":[260, 352, 287, 368],\"vest_status\":\"absent\",\"vest_box\":[288, 358, 357, 386]},{\"person_box\":[317, 318, 427, 362],\"helmet_status\":\"present\",\"helmet_box\":[315, 324, 342, 343],\"vest_status\":\"present\",\"vest_box\":[351, 320, 426, 359]}],\"needs_review\":false,\"notes\":\"Three visible people in warehouse aisle: one standing with handheld device, one walking, one standing behind shelving rack wearing yellow helmet and vest.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3sPVTFg12RSOwM2pZsXM1gQkG4L0ISBIaRp2IaywAbnSlnP/LQi6cvN9aHJz7/QUbmXujq4TOYCuhKDVsQTHXmmWLLfzFU1WgAUOawfzCw1HgiJssMZ5dUCFH4oQ1qB//wFkNg4TIy2Bgy7UH5AWcZS1gErfxJko6m+YXMHpbLEzcMnFinjTRurxZuIGbzMfQ/MHjfO1OUR0Q3wwreVDEHVCHZIStA=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 280,
+      "total_tokens": 1709,
+      "cost": 0.00212175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00212175,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00105
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:15:03.052169+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          314,
+          439,
+          531,
+          485
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          314,
+          449,
+          348,
+          467
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          344,
+          446,
+          442,
+          481
+        ]
+      },
+      {
+        "person_box": [
+          260,
+          351,
+          442,
+          404
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          260,
+          352,
+          287,
+          368
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          288,
+          358,
+          357,
+          386
+        ]
+      },
+      {
+        "person_box": [
+          317,
+          318,
+          427,
+          362
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          315,
+          324,
+          342,
+          343
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          351,
+          320,
+          426,
+          359
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Three visible people in warehouse aisle: one standing with handheld device, one walking, one standing behind shelving rack wearing yellow helmet and vest."
+  }
+}

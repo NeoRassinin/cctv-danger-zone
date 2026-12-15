@@ -1,0 +1,122 @@
+{
+  "image": "input/input_frame_000285.jpg",
+  "source_sha256": "c0c454ba77974e9641d643a6a9422354f18232d85a3d060bb4d0f095865c32f8",
+  "reviewed": false,
+  "cost_usd": 0.001968,
+  "response": {
+    "id": "gen-1796473120-DFzm8uTKkPissbOhfN3z",
+    "object": "chat.completion",
+    "created": 1796473120,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[650,360,779,384],\"helmet_status\":\"absent\",\"helmet_box\":[651,364,668,377],\"vest_status\":\"present\",\"vest_box\":[668, 361,714, 381]},{\"person_box\":[667, 574, 747, 600],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[673, 576, 731, 597]},{\"person_box\":[652, 97, 729, 130],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[661, 107, 688, 126]}],\"needs_review\":true,\"notes\":\"Distant workers partially occluded by warehouse racks, machinery, and pallets; heads are tiny or partially obscured.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3vkIMqM3wABpStD9T4In203vbjNbpI2s1IK+ykadp8AI3I0l238+FXDcZ6fyBUFqtT6d69VcLDjpjku8d6xGST4S9i2FbcoYuL8d8Tzok1ppvvX8dwjQHf0/B3O7Qe/EqUzzgNAxD4nDgHhR5zWKccArMxoV8zoum9qgOhdAXD2tHLpBxODHKryNE4+FtTFgNoWAenp2EBXZgaD35OH8oCv7VfWWqY=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 239,
+      "total_tokens": 1668,
+      "cost": 0.001968,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001968,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00089625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:43.087786+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          650,
+          360,
+          779,
+          384
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          651,
+          364,
+          668,
+          377
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          668,
+          361,
+          714,
+          381
+        ]
+      },
+      {
+        "person_box": [
+          667,
+          574,
+          747,
+          600
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          673,
+          576,
+          731,
+          597
+        ]
+      },
+      {
+        "person_box": [
+          652,
+          97,
+          729,
+          130
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          661,
+          107,
+          688,
+          126
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Distant workers partially occluded by warehouse racks, machinery, and pallets; heads are tiny or partially obscured."
+  }
+}

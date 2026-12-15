@@ -1,0 +1,65 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001560.jpg",
+  "source_sha256": "5ad7b94ddd82ba86b39c73a373292c71b7459b404f10188332c07f7aee95435a",
+  "reviewed": false,
+  "cost_usd": 0.0011505,
+  "response": {
+    "id": "gen-1796473052-n8dn7YZJSLo30ANE2lCi",
+    "object": "chat.completion",
+    "created": 1796473052,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[],\"needs_review\":false,\"notes\":\"No people visible in the warehouse aisle.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqwBCqkBAVjVB3s5Y3GxFHdbuLJi9AIn73SEnGPQ3tXEWOLalIhKl+8hnCfsqNSik83rMcPnQ3a/vDwpZij0S6MnN9sNlK5b18TkQWJypffQNi+dTdFndsQHALLeOP8mcY8VGpBxlrqbwEDnsm7l4nSqApSbmDVlkO+rFjehVibRBKGzm9p+csFq2qC//S4MU8B1EF0hPRLv425wLf6Zn4ES3pl4Q0EFQ9Gav0nyvA==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 21,
+      "total_tokens": 1450,
+      "cost": 0.0011505,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0011505,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 7.875e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:17:34.444237+00:00",
+  "annotation": {
+    "persons": [],
+    "needs_review": false,
+    "notes": "No people visible in the warehouse aisle."
+  }
+}

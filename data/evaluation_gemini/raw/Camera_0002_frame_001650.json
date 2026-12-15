@@ -1,0 +1,127 @@
+{
+  "image": "Camera_0002/Camera_0002_frame_001650.jpg",
+  "source_sha256": "011a99c891687d5afee9b81fcb0594cc031f38610ebe6aff66613dce49c36177",
+  "reviewed": false,
+  "cost_usd": 0.00240675,
+  "response": {
+    "id": "gen-1796473623-pmml3vCjtNTq8zPdiWKM",
+    "object": "chat.completion",
+    "created": 1796473623,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"persons\": [\n    {\n      \"person_box\": [188, 544, 276, 563],\n      \"helmet_status\": \"present\",\n      \"helmet_box\": [187, 547, 203, 558],\n      \"vest_status\": \"present\",\n      \"vest_box\": [203, 546, 240, 560]\n    },\n    {\n      \"person_box\": [206, 571, 311, 595],\n      \"helmet_status\": \"absent\",\n      \"helmet_box\": [207, 578, 226, 591],\n      \"vest_status\": \"absent\",\n      \"vest_box\": [217, 574, 258, 593]\n    },\n    {\n      \"person_box\": [211, 584, 319, 602],\n      \"helmet_status\": \"unknown\",\n      \"helmet_box\": null,\n      \"vest_status\": \"absent\",\n      \"vest_box\": [223, 587, 276, 601]\n    }\n  ],\n  \"needs_review\": false,\n  \"notes\": \"Distant people in the central aisle; one wearing yellow PPE, two others standing near racks without hi-vis vests.\"\n}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3sxUI46a67n0EaufqPLvveyiTqwGu9B1dszsh4fZIOOIlZssAo+eFcbrI865PG3OTApHkeauX/ect1NuQA3fHaRXY/MoxniYPTz1LEtiNvmobbLb4td9Yg7uuFl6nlJoK7u9hiHIMgRewehGhgVO7uFdid2JxzWwdL+E2WSMEptWgSRjzVYz1CK4WQorfNsDjHABgZ9toq+lv/rwcjz7eEagFJhWiw=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 356,
+      "total_tokens": 1785,
+      "cost": 0.00240675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00240675,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.001335
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:27:07.202261+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          188,
+          544,
+          276,
+          563
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          187,
+          547,
+          203,
+          558
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          203,
+          546,
+          240,
+          560
+        ]
+      },
+      {
+        "person_box": [
+          206,
+          571,
+          311,
+          595
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          207,
+          578,
+          226,
+          591
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          217,
+          574,
+          258,
+          593
+        ]
+      },
+      {
+        "person_box": [
+          211,
+          584,
+          319,
+          602
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "absent",
+        "vest_box": [
+          223,
+          587,
+          276,
+          601
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Distant people in the central aisle; one wearing yellow PPE, two others standing near racks without hi-vis vests."
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001278.jpg",
+  "source_sha256": "27844c8e7727636deac582f3627c63e98c8c66bc166f2a8a202440c8dc94b8c5",
+  "reviewed": false,
+  "cost_usd": 0.00131925,
+  "response": {
+    "id": "gen-1796473014-EWf4uUEFv7JI7kwcdCBw",
+    "object": "chat.completion",
+    "created": 1796473014,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[243,493,331,529],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"unknown\",\"vest_box\":null}],\"needs_review\":true,\"notes\":\"Forklift driver heavily occluded inside cabin cage\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3udomye0zsld1XguWcqM4WwNbvuftmNHR4MpNS/5hKCMjdRy6RMb5uzWI8MMJD+eqJeFgpWXu/EB/2tSoxXev0Qq9omJ4T0PW1JeUJOm9a/qQ1tabgAjOKCp+n4iDCcImms5Kl+0vlO3tJm9H+KuOLMKfa4ZuhgmoOATGzDp9TamNMDzOjT+qKfMdS5xgtkzVnrF7T45P+ryLfg5cHLPGNbWj1CFzs=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 66,
+      "total_tokens": 1495,
+      "cost": 0.00131925,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00131925,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0002475
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:16:58.130807+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          243,
+          493,
+          331,
+          529
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "unknown",
+        "vest_box": null
+      }
+    ],
+    "needs_review": true,
+    "notes": "Forklift driver heavily occluded inside cabin cage"
+  }
+}

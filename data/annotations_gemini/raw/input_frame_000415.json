@@ -1,0 +1,105 @@
+{
+  "image": "input/input_frame_000415.jpg",
+  "source_sha256": "8f0c04de503931362ee03895d551a3aa91b20203ce6064eb31befb45da8bf58b",
+  "reviewed": false,
+  "cost_usd": 0.001848,
+  "response": {
+    "id": "gen-1796473139-EVKLTHFSQl2PLcUZ91aJ",
+    "object": "chat.completion",
+    "created": 1796473139,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\": [{\"person_box\": [722, 359, 936, 439], \"helmet_status\": \"absent\", \"helmet_box\": [735, 363, 764, 381], \"vest_status\": \"present\", \"vest_box\": [728, 370, 807, 431]}, {\"person_box\": [711, 960, 992, 1000], \"helmet_status\": \"unknown\", \"helmet_box\": null, \"vest_status\": \"present\", \"vest_box\": [722, 983, 874, 1000]}], \"needs_review\": false, \"notes\": \"One worker bending down near roll container wearing safety vest; one partially visible worker cut off at right edge wearing safety vest.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3sRjYive+YtfJIfHrE0VZt0R99bDaHx/+MonJ1guI/TRa6+ebIuOVfqsJMB0FDpgPnjJop6ctRdIzl7RQEEOVD/9xfar0tOMIDi9oyLTl0Gsbd9vPpTlZHbDMmNwvqZzjxoRx+zWB8ROWMmfSB+uO3/35ATLHauEXYjgRDWlhzAyQikrXE0pieq9thhgKwcXswEgThXx6H0/t9QlEmW0RCtDuEX54E=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 207,
+      "total_tokens": 1636,
+      "cost": 0.001848,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001848,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00077625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:19:01.721458+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          722,
+          359,
+          936,
+          439
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          735,
+          363,
+          764,
+          381
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          728,
+          370,
+          807,
+          431
+        ]
+      },
+      {
+        "person_box": [
+          711,
+          960,
+          992,
+          1000
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          722,
+          983,
+          874,
+          1000
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "One worker bending down near roll container wearing safety vest; one partially visible worker cut off at right edge wearing safety vest."
+  }
+}

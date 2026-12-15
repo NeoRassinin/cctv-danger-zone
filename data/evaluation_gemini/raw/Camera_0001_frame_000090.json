@@ -1,0 +1,110 @@
+{
+  "image": "Camera_0001/Camera_0001_frame_000090.jpg",
+  "source_sha256": "d47d990ebb93b1a6a35f7dfb19ae77e740b4181e67a3c73f6bf6482b8ca157ff",
+  "reviewed": false,
+  "cost_usd": 0.00206175,
+  "response": {
+    "id": "gen-1796473631-IpxnnEIaK1Z4SEdh8t33",
+    "object": "chat.completion",
+    "created": 1796473631,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"persons\": [\n    {\n      \"person_box\": [233, 638, 403, 676],\n      \"helmet_status\": \"absent\",\n      \"helmet_box\": [234, 655, 260, 670],\n      \"vest_status\": \"absent\",\n      \"vest_box\": [254, 642, 332, 668]\n    },\n    {\n      \"person_box\": [236, 671, 373, 712],\n      \"helmet_status\": \"present\",\n      \"helmet_box\": [236, 690, 258, 707],\n      \"vest_status\": \"present\",\n      \"vest_box\": [263, 678, 318, 708]\n    }\n  ],\n  \"needs_review\": false,\n  \"notes\": \"Two workers detected in aisle; one wearing high-vis vest and hardhat, the other without PPE.\"\n}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqwBCqkBAVjVB3udjO70/s3I3FkaMyrLmRSW3G9Ve2bHHuvxu/3dYEOQdJSPRkporRWVzYwxe3m/VOT/rr3kGWSCpXEMOLsYg7V7qPqjIMc3un2uTctWavKraV2YV2SPQfDGxwXs3gV/Zc8e/Hpuks+kWEXyV+4dc5ZePhLgVPoVKy76ILN8dw53zyVPt8+9n8t+jI0O2nSIL3wHw5yKqB70M5gstz06e/f67NzprQ==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 264,
+      "total_tokens": 1693,
+      "cost": 0.00206175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00206175,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00099
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:27:15.564469+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          233,
+          638,
+          403,
+          676
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          234,
+          655,
+          260,
+          670
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          254,
+          642,
+          332,
+          668
+        ]
+      },
+      {
+        "person_box": [
+          236,
+          671,
+          373,
+          712
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          236,
+          690,
+          258,
+          707
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          263,
+          678,
+          318,
+          708
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Two workers detected in aisle; one wearing high-vis vest and hardhat, the other without PPE."
+  }
+}

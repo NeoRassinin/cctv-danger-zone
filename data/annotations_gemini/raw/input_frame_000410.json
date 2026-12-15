@@ -1,0 +1,110 @@
+{
+  "image": "input/input_frame_000410.jpg",
+  "source_sha256": "0eb1ea87c9bbe798026c0a286348f4a8de0acdb6745f1b426eb067949bf1c319",
+  "reviewed": false,
+  "cost_usd": 0.0018705,
+  "response": {
+    "id": "gen-1796473138-tdJbVcJI26T3abebnS4g",
+    "object": "chat.completion",
+    "created": 1796473138,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\": [{\"person_box\": [662, 94, 986, 204], \"helmet_status\": \"absent\", \"helmet_box\": [661, 148, 706, 172], \"vest_status\": \"present\", \"vest_box\": [693, 137, 850, 203]}, {\"person_box\": [719, 369, 937, 434], \"helmet_status\": \"absent\", \"helmet_box\": [722, 372, 747, 393], \"vest_status\": \"present\", \"vest_box\": [723, 375, 808, 431]}], \"needs_review\": false, \"notes\": \"Two workers visible wearing high-visibility green vests without hardhats.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqwBCqkBAVjVB3u5XBA+VgfJ2hVpyQnh0CElNfcFycuvqc7uMbiVXFEFt+YD2reINc5A3y8zfWfO7myJZv+l3VXWZLqdR+AdLveCRmqGPP6oPCj8FC6moT8KupPgz0tmiYrGnv/6NlH6TfTTsC/jWWHY8O0Xv9cf3zHqOqaBr9RvKTn2yNYBuaZeMukqCNmDE6e3vxiUiVidJZ3v4tZ+wGosKTvFtzOpIFDiunoFBA==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 213,
+      "total_tokens": 1642,
+      "cost": 0.0018705,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0018705,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00079875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:19:01.461582+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          662,
+          94,
+          986,
+          204
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          661,
+          148,
+          706,
+          172
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          693,
+          137,
+          850,
+          203
+        ]
+      },
+      {
+        "person_box": [
+          719,
+          369,
+          937,
+          434
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          722,
+          372,
+          747,
+          393
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          723,
+          375,
+          808,
+          431
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Two workers visible wearing high-visibility green vests without hardhats."
+  }
+}

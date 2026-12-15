@@ -1,0 +1,88 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001056.jpg",
+  "source_sha256": "c8bdad92bccb54ef19a3d9d81873c52507b0df27d596ae9ff6e8b3b6c0d0de9b",
+  "reviewed": false,
+  "cost_usd": 0.001473,
+  "response": {
+    "id": "gen-1796472990-1YJQgPR1v6wMtNbh29Qz",
+    "object": "chat.completion",
+    "created": 1796472990,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[393,348,568,414],\"helmet_status\":\"present\",\"helmet_box\":[392, 351, 421, 374],\"vest_status\":\"present\",\"vest_box\":[439, 364, 528, 413]}],\"needs_review\":false,\"notes\":\"One clearly visible worker handling boxes in the aisle with hardhat and safety vest.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3vlc9dr6zbPH0QqRsXAE8E/kLU/IJ7cGk7u7tKKB7UpnnK/nhOuwml414WPv5QVg6OvaD1SZMOf/rPlD/qySS14RpOKg5IE0HPi2zYXGxSND+nr5kbNRSJ5i0A2twYCv/WV6f6veRCqAdy5Ui80WKvG5V+XqOSznyo1iSjaBWlLQ/oOppgkIziAnu6kqHu000P8E/CCynj1sZvB/gGXhAEoVkhNgB8=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 107,
+      "total_tokens": 1536,
+      "cost": 0.001473,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001473,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00040125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:16:33.310505+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          393,
+          348,
+          568,
+          414
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          392,
+          351,
+          421,
+          374
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          439,
+          364,
+          528,
+          413
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "One clearly visible worker handling boxes in the aisle with hardhat and safety vest."
+  }
+}

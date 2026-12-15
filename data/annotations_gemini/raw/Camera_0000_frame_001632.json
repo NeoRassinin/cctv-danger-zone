@@ -1,0 +1,65 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001632.jpg",
+  "source_sha256": "b4479b6ecc3cafcb2da30f99111ee66e575ad6e2854aa19252880612ecae4669",
+  "reviewed": false,
+  "cost_usd": 0.0014205,
+  "response": {
+    "id": "gen-1796473062-lYZlaaC9XYZZDWcwwlPe",
+    "object": "chat.completion",
+    "created": 1796473062,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[],\"needs_review\":false,\"notes\":\"No people detected in this image.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EosECogEAVjVB3uxRsXXJSBtEqfsK1UwCzvTtKYUdSy6WcSX3e5Pu8855yxMbexdAHE5qAlLZ0SysCKP5nVXYSgpcyfwQ9MKnhjfoOlRkld++s1/TERvsK5sQCxPe7nSVMNxR/Eb++GdO375r1yh7kywpKcFh+EvG0lbCng4AKzetdS7vD2utI42cIz9TE6PmFVVyl3jIRNskP9Vr1El2umdU7hUuWHUwGvLYWJZnqVrKVZpJ2AyZVXsx2xwRfQmciMk2zgfxDhmSOydSTKWEYAHWYR/y4b4Quhe/gjIl1hWaYcaCC7BZW3h6Dbd2G1k5OT8giQpw70EYeL1durLXSjNeVGKdeQ2q5TL9PklYhIfrgQUyVStSucAvrrL+7Yt4XTNCgTM/WJd7ucOqZuuLYUTOus20H9egNrpoetuxZtT71MSNxZIEiWt67MjCXu7HVIukXiOwnvOexqyDokrX3MBujvz/pbXA4Wr9qeOCM1u0Paw95sGPSdajnP0/GRgxlT0Hd6o2nZrOsrzFb5vhBM3rfJb1HX0zH7cINw4YrNDesnXJofAj/m4BtCspd2izivSWGVdxCC6lDv2v8+7uZ5tFP/O1xHdwAmacIByDRry7fR9NCJjOwOD1Qeq1xK6Tk0CD9hRovVy8hiwL3eq2OwlMWWhFQGzJduz09YuT6KDnTvqHGV+pFQidTMEqg==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 93,
+      "total_tokens": 1522,
+      "cost": 0.0014205,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0014205,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00034875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 73,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:17:45.120880+00:00",
+  "annotation": {
+    "persons": [],
+    "needs_review": false,
+    "notes": "No people detected in this image."
+  }
+}

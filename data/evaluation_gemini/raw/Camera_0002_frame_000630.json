@@ -1,0 +1,127 @@
+{
+  "image": "Camera_0002/Camera_0002_frame_000630.jpg",
+  "source_sha256": "ac101d056e82caf3404bf4864e009219528b477e072125d65720f25e97f896cd",
+  "reviewed": false,
+  "cost_usd": 0.002043,
+  "response": {
+    "id": "gen-1796473591-QyQj79tkpAPuJGNC3Z3V",
+    "object": "chat.completion",
+    "created": 1796473591,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[334,443,524,484],\"helmet_status\":\"absent\",\"helmet_box\":[334,456,364,472],\"vest_status\":\"absent\",\"vest_box\":[360,444,444,483]},{\"person_box\":[204, 567, 307, 591],\"helmet_status\":\"absent\",\"helmet_box\":[204, 574, 218, 584],\"vest_status\":\"absent\",\"vest_box\":[216, 568, 258, 589]},{\"person_box\":[356, 350, 497, 396],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[371, 355, 428, 394]}],\"needs_review\":false,\"notes\":\"Distant and partially occluded individuals labeled; one wearing a high-visibility vest partially hidden behind rack uprights.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3vBYSAN8pUQ0fNjfOsi9ld27UnocWfoErrEMy9mnEjnMUsLGvzAc6sbY29W/xdgqZeU8KY47saWBC8zHHSSI4p5Q9OVutBH/O6dpVFISwztjH/rjVG5ZkGRQzPow569GPo3u1qqoeUoqHioL87K0sX8O0ZFWQuZ3uaevqdB2TTOhQAMDr2Dpq/kdktsDdL2yoW2aw0LQ8LAtzRxNUJgAdUdCgfUPYE=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 259,
+      "total_tokens": 1688,
+      "cost": 0.002043,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002043,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00097125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:26:34.720599+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          334,
+          443,
+          524,
+          484
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          334,
+          456,
+          364,
+          472
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          360,
+          444,
+          444,
+          483
+        ]
+      },
+      {
+        "person_box": [
+          204,
+          567,
+          307,
+          591
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          204,
+          574,
+          218,
+          584
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          216,
+          568,
+          258,
+          589
+        ]
+      },
+      {
+        "person_box": [
+          356,
+          350,
+          497,
+          396
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          371,
+          355,
+          428,
+          394
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Distant and partially occluded individuals labeled; one wearing a high-visibility vest partially hidden behind rack uprights."
+  }
+}

@@ -1,0 +1,1 @@
+"""Warehouse PPE inference service."""

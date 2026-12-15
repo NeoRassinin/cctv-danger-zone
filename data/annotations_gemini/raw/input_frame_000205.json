@@ -1,0 +1,83 @@
+{
+  "image": "input/input_frame_000205.jpg",
+  "source_sha256": "29404904a5cb7b1828cc0d8283386fce5135ac33558f452136bfd9aa8ecf1509",
+  "reviewed": false,
+  "cost_usd": 0.005613,
+  "response": {
+    "id": "gen-1796473107-j8ChHFnHnnIAplAr163H",
+    "object": "chat.completion",
+    "created": 1796473107,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"persons\": [\n    {\n      \"person_box\": [665, 388, 752, 408],\n      \"helmet_status\": \"unknown\",\n      \"helmet_box\": null,\n      \"vest_status\": \"present\",\n      \"vest_box\": [673, 392, 706, 405]\n    }\n  ],\n  \"needs_review\": true,\n  \"notes\": \"Distant worker in high-visibility clothing partially occluded behind warehouse racking; helmet status unclear at this resolution.\"\n}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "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.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 1211,
+      "total_tokens": 2640,
+      "cost": 0.005613,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005613,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00454125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1073,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:37.691095+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          665,
+          388,
+          752,
+          408
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          673,
+          392,
+          706,
+          405
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Distant worker in high-visibility clothing partially occluded behind warehouse racking; helmet status unclear at this resolution."
+  }
+}

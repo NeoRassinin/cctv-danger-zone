@@ -1,0 +1,88 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_000888.jpg",
+  "source_sha256": "748a366d22deff4b1bedaca9fd700199a1121524c60d37e35a427c49207b59fd",
+  "reviewed": false,
+  "cost_usd": 0.0014055,
+  "response": {
+    "id": "gen-1796472973-4K4O9i2H7dfW8Yn9pjEj",
+    "object": "chat.completion",
+    "created": 1796472973,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[428,349,566,427],\"helmet_status\":\"present\",\"helmet_box\":[429,352,460,373],\"vest_status\":\"present\",\"vest_box\":[449, 375, 532, 426]}],\"needs_review\":false,\"notes\":\"\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3vucw3gd8J1C+vE0LJaMK9tInz4HyEhTurkEu+rdC6G4og2D/yyItc7BkFP395cC2xZ1EmHcoLOiOe2bPG6rht7BOvLydYWiQ+9ATFwykp1c+PYsKpglJAHovAMKbtKK21ATkA6AbWuwwPkS1nSpFvkyKM2or+Aq1OqQhe84WWdlB5MTx2WQPiSvYQKTiu7Pr0X6fvkgARUKpCPaei6RDXGV4J+tYY=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 89,
+      "total_tokens": 1518,
+      "cost": 0.0014055,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0014055,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00033375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:16:15.154786+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          428,
+          349,
+          566,
+          427
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          429,
+          352,
+          460,
+          373
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          449,
+          375,
+          532,
+          426
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": ""
+  }
+}

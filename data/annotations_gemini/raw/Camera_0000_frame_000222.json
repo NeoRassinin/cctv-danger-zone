@@ -1,0 +1,132 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_000222.jpg",
+  "source_sha256": "e9f141d5b442d12a25b17ea2edf494b5793b8a4efd645bdf08878a7241e2f082",
+  "reviewed": false,
+  "cost_usd": 0.0024255,
+  "response": {
+    "id": "gen-1796472892-OUQUp8AzNVxreg9wYFod",
+    "object": "chat.completion",
+    "created": 1796472892,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"persons\": [\n    {\n      \"person_box\": [313, 440, 532, 485],\n      \"helmet_status\": \"absent\",\n      \"helmet_box\": [313, 447, 345, 463],\n      \"vest_status\": \"absent\",\n      \"vest_box\": [342, 445, 443, 480]\n    },\n    {\n      \"person_box\": [323, 359, 523, 407],\n      \"helmet_status\": \"present\",\n      \"helmet_box\": [323, 365, 352, 385],\n      \"vest_status\": \"present\",\n      \"vest_box\": [363, 362, 451, 404]\n    },\n    {\n      \"person_box\": [257, 372, 439, 410],\n      \"helmet_status\": \"absent\",\n      \"helmet_box\": [258, 378, 289, 393],\n      \"vest_status\": \"absent\",\n      \"vest_box\": [287, 373, 353, 406]\n    }\n  ],\n  \"needs_review\": false,\n  \"notes\": \"Three people clearly visible in the warehouse aisle.\"\n}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqwBCqkBAVjVB3umpLz4CKa/bJCgmEnhPQZ33fWzqbZeJqnaLuFqZJSUU5V5A7OTvOQXIBJO2YnQLP84KFppDTL9Ro4bTac39XnYHNMBCWZx3hBapNuam2W3xOBDvfbzOiQ2JaFz8fLZRulDWviz9mSgBwj8DStihRRoUIG0bD7dyf3q1kxTvF3cylh28UVx8n+zKdooTih0iAoCNd/5wi34WLZU5rOhPTMyxBF/bg==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 361,
+      "total_tokens": 1790,
+      "cost": 0.0024255,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0024255,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00135375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:14:56.157708+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          313,
+          440,
+          532,
+          485
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          313,
+          447,
+          345,
+          463
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          342,
+          445,
+          443,
+          480
+        ]
+      },
+      {
+        "person_box": [
+          323,
+          359,
+          523,
+          407
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          323,
+          365,
+          352,
+          385
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          363,
+          362,
+          451,
+          404
+        ]
+      },
+      {
+        "person_box": [
+          257,
+          372,
+          439,
+          410
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          258,
+          378,
+          289,
+          393
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          287,
+          373,
+          353,
+          406
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Three people clearly visible in the warehouse aisle."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "image": "input/input_frame_000200.jpg",
+  "source_sha256": "43763e9bec0ee87d2a2975c1d82230269a7ff769f4847a744f30920deba39ed5",
+  "reviewed": false,
+  "cost_usd": 0.00161925,
+  "response": {
+    "id": "gen-1796472825-IYKSZGDMGLOyY7B7tIEi",
+    "object": "chat.completion",
+    "created": 1796472825,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[662,572,752,598],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[684,573,736,594]},{\"person_box\":[674,392,756,415],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[683, 393, 715, 406]}],\"needs_review\":true,\"notes\":\"Distant and partially occluded warehouse workers detected near staging area.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3v+1hvqOiNZoQCDqiikzDRwMtPot7g9YZLL8lqu7bvAqI3PCE6IQJZp9S6Z4DIokNF6DGRqFvF7p/Xk+ce9Nv0PgjwAywIQolarrIDlemUOQSpxDB3TD3R70JpHGfO3Shlf1NUIjdPdPY0Ys3+D7Ruhdq4ptYJARyhYljixlH/ys4uF1/3CbZYLQu8iwadwl0784gc4SWN7dpHkLqfqdWCPzpU4DuY=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 146,
+      "total_tokens": 1575,
+      "cost": 0.00161925,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00161925,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0005475
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:13:48.392573+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          662,
+          572,
+          752,
+          598
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          684,
+          573,
+          736,
+          594
+        ]
+      },
+      {
+        "person_box": [
+          674,
+          392,
+          756,
+          415
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          683,
+          393,
+          715,
+          406
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Distant and partially occluded warehouse workers detected near staging area."
+  }
+}

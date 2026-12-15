@@ -1,0 +1,105 @@
+{
+  "image": "input/input_frame_000165.jpg",
+  "source_sha256": "a9cbb55eac92d689e1396ef5adf34d871d3cad4f23c0833930d9b54c0df004bb",
+  "reviewed": false,
+  "cost_usd": 0.0017205,
+  "response": {
+    "id": "gen-1796473103-R5YTKppSw6DTrwvgIEAp",
+    "object": "chat.completion",
+    "created": 1796473103,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[695,417,998,502],\"helmet_status\":\"absent\",\"helmet_box\":[694,453,736,480],\"vest_status\":\"absent\",\"vest_box\":[728,431,881,496]},{\"person_box\":[547, 582, 617, 600],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[557, 583, 600, 599]}],\"needs_review\":false,\"notes\":\"Distant worker on orange rack mezzanine level wearing high-vis vest; foreground worker walking away without PPE.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqwBCqkBAVjVB3s/ZQsGswWVhjvYxXxT50QMlEImIo4tTumG3bdXbNionmGoCGl4oy8UhtLySiaizml8+L/ONAPJiDB3jmzGZ803XhnaDFd4EuQ4m/HKzV7GNinzeqPha523yJi6ocU5NQT6S+HumU5+GGllpryaS51LEukMKt23Hs/V1JB0k17O0uajGbnuHf/lHwJHonj9aBHugUFP+EvVNF3lUGuZUUpohciPVg==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 173,
+      "total_tokens": 1602,
+      "cost": 0.0017205,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0017205,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00064875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:25.749327+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          695,
+          417,
+          998,
+          502
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          694,
+          453,
+          736,
+          480
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          728,
+          431,
+          881,
+          496
+        ]
+      },
+      {
+        "person_box": [
+          547,
+          582,
+          617,
+          600
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          557,
+          583,
+          600,
+          599
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Distant worker on orange rack mezzanine level wearing high-vis vest; foreground worker walking away without PPE."
+  }
+}

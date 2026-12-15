@@ -1,0 +1,110 @@
+{
+  "image": "Camera_0001/Camera_0001_frame_000480.jpg",
+  "source_sha256": "b525338e14bfaedd8f46af8933bc821e1f52bf407bd394e2a8f8235344740e98",
+  "reviewed": false,
+  "cost_usd": 0.00206175,
+  "response": {
+    "id": "gen-1796473643-TT0bluDqzRarDGYSP1Br",
+    "object": "chat.completion",
+    "created": 1796473643,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"persons\": [\n    {\n      \"person_box\": [247, 633, 421, 674],\n      \"helmet_status\": \"absent\",\n      \"helmet_box\": [246, 650, 273, 666],\n      \"vest_status\": \"absent\",\n      \"vest_box\": [268, 644, 342, 674]\n    },\n    {\n      \"person_box\": [238, 675, 373, 726],\n      \"helmet_status\": \"present\",\n      \"helmet_box\": [241, 712, 266, 726],\n      \"vest_status\": \"present\",\n      \"vest_box\": [267, 690, 321, 723]\n    }\n  ],\n  \"needs_review\": false,\n  \"notes\": \"Two persons identified in the aisle; one wearing high-visibility vest and helmet, the other without PPE.\"\n}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3sc8EfJwQHPdABYLmxSG+vEhCO8It1Rbw3T5zCFxHy2JOPxwf3FYzF+mqJVdJwSXx3OgpTTX4wPyttWnMzEBW7aK9Jp6Am/CJHNGlhl0Rkgd/YnczPny/vFpDb//Vt4AjMvCb6ryYzfSkv4kcT5hy/rCn7rZhIyI+yWsAF6hhU+CUFowLaMCrMTfiDanWhzhlQ9VpfO6BviJScr4GLFPmyjgcafwA4=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 264,
+      "total_tokens": 1693,
+      "cost": 0.00206175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00206175,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00099
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:27:26.867025+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          247,
+          633,
+          421,
+          674
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          246,
+          650,
+          273,
+          666
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          268,
+          644,
+          342,
+          674
+        ]
+      },
+      {
+        "person_box": [
+          238,
+          675,
+          373,
+          726
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          241,
+          712,
+          266,
+          726
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          267,
+          690,
+          321,
+          723
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Two persons identified in the aisle; one wearing high-visibility vest and helmet, the other without PPE."
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "image": "Camera_0002/Camera_0002_frame_000570.jpg",
+  "source_sha256": "8cd62442c36776bbfd73f2cabc03a6ad0cd5da7661499d84651cf57249c36e67",
+  "reviewed": false,
+  "cost_usd": 0.00212925,
+  "response": {
+    "id": "gen-1796473587-WP0vWFiPKwRi6PBHmG3y",
+    "object": "chat.completion",
+    "created": 1796473587,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[332,439,523,478],\"helmet_status\":\"absent\",\"helmet_box\":[332,453,359,466],\"vest_status\":\"absent\",\"vest_box\":[359,440,438,476]},{\"person_box\":[354, 355, 497, 397],\"helmet_status\":\"absent\",\"helmet_box\":[354, 357, 377, 374],\"vest_status\":\"present\",\"vest_box\":[373, 360, 431, 397]},{\"person_box\":[207, 567, 305, 592],\"helmet_status\":\"absent\",\"helmet_box\":[207, 574, 221, 582],\"vest_status\":\"absent\",\"vest_box\":[219, 568, 257, 589]}],\"needs_review\":false,\"notes\":\"Three visible people detected: one clearly in foreground aisle, one partially behind rack/pallet wearing hi-vis vest, one far in distance.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqwBCqkBAVjVB3vNIOMXsYRrk+Qaz2k95/A4zV2Ahv54D9YY5o6j0958pqU3mWKzflmqMBO2CSj60O9SlX6gvpVim4WtIQYJ0OvtuyqYvKkWm6uQJC9WOLsVSJ43XjgQcJRnyLNLF3bbqXC9DUDCjuzMSYpk++IkJBXV6yBS7vyOBsR7gupxnYtSaUYSdSo9ruEg58gZvbU1BcGXJuibX432qoHhhlKqmogiZ0+7bA==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 282,
+      "total_tokens": 1711,
+      "cost": 0.00212925,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00212925,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0010575
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:26:31.733710+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          332,
+          439,
+          523,
+          478
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          332,
+          453,
+          359,
+          466
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          359,
+          440,
+          438,
+          476
+        ]
+      },
+      {
+        "person_box": [
+          354,
+          355,
+          497,
+          397
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          354,
+          357,
+          377,
+          374
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          373,
+          360,
+          431,
+          397
+        ]
+      },
+      {
+        "person_box": [
+          207,
+          567,
+          305,
+          592
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          207,
+          574,
+          221,
+          582
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          219,
+          568,
+          257,
+          589
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Three visible people detected: one clearly in foreground aisle, one partially behind rack/pallet wearing hi-vis vest, one far in distance."
+  }
+}

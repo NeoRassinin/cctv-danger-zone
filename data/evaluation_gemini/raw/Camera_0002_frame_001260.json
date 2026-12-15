@@ -1,0 +1,88 @@
+{
+  "image": "Camera_0002/Camera_0002_frame_001260.jpg",
+  "source_sha256": "986e954c437b0f028e15f8e90eda9ccb43635c3a240640684bd1c3ec05995e1c",
+  "reviewed": false,
+  "cost_usd": 0.00145425,
+  "response": {
+    "id": "gen-1796473612-xkMjPMvM3Xo2B1Dd8mpY",
+    "object": "chat.completion",
+    "created": 1796473612,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[328,527,437,569],\"helmet_status\":\"absent\",\"helmet_box\":[328,539,361,558],\"vest_status\":\"absent\",\"vest_box\":[353,534,435,568]}],\"needs_review\":false,\"notes\":\"Single forklift operator clearly visible without hardhat or high-visibility safety vest.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3uYEDfWy1PmqpQco5Uxtp8xuAfSwQ0J7QfRJv0rzu4WTiGMUinmMSM2AEl4xrFkzMnHN3fD0fq8avDhptldI06fwgyRihjVVN4OEWU82FCDR3CxbkzpwQVh6/iEecFYWvwXtXbzZ75YyPAqdKfXG4NERT4taQty61vJhfcrEcxzWMK+/grk5ZiKSGukxtBXnMyfU2d6Ph11orX0EEnS+lgeMFlBoR0=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 102,
+      "total_tokens": 1531,
+      "cost": 0.00145425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00145425,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0003825
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:26:55.327984+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          328,
+          527,
+          437,
+          569
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          328,
+          539,
+          361,
+          558
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          353,
+          534,
+          435,
+          568
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Single forklift operator clearly visible without hardhat or high-visibility safety vest."
+  }
+}

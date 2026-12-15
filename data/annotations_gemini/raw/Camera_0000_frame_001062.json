@@ -1,0 +1,100 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001062.jpg",
+  "source_sha256": "26050a70348954b46443555009f8efbd54e47b88d19166941f8a7cd57587be64",
+  "reviewed": false,
+  "cost_usd": 0.001668,
+  "response": {
+    "id": "gen-1796472991-U1O8QIqK5VWJCVGzw1RE",
+    "object": "chat.completion",
+    "created": 1796472991,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[400,346,570,416],\"helmet_status\":\"present\",\"helmet_box\":[400,350,432,371],\"vest_status\":\"present\",\"vest_box\":[443,365,532,416]},{\"person_box\":[115,516,211,547],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"unknown\",\"vest_box\":null}],\"needs_review\":false,\"notes\":\"One clearly visible worker stacking boxes with yellow hardhat and hi-vis vest; one distant/heavily shadowed forklift operator in the background.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3u5RkwKDNgbUdoK3s50FQJ2GL9O6qTA1QPsg8fFdRogSJt/y+lyJAoJvDuko4o8NlkZBOjgn0HPONPHpgOMv66DRrx+PZ7ePGPrmjsslbovqJH+Rc9hnIKDO/GmVZDOWbrsA/nNKsx8apmVCtb4NRCpxGUnEyT3OtyWvVAgTnh2fcQz3I769EC7BXNhglMTnMPOMvLpSMDO3tWfybiKi2ihT/84dOg=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 159,
+      "total_tokens": 1588,
+      "cost": 0.001668,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001668,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00059625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:16:33.858439+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          400,
+          346,
+          570,
+          416
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          400,
+          350,
+          432,
+          371
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          443,
+          365,
+          532,
+          416
+        ]
+      },
+      {
+        "person_box": [
+          115,
+          516,
+          211,
+          547
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "unknown",
+        "vest_box": null
+      }
+    ],
+    "needs_review": false,
+    "notes": "One clearly visible worker stacking boxes with yellow hardhat and hi-vis vest; one distant/heavily shadowed forklift operator in the background."
+  }
+}

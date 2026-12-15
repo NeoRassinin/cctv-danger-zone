@@ -1,0 +1,105 @@
+{
+  "image": "input/input_frame_000345.jpg",
+  "source_sha256": "e3ee04eed464f34db9c7133ad62ab7c3fc96195d277708beaa2baf1bfefc57b3",
+  "reviewed": false,
+  "cost_usd": 0.00181425,
+  "response": {
+    "id": "gen-1796473129-mgqc7ppbEvastgBqTBQJ",
+    "object": "chat.completion",
+    "created": 1796473129,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\": [{\"person_box\": [672, 442, 882, 479], \"helmet_status\": \"absent\", \"helmet_box\": [674, 444, 701, 461], \"vest_status\": \"present\", \"vest_box\": [697, 447, 777, 477]}, {\"person_box\": [652, 94, 695, 114], \"helmet_status\": \"unknown\", \"helmet_box\": null, \"vest_status\": \"present\", \"vest_box\": [662, 94, 694, 111]}], \"needs_review\": false, \"notes\": \"One worker driving/operating pallet truck in foreground, one distant person near forklift down the aisle.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3tcWBTP9vuuaMae+37okTqCcAHzMpWRUKmowoFEGEAZgaMhZaSsfuCMJ/huAZUtIqFQWQ1jFde2K0uSSDomQ8O85KmYqn1aQfKemk4MMK9eUKaTW0PyznQsu1ll2/2mul8s8NjAPvTMaKv9KYKtlmO/pDfAtRZWUIsVnZtvhWjhPaBzmVbj4yhon2ROgfrRL6TXKspzgePVD20FCYQOgFh4VGblgzs=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 198,
+      "total_tokens": 1627,
+      "cost": 0.00181425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00181425,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0007425
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:51.579427+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          672,
+          442,
+          882,
+          479
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          674,
+          444,
+          701,
+          461
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          697,
+          447,
+          777,
+          477
+        ]
+      },
+      {
+        "person_box": [
+          652,
+          94,
+          695,
+          114
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          662,
+          94,
+          694,
+          111
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "One worker driving/operating pallet truck in foreground, one distant person near forklift down the aisle."
+  }
+}

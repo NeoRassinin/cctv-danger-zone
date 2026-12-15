@@ -1,0 +1,65 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001650.jpg",
+  "source_sha256": "acb41701fe9ded3f60b53c69359aa0d2699f988132f849a7fcf6709013297763",
+  "reviewed": false,
+  "cost_usd": 0.0016005,
+  "response": {
+    "id": "gen-1796473065-JWxnoFHpSteKvT4csAG1",
+    "object": "chat.completion",
+    "created": 1796473065,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"persons\": [],\n  \"needs_review\": false,\n  \"notes\": \"No people visible in the image.\"\n}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "ErcFCrQFAVjVB3uQEqg4UxDp9IasiT2E26hnPJWtzADmSvTvGkiRYbFHjZCfkMijjsGe3kXwWuJb0jc1UV9BI4r1JdahSuTMLtuSfpE/63Fw6LTZsoLkLkRxkA1t9zGABwFUy9JzUCURVNOyso1eQiXjQO8NBKxmhHdzRjWwzLaEx7s/12Cj5JS4bfk2CwFH741WemxyCyuyYwebBBVwG0RMcpDNmMCzscJaujMBd0ZOji7P1huqQSdzzXymdwDZd/knB7wJV00DbHiVsijcvq6OAn1ZuGc+9S0gX9u/9Ho6PS7z2PhEC9r0LsgVD6v8Khnkc73neeb3G0/g3Wl9MA3RhxlmT/jIbg/4MBvcNVvHRZS/Iuq631/jKq91PBaqN/WCwY/ulIGAhrcqHSifVHVNxDVIiL7MgYFbTYplGCfyYMrgyKovUWX1pIb9IrhtSCrZgEeHougeq7bnQP3MKSASqbCx6pff0Aoo4T/T35fDoKvzb66Lf+kjrurxBUeTuJQwqzhxQsPv+GwrahI7YX9yMylJY8oBmG0Y68KPs78S/ju3kUVV/CkVmwiD3LDVsVkDiyXUwZXA1bEZ4+m3/v7xKgftsmSXGujOuKrG5+SFXXd/5GbsMxx2b4DTZtI2haMjmGHXGvJosUdtO66Y9/NYbKhZA+YHX+NRFN3CcpWnaIZ0862i0x88W7DktCwovBwFyTqktb9w5GiLQQnFvgRPqvV2HK2cn2NZhl2DULgpYv3ZnGkBltM6f4gJUytcZj/6Yc1oj8CxgEhCW+bVZx4y98ghWyb3SGxYFW68icYxdSOk/HQPh6R7F8XoDGu0LMizf+MPK3ED8JaavYNw4DPitaTvR2u/KlLhk5Gf2qNK4c/By+R3n7NkWiXZfRJQ+R8aCt4DrKO6EbqzNub+O93iUlNtBsjtVbU=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 141,
+      "total_tokens": 1570,
+      "cost": 0.0016005,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0016005,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00052875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 110,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:17:48.185421+00:00",
+  "annotation": {
+    "persons": [],
+    "needs_review": false,
+    "notes": "No people visible in the image."
+  }
+}

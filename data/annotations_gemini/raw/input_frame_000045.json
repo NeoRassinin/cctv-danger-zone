@@ -1,0 +1,117 @@
+{
+  "image": "input/input_frame_000045.jpg",
+  "source_sha256": "3a9f3ac9296f53f33f136ae4ee34218467131d120221ac3b98613d1b9505c61b",
+  "reviewed": false,
+  "cost_usd": 0.00189675,
+  "response": {
+    "id": "gen-1796473087-ZrXVrt2hqDW3axTPZSD4",
+    "object": "chat.completion",
+    "created": 1796473087,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[656,572,749,598],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[668,574,720,593]},{\"person_box\":[676, 617,772, 642],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[697, 621, 742, 642]},{\"person_box\":[353, 120, 431, 145],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[365, 124, 396, 143]}],\"needs_review\":true,\"notes\":\"Distant workers partially occluded; person on ladder/lift on the far left shelf aisle visible.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3uUwJG7XcT022mYj4esMF/xtYSZ+r2+PwBSt7AEggHIIEk2eiwskdRQCpn1KntNOWgukHkgGNajeF1CzjaR205djcAydFZVXryzspl9LAcWfwQVzEkW1TdxAC9FosSFKuwdw8KqCaK7OH6gstPH+ep7ttdWBoqW6ZTiUG8y7yHef3s+4wcA0E7uSqs3ok/Sii9R4Ut8mcEAp7QhP53g5B60i8Of/bU=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 220,
+      "total_tokens": 1649,
+      "cost": 0.00189675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00189675,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.000825
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:10.117571+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          656,
+          572,
+          749,
+          598
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          668,
+          574,
+          720,
+          593
+        ]
+      },
+      {
+        "person_box": [
+          676,
+          617,
+          772,
+          642
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          697,
+          621,
+          742,
+          642
+        ]
+      },
+      {
+        "person_box": [
+          353,
+          120,
+          431,
+          145
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          365,
+          124,
+          396,
+          143
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Distant workers partially occluded; person on ladder/lift on the far left shelf aisle visible."
+  }
+}

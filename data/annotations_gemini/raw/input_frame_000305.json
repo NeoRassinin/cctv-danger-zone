@@ -1,0 +1,95 @@
+{
+  "image": "input/input_frame_000305.jpg",
+  "source_sha256": "34df2d0cedcf6a32e28a7e74289d1c25574c2902d02ec6cadfc3236599dd0a1a",
+  "reviewed": false,
+  "cost_usd": 0.0036705,
+  "response": {
+    "id": "gen-1796473123-ccGSGP77uSGcTMVeuuCA",
+    "object": "chat.completion",
+    "created": 1796473123,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[698,382,767,427],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[708, 397, 766, 425]},{\"person_box\":[662, 573, 742, 598],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"unknown\",\"vest_box\":null}],\"needs_review\":true,\"notes\":\"Distant background personnel partially occluded by warehouse equipment.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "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.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 693,
+      "total_tokens": 2122,
+      "cost": 0.0036705,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0036705,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00259875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 560,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:49.032039+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          698,
+          382,
+          767,
+          427
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          708,
+          397,
+          766,
+          425
+        ]
+      },
+      {
+        "person_box": [
+          662,
+          573,
+          742,
+          598
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "unknown",
+        "vest_box": null
+      }
+    ],
+    "needs_review": true,
+    "notes": "Distant background personnel partially occluded by warehouse equipment."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001200.jpg",
+  "source_sha256": "8421a85a2b8e2948692ee7e6f5ec15ee7dadfed48e528ab05a8d498d62aa1c1a",
+  "reviewed": false,
+  "cost_usd": 0.001653,
+  "response": {
+    "id": "gen-1796473006-mBDsYBekUE3bqpxl7sGg",
+    "object": "chat.completion",
+    "created": 1796473006,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[298,321,471,391],\"helmet_status\":\"absent\",\"helmet_box\":[300,336,339,355],\"vest_status\":\"present\",\"vest_box\":[334,339,407,377]},{\"person_box\":[177, 501, 260, 532],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"unknown\",\"vest_box\":null}],\"needs_review\":true,\"notes\":\"Forklift driver inside forklift cabin is heavily occluded and distant; pedestrian near racks visible with safety vest.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqwBCqkBAVjVB3viHDmsoLB+jjkpry2MkZsNLASWEnJGQimnQubQFxg1HmAyDcfG0r8ZWP74P5uKZlyf7x5foRbjpEPlBsA2ME/JI0morL7FnhHRN0nbpXWTIq1zp0UOPbvvGcqPqMijntu8MWn1Xfv4Oj2wxYbxSzKuMSO117dn1hmrRSN/GgoiNxBQJpnVjFuoSuC5gGEUGKGft5BHbaxRpj0TVttzY5C+6sM7tw==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 155,
+      "total_tokens": 1584,
+      "cost": 0.001653,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001653,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00058125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:16:49.273272+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          298,
+          321,
+          471,
+          391
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          300,
+          336,
+          339,
+          355
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          334,
+          339,
+          407,
+          377
+        ]
+      },
+      {
+        "person_box": [
+          177,
+          501,
+          260,
+          532
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "unknown",
+        "vest_box": null
+      }
+    ],
+    "needs_review": true,
+    "notes": "Forklift driver inside forklift cabin is heavily occluded and distant; pedestrian near racks visible with safety vest."
+  }
+}

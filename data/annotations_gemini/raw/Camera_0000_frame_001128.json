@@ -1,0 +1,100 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001128.jpg",
+  "source_sha256": "bd370a4932911186fafe4aa5db2b70d824e72d74e6fde7cd482ef552120646cd",
+  "reviewed": false,
+  "cost_usd": 0.001638,
+  "response": {
+    "id": "gen-1796472998-Kzlw9Sm3eEMjVLFmSsbt",
+    "object": "chat.completion",
+    "created": 1796472998,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[393,348,567,416],\"helmet_status\":\"present\",\"helmet_box\":[393,352,427,374],\"vest_status\":\"present\",\"vest_box\":[437,364,528,414]},{\"person_box\":[137,504,267,532],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"unknown\",\"vest_box\":null}],\"needs_review\":false,\"notes\":\"One worker clearly visible wearing yellow hardhat and safety vest; forklift operator visible in distance partially occluded.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3uTdlnBx+MAvRSZYx6uMEryREz0vNyBl1n6XczSFiaLNTRwWCOlAF6OZFY54T0JEH07SeyouVZ0PvfnOvCbXZGDYY81u8iazvqbHGbZ1bef/lTz1U9CumUCC313RZtEM7WHfr91JZ1yw/zNnvbyWDDQE0csQIMdRDoPS9jiFnpQWemABGjPiq/bUWAWGIK79Vdh+H/nfCq7FTw6ylTlAEAtpBLudFo=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 151,
+      "total_tokens": 1580,
+      "cost": 0.001638,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001638,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00056625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:16:41.217473+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          393,
+          348,
+          567,
+          416
+        ],
+        "helmet_status": "present",
+        "helmet_box": [
+          393,
+          352,
+          427,
+          374
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          437,
+          364,
+          528,
+          414
+        ]
+      },
+      {
+        "person_box": [
+          137,
+          504,
+          267,
+          532
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "unknown",
+        "vest_box": null
+      }
+    ],
+    "needs_review": false,
+    "notes": "One worker clearly visible wearing yellow hardhat and safety vest; forklift operator visible in distance partially occluded."
+  }
+}

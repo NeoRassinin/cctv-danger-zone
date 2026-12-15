@@ -1,0 +1,78 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001272.jpg",
+  "source_sha256": "499321a98836316e10baacd82deb9f4f772d554fb075cf124c9046b85aaf71c2",
+  "reviewed": false,
+  "cost_usd": 0.00326925,
+  "response": {
+    "id": "gen-1796473014-Q9apEUrJ08Hq7L9fX8D5",
+    "object": "chat.completion",
+    "created": 1796473014,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[233,494,324,532],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"unknown\",\"vest_box\":null}],\"needs_review\":true,\"notes\":\"Forklift operator is partially visible and heavily shadowed within the vehicle cabin.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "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.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 586,
+      "total_tokens": 2015,
+      "cost": 0.00326925,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00326925,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0021975
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 515,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:16:59.399225+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          233,
+          494,
+          324,
+          532
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "unknown",
+        "vest_box": null
+      }
+    ],
+    "needs_review": true,
+    "notes": "Forklift operator is partially visible and heavily shadowed within the vehicle cabin."
+  }
+}

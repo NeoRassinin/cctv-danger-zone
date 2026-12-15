@@ -1,0 +1,65 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001416.jpg",
+  "source_sha256": "942db9b71d42712e6f6375fed3e517757c3e58abdcb18c7bd42a1dd8645ac74b",
+  "reviewed": false,
+  "cost_usd": 0.0017355,
+  "response": {
+    "id": "gen-1796473033-VhRcBSVDCeg611pNvGF9",
+    "object": "chat.completion",
+    "created": 1796473033,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"persons\": [],\n  \"needs_review\": false,\n  \"notes\": \"No persons detected in the aisle or surrounding warehouse shelves.\"\n}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "ErgGCrUGAVjVB3u9Ryu2sVwNjMjxapN6ae8AzOAB293X+JDOhZ2bz/5Sl6Bah81ttZIBn2U+8GAL4wdaLeErSLcH3krHs8r1LUQmf5iTQ9A4BV3yqM9ffLEbdPZ4iXnsDt64NQDhY75/1iP7vQelGu+1OKeE6zy/Ld2VBBA7y/x8I5SlELF9A3qDAAJcLjvR1NRyCqMeGMyCDneUoPNc5IH7KwU/Wb0dT0QJPWrJJb8WbnNK+DbRhoAw8N+ajdGYIIXsVoHCpn2K0glLfJqERqd6REvMoKMzl+cOuCCZlkhbw2PoWgP1gjZMpDvSsyOo4+fSyVlFWmZz+RR/VVre5jojPhnzHoT8Bi3nigF/BurLKgsLEaw8W3blezQkeSPz8J+i41gZi4LrHrkaaeSuBJgWofprZ49ieHbDMXI4Dx2qFaai6fZ49zbveTHz3ojNReUAQYBBI04dZv5tetm5FQ/AuaOdaeUFCSVGyAX2l4wddwb1+ZaX0MV8oNEK4SxmQIi0eRagAHRnKXOwLOAyQcU+xLgrFLBX7HSr/WgoOuN4dxceE9iMV5Tsabt8xOEitPf4q2lapPjKAymwB27uBWe60sasHSRw0QTjyfaUe3uOrFoceXpg+sA2kV9P6gN4tgO3gu0W2Zi3r+mqr7paukM9plA4XPHItkSBC1VEishq3Vs20Ihq+qokH2aOmdHU8dxczksNsNm1+Y19TPC62Jcg8sw56536UrMT8li3LpWKb5yBKdjgEPbl84a4fsmPE2PpNfrO22lhzhRDioS76xc82HPOlCDUELNAQmTEeJ3jrTPJtJFQ2DBck/TL4wMNowDWlBvF0PuL4omqDRekUC8C978y0ioQciGvZ0pWfvPqJeCV4Gcli9QGSqKoY0AKIBew0TQEPo+KHNnQXR4NdVdVlDLt72eYE1WgkD9rZ3NZC6KZxvGnC/flRKFeOocOVIJMvYyXKenyoG/1SYX43iEqvc8ar4ELIEAScD7anvxN0/rH10hji3Hv3nUEiFZYPXB+TBwY7kjGKI1Z7x/KstgLysQHOPW6yxvhLRpFGBHpZXeRbEJVZkKv/dJYUjGPCDW9yf/Oz8C+MhY=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 177,
+      "total_tokens": 1606,
+      "cost": 0.0017355,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0017355,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00066375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 142,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:17:16.070351+00:00",
+  "annotation": {
+    "persons": [],
+    "needs_review": false,
+    "notes": "No persons detected in the aisle or surrounding warehouse shelves."
+  }
+}

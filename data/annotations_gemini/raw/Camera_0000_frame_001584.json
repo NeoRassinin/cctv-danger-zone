@@ -1,0 +1,65 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001584.jpg",
+  "source_sha256": "2626ef427e131f7b240f756fe159624d18ab9ae9aed99252f5213ec9b587fc05",
+  "reviewed": false,
+  "cost_usd": 0.00179175,
+  "response": {
+    "id": "gen-1796473054-a9FMdMWDBBrrDYqixDfp",
+    "object": "chat.completion",
+    "created": 1796473054,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"persons\": [],\n  \"needs_review\": false,\n  \"notes\": \"No people detected in the warehouse aisle or surrounding racks.\"\n}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EtoGCtcGAVjVB3tagJYDKxWyA314tV9+5MMvHSmdOfZchGbDJEDN67OHHeWEuViEUVU7EmOrWfcdxt25YpcnfuaPNisQ4M9Mq/puMuW16wHWemnntOYVmKyep8/qp3DPL3wqv5r40yq565QU1HRPDfrK29ES3rKUh77zBP/cADq0AWYnwVEoivo3IPMoNxpu909UIFJF/8RkHkr7LDIdKLVZa6vzwnK4oz3HvNk5JlRojQqhLO+LahBJvQkxmL22QAvPCCwN7JRH3wE4CtzHy/6HpbQO7ocU0d9XNJdNVlNDVJnAqX3lblxFzfG9b6mGlPnK1FxwbL5jCxmwKCTzCF40hsafu9MlUAq7tPrDnDgxuEwErxokqSeydbkvLBrvUJS1zyN89Tf5QJZHNu1/9MqBaouT1N86UKPOh8CFNXi6Lu97Jse2lo0/DxYxBhdB3MIxdHQTj+fW6pWWTWhornI+ONJOX7ch+Borc2PcPGhaCLPfHXeVz41oR8k2xD+Vcl4uh/A2GyMJpioCkZEJwHvw099nMPtg74HlEDpHbjijtIa8iR9zCgX30Bv73tWcE535oHRvwxT2TJV3jHjpfh/bmJ7VcMIFQley/CRLIxZL4vozYEbBzT10TuaeC6C72PHJ/51i7ujaXnsvDnj9DdP+pC4nxlRdM3KiCgrFz2Ex/rkiseKbtz6wtLxTAbf7AKCaUQAPF87a+wbkE6oKEOmdS2Vm7ArggML+FS/qRLg6MPgbZt86Kh7BCsnXIWHmVdUJQHyztBD7Ulzqg/8O832WRiKQLImoZwuj6CgIBBQ7AIw/aA6lAq9+72iIP+iEaVYLnhXdr1CwfrcBt4nsdivUNNOde2KnQBPEZ2cDh9dyH1yCgWYGJHkRFHgaVnL+rJ5CM3f5VejFqTPhL5y4LDt9Tq1PVQY8va6gjJGNRPSvJ8Jc+a9VCxt9/E/E14+Ykwi5Ziy8JsmDclEKzzlimfjR5QiK0WQFSqEMkZpSp2uEI+zL8LXTc2o0M7vS2qCnxt7pTqpdNDHMRmN+bpkjQd9SskZfJQaBNDMgZTd8IxMK9rKNhpiab269aaVma4g+zobcE7rTwJZ4OkHzXfEc7+GYrhKx55TcWrdjNmwzJml6S3RWsyFNAZBRFSLi.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 192,
+      "total_tokens": 1621,
+      "cost": 0.00179175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00179175,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00072
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 158,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:17:37.345996+00:00",
+  "annotation": {
+    "persons": [],
+    "needs_review": false,
+    "notes": "No people detected in the warehouse aisle or surrounding racks."
+  }
+}

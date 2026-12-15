@@ -1,0 +1,83 @@
+{
+  "image": "input/input_frame_000040.jpg",
+  "source_sha256": "44164ce7fa4b66c7263fcac8926163f3e381eba0f09f47d5c6776b5cacb175cf",
+  "reviewed": false,
+  "cost_usd": 0.001413,
+  "response": {
+    "id": "gen-1796473087-ymT0QLjrT6HKm57Z6rJk",
+    "object": "chat.completion",
+    "created": 1796473087,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[393,121,466,145],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[396,122,434,142]}],\"needs_review\":true,\"notes\":\"Very small figure at distance high up near left side aisle shelves; wearing neon green/yellow vest.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqwBCqkBAVjVB3vkOxgpSE/107GMZBvrUi6xFG3ib1WRakB+R2Ud10PwgRKlykrSkDpdXkP9WU08WaBdXlmVu/Cdfqz0/RNF3whjTz6MylsqdArfD86j3Ghm9HRal7GViQIERZHaPkQft6oZZnRxDfPArc1CFfP8uE/qL+sB1nBLxR3bwUs84NIJTq3XwLzk4FKLbwpGq9FOKTiPGmDf5cAkcHbkjtwgWEZaqM8nUg==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 91,
+      "total_tokens": 1520,
+      "cost": 0.001413,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001413,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00034125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:09.011141+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          393,
+          121,
+          466,
+          145
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          396,
+          122,
+          434,
+          142
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Very small figure at distance high up near left side aisle shelves; wearing neon green/yellow vest."
+  }
+}

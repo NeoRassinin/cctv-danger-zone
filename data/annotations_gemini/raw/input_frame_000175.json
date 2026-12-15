@@ -1,0 +1,100 @@
+{
+  "image": "input/input_frame_000175.jpg",
+  "source_sha256": "032aea05d076ef1ade5c740804f9b973c6d0c8d6130cc93d16f2c0b9c10b96a4",
+  "reviewed": false,
+  "cost_usd": 0.0016305,
+  "response": {
+    "id": "gen-1796473104-zSe0i6GtVzu1lo9KzyrA",
+    "object": "chat.completion",
+    "created": 1796473104,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[676,419,776,444],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[688,419,740,442]},{\"person_box\":[670,637,832, 679],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"absent\",\"vest_box\":[692,638,768,677]}],\"needs_review\":false,\"notes\":\"Distant workers walking on the warehouse floor; helmet status obscured by distance and angle.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3vaC4SfQTKKPec/virlBfsEViyDVBR9RroJth2FlGWWaVZ4AOlT554TZBzMa7F6AsXvK/SPQ47xG3nWA88I9gtKhrTnOPsh+Sj+NT7Fc7vFJwpSoRXMw5eCGPOe2BQ9xBu4L8IuHFrx3QBUkKPtbIfrsdqxShVWOYToMwWE2M6rbRgao9CQP7vN2i7RYGcdfs3Z8cvtowCrS3Ta+RsaAZZIXQDcDIQ=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 149,
+      "total_tokens": 1578,
+      "cost": 0.0016305,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0016305,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00055875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:27.000865+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          676,
+          419,
+          776,
+          444
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          688,
+          419,
+          740,
+          442
+        ]
+      },
+      {
+        "person_box": [
+          670,
+          637,
+          832,
+          679
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "absent",
+        "vest_box": [
+          692,
+          638,
+          768,
+          677
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Distant workers walking on the warehouse floor; helmet status obscured by distance and angle."
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "splits": {
+    "train": {
+      "available": 386,
+      "included": 279,
+      "excluded": 107,
+      "objects": {
+        "person": 416,
+        "hardhat": 178,
+        "safety vest": 212,
+        "no-hardhat": 238,
+        "no-safety vest": 204
+      },
+      "videos": {
+        "Camera_0000.mp4": {
+          "included": 257,
+          "excluded": 43
+        },
+        "input.mp4": {
+          "included": 22,
+          "excluded": 64
+        }
+      }
+    },
+    "val": {
+      "available": 60,
+      "included": 30,
+      "excluded": 30,
+      "objects": {
+        "person": 74,
+        "no-hardhat": 50,
+        "no-safety vest": 46,
+        "hardhat": 24,
+        "safety vest": 28
+      },
+      "videos": {
+        "Camera_0002.mp4": {
+          "included": 30,
+          "excluded": 30
+        }
+      }
+    },
+    "test": {
+      "available": 60,
+      "included": 60,
+      "excluded": 0,
+      "objects": {
+        "person": 78,
+        "no-hardhat": 39,
+        "no-safety vest": 40,
+        "hardhat": 39,
+        "safety vest": 38
+      },
+      "videos": {
+        "Camera_0001.mp4": {
+          "included": 60,
+          "excluded": 0
+        }
+      }
+    }
+  },
+  "seed": 42,
+  "verified_ground_truth": false,
+  "label_source": "google/gemini-3.8-flash; no human verification",
+  "selection": "Exclude frames with model review flag or any unknown PPE status",
+  "source_separation": "Separate video files; no random frame split; exact hashes checked",
+  "dependence": "Camera_0000/0001/0002 appear to show the same episode and people from different cameras",
+  "interpretation": "Cross-view exploratory evaluation, not independent shifts or people",
+  "classes": {
+    "0": "person",
+    "1": "hardhat",
+    "2": "no-hardhat",
+    "3": "safety vest",
+    "4": "no-safety vest",
+    "5": "no-mask",
+    "6": "gloves",
+    "7": "safety shoes",
+    "8": "excavator",
+    "9": "wheel loader",
+    "10": "dump truck",
+    "11": "goggles",
+    "12": "no-goggles",
+    "13": "no-gloves"
+  },
+  "head_policy": "Keep original 14-class head and evaluate only target classes 0..4"
+}

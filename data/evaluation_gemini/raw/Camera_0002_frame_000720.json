@@ -1,0 +1,127 @@
+{
+  "image": "Camera_0002/Camera_0002_frame_000720.jpg",
+  "source_sha256": "e8c219f5f4ee30b86647eb9145f93609fb82874975131953d1ff224a1a30c255",
+  "reviewed": false,
+  "cost_usd": 0.0023655,
+  "response": {
+    "id": "gen-1796473594-R2Z4QjsOwK9eRx7MhwxM",
+    "object": "chat.completion",
+    "created": 1796473594,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"persons\": [\n    {\n      \"person_box\": [334, 442, 526, 486],\n      \"helmet_status\": \"absent\",\n      \"helmet_box\": [333, 456, 363, 471],\n      \"vest_status\": \"absent\",\n      \"vest_box\": [357, 445, 441, 484]\n    },\n    {\n      \"person_box\": [206, 566, 308, 592],\n      \"helmet_status\": \"absent\",\n      \"helmet_box\": [206, 574, 221, 584],\n      \"vest_status\": \"absent\",\n      \"vest_box\": [217, 568, 259, 589]\n    },\n    {\n      \"person_box\": [357, 349, 501, 394],\n      \"helmet_status\": \"unknown\",\n      \"helmet_box\": null,\n      \"vest_status\": \"present\",\n      \"vest_box\": [376, 355, 439, 392]\n    }\n  ],\n  \"needs_review\": false,\n  \"notes\": \"Worker in green vest partially occluded behind left racking structure.\"\n}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3sFPRsJxj80gUPtUpLPmJMCiyXocaSZEVtcie8ZnAyfXZi5CetxU0sLuQbyrwly+CwoeUy0ivOpMiTTjd4Ns3237wfW8hOnory/x++rVq1IoFQ6E2zXafHewjAme1QdqDEHO7tzZYCpPrxilSvVmZ+D2/cYHw53cfaI8gENHKr/UE8pLGPp9LZ3gEQ4qXEQQsOVuEG7lwZ1Q1vETvHpNCqjdk9bt+0=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 345,
+      "total_tokens": 1774,
+      "cost": 0.0023655,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0023655,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00129375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:26:39.133927+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          334,
+          442,
+          526,
+          486
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          333,
+          456,
+          363,
+          471
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          357,
+          445,
+          441,
+          484
+        ]
+      },
+      {
+        "person_box": [
+          206,
+          566,
+          308,
+          592
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          206,
+          574,
+          221,
+          584
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          217,
+          568,
+          259,
+          589
+        ]
+      },
+      {
+        "person_box": [
+          357,
+          349,
+          501,
+          394
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          376,
+          355,
+          439,
+          392
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Worker in green vest partially occluded behind left racking structure."
+  }
+}

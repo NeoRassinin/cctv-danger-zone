@@ -1,0 +1,65 @@
+{
+  "image": "Camera_0001/Camera_0001_frame_001530.jpg",
+  "source_sha256": "4d523f9b7e00251e860b89658287f09154685892c933676107b30e62cd59566d",
+  "reviewed": false,
+  "cost_usd": 0.00114675,
+  "response": {
+    "id": "gen-1796473674-l3PzDEu7V1dHAcoi58Dn",
+    "object": "chat.completion",
+    "created": 1796473674,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[],\"needs_review\":false,\"notes\":\"No people visible in the scene.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqwBCqkBAVjVB3th3fMwuM9dqtyDqKcM9m69vBpjtkTqyW/3sNsRNXgtSg5YKf38iVFk1iRy5JOdhTb77gr3ZPXZSxkGhOW+W2yULJ8dp0z3Z/y4+nUApZehDV5be0KV1bib2+n5GlUwH4O1YWX90eumyqfO3cTItl9GYZsN4GYqMZvB+wHqM/C7LlGF4yOBrKZGRnb95mvwTHICP26wcc1E3pnte2uywLpZ8LSChQ==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 20,
+      "total_tokens": 1449,
+      "cost": 0.00114675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00114675,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 7.5e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:27:57.532567+00:00",
+  "annotation": {
+    "persons": [],
+    "needs_review": false,
+    "notes": "No people visible in the scene."
+  }
+}

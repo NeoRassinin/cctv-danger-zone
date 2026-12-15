@@ -1,0 +1,132 @@
+{
+  "image": "Camera_0002/Camera_0002_frame_000150.jpg",
+  "source_sha256": "b1cbb929c657c38faeeb50ff06ba81cc32c8226aada184fc66c6c7f998b88e8c",
+  "reviewed": false,
+  "cost_usd": 0.00213675,
+  "response": {
+    "id": "gen-1796473575-ZJuQPiWTFqCTHedu30Hr",
+    "object": "chat.completion",
+    "created": 1796473575,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[340,404,529,451],\"helmet_status\":\"absent\",\"helmet_box\":[339,419,368,434],\"vest_status\":\"absent\",\"vest_box\":[369,407,454,449]},{\"person_box\":[292, 506, 458, 534],\"helmet_status\":\"absent\",\"helmet_box\":[292, 513, 319, 526],\"vest_status\":\"absent\",\"vest_box\":[322, 515, 381, 534]},{\"person_box\":[334, 355, 512, 386],\"helmet_status\":\"absent\",\"helmet_box\":[333, 359, 362, 375],\"vest_status\":\"present\",\"vest_box\":[373, 357, 442, 382]}],\"needs_review\":false,\"notes\":\"Three visible warehouse personnel: one in white t-shirt, one in blue polo shirt, and one partially visible behind shelf with high-vis vest.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3uaVtfH5NiKz1qRB8tmGUUMrwy0LaH7RWpyurek2NaFcNz8VVWG1I9MUg70iYfU8j3NbFrNr2BN7hkk30W6OiOOyoB4xJrrg3nRadNa6Eh/t7iKeQ6bCoZZWwqdSGdqgQc7Y49nb4a/WGqBjQ9s7Twu5Yr1XXCY4vjbEeEfpYW+eM8zNg/U5f7T3K/kUc4DMsVjhdMLns4mXdR28Q7Twh0UMMllbco=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 284,
+      "total_tokens": 1713,
+      "cost": 0.00213675,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00213675,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.001065
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:26:19.801390+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          340,
+          404,
+          529,
+          451
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          339,
+          419,
+          368,
+          434
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          369,
+          407,
+          454,
+          449
+        ]
+      },
+      {
+        "person_box": [
+          292,
+          506,
+          458,
+          534
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          292,
+          513,
+          319,
+          526
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          322,
+          515,
+          381,
+          534
+        ]
+      },
+      {
+        "person_box": [
+          334,
+          355,
+          512,
+          386
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          333,
+          359,
+          362,
+          375
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          373,
+          357,
+          442,
+          382
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Three visible warehouse personnel: one in white t-shirt, one in blue polo shirt, and one partially visible behind shelf with high-vis vest."
+  }
+}

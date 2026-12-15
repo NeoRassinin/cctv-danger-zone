@@ -1,0 +1,83 @@
+{
+  "image": "input/input_frame_000195.jpg",
+  "source_sha256": "e7f82066c517d8464fb069ed5524b467f1df671d6b6ffbe150429370fe3a5932",
+  "reviewed": false,
+  "cost_usd": 0.00139425,
+  "response": {
+    "id": "gen-1796473106-PrNKXLw0ULmNQJ7XU9kV",
+    "object": "chat.completion",
+    "created": 1796473106,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[668,391,745,406],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[676,393,717,406]}],\"needs_review\":false,\"notes\":\"Person visible in background near forklift/racks wearing high-vis vest.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3uZ2szJN2x3WpMHyme+WQH7YPuQ708dwVaMVKLk3GJqRJdUk5AUZk+9kOE2RKV2M+VyYKBIEhoWNrbeB4NZ3yOqc8G2nP1LMRxPkRYOGuN92hoSuZynNsjpuB1tka6gMiHN7zuRwowUIIhYyR5PaFMrwoNJC8I+EvuMfrv4edYLh45cyBhdL1sNvfQ3EA8TWQnfXqYC9f9PdKfvDyA57fNEdEhHEik=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 86,
+      "total_tokens": 1515,
+      "cost": 0.00139425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00139425,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0003225
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:29.516033+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          668,
+          391,
+          745,
+          406
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          676,
+          393,
+          717,
+          406
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Person visible in background near forklift/racks wearing high-vis vest."
+  }
+}

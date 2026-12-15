@@ -1,0 +1,95 @@
+{
+  "image": "Camera_0002/Camera_0002_frame_001020.jpg",
+  "source_sha256": "6a2c8b9332e94a7c7cc28f7f21c629314b93dc9ae8d25d7d3b68a4bf0d7f5f50",
+  "reviewed": false,
+  "cost_usd": 0.002943,
+  "response": {
+    "id": "gen-1796473604-klE4pEEN4JokyChAutO0",
+    "object": "chat.completion",
+    "created": 1796473604,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[334,354,488,400],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[367,364,430,396]},{\"person_box\":[113, 521, 158, 532],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"unknown\",\"vest_box\":null}],\"needs_review\":true,\"notes\":\"Distant person visible near background exit; partially occluded worker detected behind warehouse racking on the left.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EtUKCtIKAVjVB3tW6vuJ9EaKYC8nhsv8xH0G12YLto6TNBiTBjT3veOlaQMNBXBtopTjAkAAXdQbkiO3xDwTjVVkuFZQDu6ezTNxodrLQ0r3TDAAR8znmU7u6ESnk52DT+SuI66QhtL7KOXFLQD29LAHHkh8WdQ+/0HDG9D6tyrYgG6Gdls8SgkarTinGz9uhApLDZXxI/d/+pGxL26DF2MNtsXRIrmRSJ/yoUQTrIG3GIoV0eH7VK/IHc5nQ9acbnwsEia/t99f0EDhJXvZgO+8y/k1tw27dG672ngxohPPxbqLTq1iFzqI3NDkcU9aVvjUxO94XLjzQHQLZfK5cayfCOUVmBxlmFGys9bgOyo2S8hw9j7qhcEtYNI5yUa8WjklQLjA93SQKtVzE2kZL6ZUG9U/R71Smx3+esN7r6Pv4h92QWX1swy1aEW13rZffJ8nsEdpuC9xxNINja3kFwdKNuboafUqcrCVsxxuDazBjvE9P1tdpFpfa1lwDubImbrIIqHbrAunr9Rn50UKyrxXPqjBEbHIcrTE5BhcaF4OJoJ1Cwu8ix6iwCJ4tqkz/h3rj/bqWVYpbypOilNXL+T48Of4dqdrN/w8Nmmr67gtcGqhtaEwh+y6Sax2y8s9tKBsWq39sUArlKw7MLgTCfT/GctHPBPJ8xK4+HScGP2qeBSqXUAzil1YY9xxZ2FBC5kD6ct8Ap6PLzlAkNskR5GvGYDG3BboPV787Ky/DTZyFnxJUxGRidCcAd7SsbFKdQDaztYrbwqlvo5v5irNe7gf22iL01wqaXMy+b0CetnFS4UjCo61SrMjC16EzYB8BMTPmNrpZAQPVBrrkWSRXqE5TyUocVyHWnW7RcCwN1A7PmHGA9GMd1V9/DRmY1ktSlwvS+T668l9t/q+SeVrCbA7r+xehOu4F/7F8UkjrPe2NGv2UtZJGMaKU5EYAIayASXCCFEsk72cgOCYCzZQo2KnmmhE43gswXrNKCDVzPOxF1+/OfodO8yCqUqtRCQmMrb35Wq289LuF4t4MWlnB2Gz56S2MuP39o0qrMOijLJ+3/M7nAl+0rRZfE+EASKXONmhtl+BNxMYcuFfIqXK8CHF7DwILKF+G7D883hru5xlgnx0a6DUJCbHPtvukk2uYS9zLCreMrNUlhn2PZc3hKyc5HHfsb6p4e2h3QniTaFnjjm3lnBVu4mjteu9YTVmWF0DEFI96ExNU7ro854K09jjs+WErUThAf/eXlhguLiakk3g+0wHE+OEIb6qrGahGhqkyyEIx3ooccQwzPlKedFpnaek/nrj4977z6CdaNMARig1M7y/+fBm7Z+okV7h1NxRP9iewGMSLjuy4s+vHQQ52B9yyVR9SLQaN3VeCNrr9pWzz6jN4XJYPil6x6TLP6AWNcBPnzEHkNafVxzZ21tBwCWkNFiJKlJTKuqZXaMj3sYYQ5llFUc08jKXkfGqFaC5I6w7d5r1nOulL2J7RyaulWpJC2DygTiF0yPo0D+8/mj9QdKor7J89q0DG6P7u5UaoKZMRWuph8sMZKOeBfewm3vy4FnXykO5PN12XJ/gOy25KdiHgRpjvqeKcIOUEzQu/LJq3eeniGl4HeTgTCo3xhVM/iwHI/Y7MZPojtkSJxML4LE1qUBwzeYxq06TmYG0hqNRTb2lTSqGWmvsyXSiQnqBmhWCOPM3X/SvVrjF8ub6+xdkVaz7ruWVPljb6m6BUSCwPL3zRPIczwt8nJY/RIEdVtkrpCm/EYPzrB1XbL2uE+g/5j7zdbybq6TrYM2AYO28hrWAd6IdUIvcNN93qqpBy5uJ.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 499,
+      "total_tokens": 1928,
+      "cost": 0.002943,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002943,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00187125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 360,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:26:50.165336+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          334,
+          354,
+          488,
+          400
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          367,
+          364,
+          430,
+          396
+        ]
+      },
+      {
+        "person_box": [
+          113,
+          521,
+          158,
+          532
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "unknown",
+        "vest_box": null
+      }
+    ],
+    "needs_review": true,
+    "notes": "Distant person visible near background exit; partially occluded worker detected behind warehouse racking on the left."
+  }
+}

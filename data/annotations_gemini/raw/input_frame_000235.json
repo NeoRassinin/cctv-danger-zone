@@ -1,0 +1,83 @@
+{
+  "image": "input/input_frame_000235.jpg",
+  "source_sha256": "f99a96f80dcee89cf14270b84ef9c4ba7551e2d45726a076b5cc6034b61a597f",
+  "reviewed": false,
+  "cost_usd": 0.00148425,
+  "response": {
+    "id": "gen-1796473111-boVEg7ujqVQcZdjdUvMw",
+    "object": "chat.completion",
+    "created": 1796473111,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[662,382,752,402],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[676,383,717,402]}],\"needs_review\":true,\"notes\":\"Very small figure standing near warehouse racks at [662, 382, 752, 402] wearing what appears to be a high-visibility vest.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3s+8LEc8Lhw4wDzSC8dCGz0qI/ElYLFhjqNhzqKiMw9Cn+jCGr+Uk+he9LV/CekRoEMjAsFx/wDjlCIGzP1+zgQe5GTlUpBNZpr6yPkrngJf//XOpF7gXlKHVSKAoClaf6DDIQvVkiojGmzJJtBPRvmMKkPCAyCvN0eSkEqG5oPj6gmvumm3nWjziWS2AJHN97cp4xpWKMGnYEJjtCg3Txn8GUPFoA=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 110,
+      "total_tokens": 1539,
+      "cost": 0.00148425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00148425,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0004125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:34.222795+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          662,
+          382,
+          752,
+          402
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          676,
+          383,
+          717,
+          402
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Very small figure standing near warehouse racks at [662, 382, 752, 402] wearing what appears to be a high-visibility vest."
+  }
+}

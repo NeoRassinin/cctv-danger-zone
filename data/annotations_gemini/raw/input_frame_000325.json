@@ -1,0 +1,117 @@
+{
+  "image": "input/input_frame_000325.jpg",
+  "source_sha256": "9c9d018f4ebc1bf7aee18887f745f1f02130059c86717f4b7351c50fce34d477",
+  "reviewed": false,
+  "cost_usd": 0.002013,
+  "response": {
+    "id": "gen-1796473125-pBuYbfkhJzN9BnAu5OhO",
+    "object": "chat.completion",
+    "created": 1796473125,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\": [{\"person_box\": [676, 409, 810, 448], \"helmet_status\": \"absent\", \"helmet_box\": [677, 420, 707, 439], \"vest_status\": \"present\", \"vest_box\": [699, 411, 770, 444]}, {\"person_box\": [664, 373, 747, 394], \"helmet_status\": \"unknown\", \"helmet_box\": null, \"vest_status\": \"unknown\", \"vest_box\": null}, {\"person_box\": [652, 104, 688, 122], \"helmet_status\": \"unknown\", \"helmet_box\": null, \"vest_status\": \"present\", \"vest_box\": [660, 105, 687, 121]}], \"needs_review\": false, \"notes\": \"Identified foreground worker standing near forklift pallet stacker and background distant figures.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3vmwHYP+tsGV8oOQCAq4WzwvBM0Qhdng/+U7Z56jHPA8vKhQnBRcecpZ2E4FbOuBQ867WtkFBtNLuL7McTKGtDYuiS6N0eZIVXQxTMdyKX+wBYKyDX+hCCL7jUZFmm3o4j6Vbf4ge6D8XnbElBmQgFyOSfKj/QsbRWdZifcKICkFpvrNghnYCyxLOE1Zd0akzWAbKd7MVLOT5yOLaO6ArcmPx9N2e8=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 251,
+      "total_tokens": 1680,
+      "cost": 0.002013,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002013,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00094125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:48.360030+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          676,
+          409,
+          810,
+          448
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          677,
+          420,
+          707,
+          439
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          699,
+          411,
+          770,
+          444
+        ]
+      },
+      {
+        "person_box": [
+          664,
+          373,
+          747,
+          394
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "unknown",
+        "vest_box": null
+      },
+      {
+        "person_box": [
+          652,
+          104,
+          688,
+          122
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          660,
+          105,
+          687,
+          121
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Identified foreground worker standing near forklift pallet stacker and background distant figures."
+  }
+}

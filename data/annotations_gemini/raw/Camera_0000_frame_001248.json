@@ -1,0 +1,88 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001248.jpg",
+  "source_sha256": "755ee12d8294a4bac2b32ec8bb9f5a2977671d30bdce366b12d9edbb102839f1",
+  "reviewed": false,
+  "cost_usd": 0.00143175,
+  "response": {
+    "id": "gen-1796473012-pim4SRpPz5Bgrt4v5pQl",
+    "object": "chat.completion",
+    "created": 1796473012,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[207,504,288,531],\"helmet_status\":\"absent\",\"helmet_box\":[207,506,233,519],\"vest_status\":\"absent\",\"vest_box\":[225,505,286,530]}],\"needs_review\":false,\"notes\":\"Driver seated inside forklift in the central aisle.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3tecwFl3G7pGN/TreUh9bq6GW36Azvc3zeuEuSXUn25LAdCrGyAVB3YdmdcUGIwyPjjHr2wuYx3b82G1z9xRWt5Ium6TwkFH5bpvSNY89107kMIB572gvC+Ngp60Z9yp0cWZfmTCAJ2vXVRYWOLgFF3fef2/l9nCRfKoZAH+PE70rVV1iJgZ8JUo/ZbLdzBgcR73P+diuq0HMngD1BTF3z2wseVuLM=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 96,
+      "total_tokens": 1525,
+      "cost": 0.00143175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00143175,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00036
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:16:54.546040+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          207,
+          504,
+          288,
+          531
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          207,
+          506,
+          233,
+          519
+        ],
+        "vest_status": "absent",
+        "vest_box": [
+          225,
+          505,
+          286,
+          530
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Driver seated inside forklift in the central aisle."
+  }
+}

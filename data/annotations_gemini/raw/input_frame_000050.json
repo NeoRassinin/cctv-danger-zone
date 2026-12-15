@@ -1,0 +1,105 @@
+{
+  "image": "input/input_frame_000050.jpg",
+  "source_sha256": "b7412dce785641b3d0deaa829a5b17857f8396f7d38ee76213bec78809cb37b4",
+  "reviewed": false,
+  "cost_usd": 0.0017955,
+  "response": {
+    "id": "gen-1796473088-JBFrQEqH5NZfwJMZK4Ts",
+    "object": "chat.completion",
+    "created": 1796473088,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\": [{\"person_box\": [684, 646, 786, 675], \"helmet_status\": \"absent\", \"helmet_box\": [684, 648, 706, 663], \"vest_status\": \"present\", \"vest_box\": [701, 646, 750, 672]}, {\"person_box\": [655, 582, 758, 608], \"helmet_status\": \"unknown\", \"helmet_box\": null, \"vest_status\": \"present\", \"vest_box\": [672, 584, 720, 605]}], \"needs_review\": false, \"notes\": \"Two warehouse workers visible in high-visibility gear near pallets.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "EqwBCqkBAVjVB3slSfs+EQ+wHUZfNDRAmrJaB1iw8ZrnIgGKaz/IvLPX+sE/hc3BgwdH9huJ4wuN199+8lNrkli3v9p5BEwvRqQF9d+C71pNave26uRqABXSMI7boEfIWQaKrz4n86PWU1SPmn+J/jJ4QmftWoiu+NkixamW1mtydWqDJOppfFk5OqDAvH3tfw3Vi4S6mjiPjhnFk3cCXp9tWPVWKJn4AOiDD+uENw==.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 193,
+      "total_tokens": 1622,
+      "cost": 0.0017955,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0017955,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.00072375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:10.382636+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          684,
+          646,
+          786,
+          675
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          684,
+          648,
+          706,
+          663
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          701,
+          646,
+          750,
+          672
+        ]
+      },
+      {
+        "person_box": [
+          655,
+          582,
+          758,
+          608
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          672,
+          584,
+          720,
+          605
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Two warehouse workers visible in high-visibility gear near pallets."
+  }
+}

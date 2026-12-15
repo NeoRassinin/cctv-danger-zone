@@ -1,0 +1,122 @@
+{
+  "image": "input/input_frame_000060.jpg",
+  "source_sha256": "a7eeaf13bebb1186e8db7bab8dc18d52f22a5cc491e9977a93e1e76f0efd7d98",
+  "reviewed": false,
+  "cost_usd": 0.00197175,
+  "response": {
+    "id": "gen-1796473090-0tsDreaiqHvLQZMOvE3S",
+    "object": "chat.completion",
+    "created": 1796473090,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[693,705,852,743],\"helmet_status\":\"absent\",\"helmet_box\":[693,714,719,729],\"vest_status\":\"present\",\"vest_box\":[719,706,789,740]},{\"person_box\":[662, 649, 786, 680],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[677, 650, 731, 679]},{\"person_box\":[328, 116, 401, 142],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"present\",\"vest_box\":[338, 116, 372, 137]}],\"needs_review\":false,\"notes\":\"Annotated standing worker walking towards camera, distant worker near pallets, and very distant/small worker elevated on rack ladder.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3t6ScB60ZD/aIYmgyhdrXQjKolqJURHrWAvRfzQ4jTXIVO6RvlZgUGwdnyBjmPPIxnxDZ4iZryuxDE/H+Nq2S2+580ZoQ4cwmwoXIzILzPyOuOOme9kQMNeo75DYOHC78s4G361CeLHR9wavumnrCltCXGeugDuvqbCKRGSUDGx9w727CQX6pxMHJoWEDiH7gzTvjqC657iBgPxbxIRRyqreidMeRk=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 240,
+      "total_tokens": 1669,
+      "cost": 0.00197175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00197175,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0009
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:18:13.151524+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          693,
+          705,
+          852,
+          743
+        ],
+        "helmet_status": "absent",
+        "helmet_box": [
+          693,
+          714,
+          719,
+          729
+        ],
+        "vest_status": "present",
+        "vest_box": [
+          719,
+          706,
+          789,
+          740
+        ]
+      },
+      {
+        "person_box": [
+          662,
+          649,
+          786,
+          680
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          677,
+          650,
+          731,
+          679
+        ]
+      },
+      {
+        "person_box": [
+          328,
+          116,
+          401,
+          142
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "present",
+        "vest_box": [
+          338,
+          116,
+          372,
+          137
+        ]
+      }
+    ],
+    "needs_review": false,
+    "notes": "Annotated standing worker walking towards camera, distant worker near pallets, and very distant/small worker elevated on rack ladder."
+  }
+}

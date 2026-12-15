@@ -1,0 +1,83 @@
+{
+  "image": "Camera_0000/Camera_0000_frame_001284.jpg",
+  "source_sha256": "c320d5e46fbd025e8db757a04b6892cea979b91f25d73258209878df0bf59753",
+  "reviewed": false,
+  "cost_usd": 0.00137925,
+  "response": {
+    "id": "gen-1796473016-3iZ6t8utLhWAiWam4Khw",
+    "object": "chat.completion",
+    "created": 1796473016,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "{\"persons\":[{\"person_box\":[248,490,329,528],\"helmet_status\":\"unknown\",\"helmet_box\":null,\"vest_status\":\"absent\",\"vest_box\":[265,492,326,527]}],\"needs_review\":true,\"notes\":\"Forklift operator partially occluded inside the cabin.\"}",
+          "refusal": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "Eq0BCqoBAVjVB3tliXxFQZnemageJkhNQwLO0vr6+u9X/tp8CW65oaZ9herVMGzGNY49ynIGwN5McooYbMV1vjhnqOOhHt7mWwy7BGvySadwuCHzDRboiU/UZzZ5tnquaR4yiOkzy2/yOjxqivHwKQN7j9RBPQJZiF+x0d+4F/ftYuLVT+yssrfkgNUNVpz03nWoKzjFCfbDRXa6HqlsEGxSDvzro5ezTozqq8BM9P8=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS0zLjgtZmxhc2gtMjAyNjA5MDJ8Z29vZ2xlLWFpLXN0dWRpbyJ9",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1429,
+      "completion_tokens": 82,
+      "total_tokens": 1511,
+      "cost": 0.00137925,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00137925,
+        "upstream_inference_prompt_cost": 0.00107175,
+        "upstream_inference_completions_cost": 0.0003075
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "created_utc": "2026-12-05T12:16:58.166845+00:00",
+  "annotation": {
+    "persons": [
+      {
+        "person_box": [
+          248,
+          490,
+          329,
+          528
+        ],
+        "helmet_status": "unknown",
+        "helmet_box": null,
+        "vest_status": "absent",
+        "vest_box": [
+          265,
+          492,
+          326,
+          527
+        ]
+      }
+    ],
+    "needs_review": true,
+    "notes": "Forklift operator partially occluded inside the cabin."
+  }
+}
